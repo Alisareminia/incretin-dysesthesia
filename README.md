@@ -2,7 +2,7 @@
 
 Code, protocols and saved outputs for two related studies:
 
-1. **Dose-dependent dysesthesia with semaglutide: randomized trial and pharmacovigilance evidence** (clinical paper). ClinicalTrials.gov posted results, FAERS 2018Q1–2026Q3, Canada Vigilance and JADER.
+1. **Dysesthesia with semaglutide rises with dose and weight loss: randomized trial and pharmacovigilance evidence** (clinical paper). ClinicalTrials.gov posted results, FAERS 2018Q1–2026Q3, Canada Vigilance and JADER.
 2. **Incretin and amylin receptors along the pain pathway: *GLP1R* is undetectable in human nociceptors** (receptor paper). Public single-cell and single-nucleus RNA-sequencing data of human, macaque, mouse and guinea pig sensory tissue.
 
 Both come from one protocol, time-stamped on 2026-11-25 before any main analysis was run.
