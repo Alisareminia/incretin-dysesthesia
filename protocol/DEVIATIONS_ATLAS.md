@@ -83,3 +83,7 @@
     - In GSE201586 (the only human dataset with raw droplets), nociceptor GCGR and GIPR do not exceed their ambient expectation from empty droplets (0.90 and 0.37).
     - Human ganglion GCGR/GIPR calls are reported as not robust.
     - Under the empty-droplet model, 54% of null genes exceed ambient, so the null-panel threshold remains the primary rule.
+13. **2026-12-08, exploratory addition after external review (spatial data and harmonized atlas).**
+    - The Tavares-Ferreira human DRG spatial data have raw reads in controlled access (dbGaP phs001158). The authors' public portal (sensoryomics.shinyapps.io/RNA-Data, dataset "Spatial Transcriptomics (DRG)") lists mean expression of 21,805 genes in 12 neuronal subtypes of near-single-neuron barcodes. Its gene search states that low-expressed genes are not available.
+    - Read on 2026-12-08: GLP1R is not among the 21,805 genes. INS and MYH6 are also absent. GIPR (0 to 0.007), CALCR (0 to 0.004) and GCGR (0.023 to 0.154) are listed; for comparison OPRD1 is 0 to 0.142, CNR1 0.023 to 0.491, SCN10A 0.067 to 1.197 and ALB 0 to 0.009. Units are those of the portal (per-subtype means), not detection fractions, so these values are descriptive and not on the scale of the atlas rule.
+    - Correction: the harmonized cross-species atlas (Bhuiyan 2024) was described as viewer-only. It is in fact released as Seurat objects (Dropbox, DRG neurons 3.78 GB; GEO GSE255436). It was not analyzed; whether to analyze it is a separate decision, to be logged before any run.
