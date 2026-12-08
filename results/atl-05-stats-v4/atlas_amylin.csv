@@ -1,0 +1,55 @@
+dataset,group,n,calcr,calcr_ramp,frac_calcr_ramp
+GSE168737 mouse hindbrain,all cells,16912,209,36,0.0021286660359508044
+GSE313095 mouse islet,all cells,8848,20,3,0.0003390596745027125
+GSE201546 Jung guinea pig DRG no depth filter,non-neuronal,41156,3,2,4.8595587520653125e-05
+GSE201546 Jung guinea pig DRG no depth filter,other neuron,2872,0,0,0.0
+GSE201546 Jung guinea pig DRG no depth filter,nociceptor,3411,0,0,0.0
+GSE201585 Jung macaque DRG no depth filter,non-neuronal,119371,363,145,0.0012147003878663998
+GSE201585 Jung macaque DRG no depth filter,nociceptor,2821,18,13,0.004608294930875576
+GSE201585 Jung macaque DRG no depth filter,other neuron,2525,6,4,0.0015841584158415843
+GSE201653 Jung mouse DRG no depth filter,other neuron,2358,0,0,0.0
+GSE201653 Jung mouse DRG no depth filter,nociceptor,11716,5,1,8.535336292249915e-05
+GSE201653 Jung mouse DRG no depth filter,non-neuronal,30413,7,2,6.576135205339822e-05
+GSE197289 human TG,nociceptor,1328,6,2,0.0015060240963855422
+GSE197289 human TG,other neuron,2401,4,0,0.0
+GSE197289 human TG,TRPM8 neuron,144,3,0,0.0
+GSE197289 human TG,non-neuronal,34155,117,22,0.0006441223832528181
+GSE197289 mouse TG,other neuron,7848,17,3,0.00038226299694189603
+GSE197289 mouse TG,TRPM8 neuron,1729,4,0,0.0
+GSE197289 mouse TG,nociceptor,3201,13,0,0.0
+GSE197289 mouse TG,non-neuronal,27421,5,3,0.00010940520039385872
+GSE130973 human skin,keratinocyte,8335,3,0,0.0
+GSE130973 human skin,smooth muscle/pericyte,1105,0,0,0.0
+GSE130973 human skin,fibroblast,6264,0,0,0.0
+GSE130973 human skin,melanocyte,82,0,0,0.0
+GSE130973 human skin,unassigned,276,0,0,0.0
+GSE190442 human spinal cord,other neuron,2051,33,8,0.0039005363237445147
+GSE190442 human spinal cord,dorsal-horn neuron,1102,12,2,0.0018148820326678765
+GSE190442 human spinal cord,non-neuronal,52136,452,67,0.0012851005063679608
+GSE201546 Jung guinea pig DRG,non-neuronal,41156,3,2,4.8595587520653125e-05
+GSE201546 Jung guinea pig DRG,other neuron,2872,0,0,0.0
+GSE201546 Jung guinea pig DRG,nociceptor,2244,0,0,0.0
+GSE201585 Jung macaque DRG,non-neuronal,116344,333,126,0.001082995255449357
+GSE201585 Jung macaque DRG,nociceptor,2821,18,13,0.004608294930875576
+GSE201585 Jung macaque DRG,other neuron,2525,6,4,0.0015841584158415843
+GSE201586 Jung human DRG,other neuron,33828,34,0,0.0
+GSE201586 Jung human DRG,non-neuronal,106018,336,36,0.0003395649795317776
+GSE201586 Jung human DRG,nociceptor,4228,17,4,0.000946073793755913
+GSE201653 Jung mouse DRG,other neuron,2358,0,0,0.0
+GSE201653 Jung mouse DRG,nociceptor,10944,5,1,9.137426900584795e-05
+GSE201653 Jung mouse DRG,non-neuronal,30413,7,2,6.576135205339822e-05
+GSE168243 human DRG,non-neuronal,181,0,0,0.0
+GSE168243 human DRG,nociceptor,912,2,0,0.0
+GSE168243 human DRG,other neuron,744,2,0,0.0
+GSE185173 mouse nodose,non-neuronal,880,0,0,0.0
+GSE185173 mouse nodose,vagal sensory neuron,4543,0,0,0.0
+GSE185173 mouse nodose,sympathetic neuron,84,0,0,0.0
+GSE202491 human islet,beta,10585,0,0,0.0
+GSE202491 human islet,alpha,14217,2,0,0.0
+GSE202491 human islet,delta,1614,10,1,0.0006195786864931846
+GSE202491 human islet,gamma,695,0,0,0.0
+GSE249746 human DRG single-soma,nociceptor,713,9,3,0.004207573632538569
+GSE249746 human DRG single-soma,other neuron,423,4,4,0.009456264775413711
+GSE310000 human DRG,other neuron,7437,16,1,0.0001344628210299852
+GSE310000 human DRG,nociceptor,1382,4,2,0.001447178002894356
+GSE310000 human DRG,non-neuronal,2850,14,5,0.0017543859649122807

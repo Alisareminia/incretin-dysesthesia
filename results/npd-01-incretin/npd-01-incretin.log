@@ -1,0 +1,543 @@
+[{"stream_name":"stdout","time":4.884250022,"data":"FAERS reports 2018+: 12437931\n"}
+,{"stream_name":"stdout","time":6.656781539,"data":"{'sensory_dysesthesia': 88253, 'neuropathy': 84793, 'paraesthesia': 132437, 'compressive': 10034, 'nutritional': 2654, 'guillain_barre': 2807}\n"}
+,{"stream_name":"stdout","time":9.121160495,"data":"semaglutide 111434\n"}
+,{"stream_name":"stdout","time":11.88248771,"data":"tirzepatide 181444\n"}
+,{"stream_name":"stdout","time":13.961940935,"data":"liraglutide 22055\n"}
+,{"stream_name":"stdout","time":15.611743125,"data":"dulaglutide 77846\n"}
+,{"stream_name":"stdout","time":17.436800477,"data":"SGLT2i 132361\n"}
+,{"stream_name":"stdout","time":19.176212233,"data":"DPP4i 49894\n"}
+,{"stream_name":"stdout","time":20.860398711,"data":"metformin 256780\n"}
+,{"stream_name":"stdout","time":22.720602045,"data":"insulin_glargine 150883\n"}
+,{"stream_name":"stdout","time":25.952184839,"data":"orlistat 3811\n"}
+,{"stream_name":"stdout","time":28.371461598,"data":"phentermine 9516\n"}
+,{"stream_name":"stdout","time":30.435116497,"data":"naltrexone_bupropion 5881\n"}
+,{"stream_name":"stdout","time":30.506468259000002,"data":"event                 compressive  guillain_barre  neuropathy  nutritional  paraesthesia  sensory_dysesthesia\n"}
+,{"stream_name":"stdout","time":30.506503299,"data":"drug                                                                                                         \n"}
+,{"stream_name":"stdout","time":30.506509483,"data":"DPP4i                        1.59            1.42        1.37         6.73          1.07                 1.51\n"}
+,{"stream_name":"stdout","time":30.506514333,"data":"SGLT2i                       1.15            0.63        0.92         2.22          0.75                 0.66\n"}
+,{"stream_name":"stdout","time":30.506518823,"data":"dulaglutide                  0.94            0.34        0.60         0.54          0.54                 0.14\n"}
+,{"stream_name":"stdout","time":30.506523706,"data":"insulin_glargine             1.43            0.61        1.27         1.50          0.69                 0.24\n"}
+,{"stream_name":"stdout","time":30.506528464,"data":"liraglutide                  2.43            1.21        0.96         2.77          0.83                 0.30\n"}
+,{"stream_name":"stdout","time":30.506532947,"data":"metformin                    1.88            1.83        1.43        14.95          1.43                 0.44\n"}
+,{"stream_name":"stdout","time":30.506537572,"data":"naltrexone_bupropion         1.69            1.51        0.47          NaN          1.49                 0.31\n"}
+,{"stream_name":"stdout","time":30.506542769,"data":"orlistat                     0.33             NaN        0.19          NaN          0.42                 0.15\n"}
+,{"stream_name":"stdout","time":30.506547428,"data":"phentermine                  1.70            0.47        0.69         2.96          3.69                 0.49\n"}
+,{"stream_name":"stdout","time":30.506551856,"data":"semaglutide                  1.46            0.40        0.95         2.78          0.95                 1.61\n"}
+,{"stream_name":"stdout","time":30.506556428,"data":"tirzepatide                  0.78            0.41        0.34         0.88          0.47                 0.68\n"}
+,{"stream_name":"stdout","time":30.511047403,"data":"event                 compressive  guillain_barre  neuropathy  nutritional  paraesthesia  sensory_dysesthesia\n"}
+,{"stream_name":"stdout","time":30.511131349,"data":"drug                                                                                                         \n"}
+,{"stream_name":"stdout","time":30.511144093,"data":"DPP4i                          64              16         463           70           568                  532\n"}
+,{"stream_name":"stdout","time":30.511173109,"data":"SGLT2i                        123              19         833           62          1064                  623\n"}
+,{"stream_name":"stdout","time":30.51117841,"data":"dulaglutide                    59               6         318            9           455                   81\n"}
+,{"stream_name":"stdout","time":30.511183325,"data":"insulin_glargine              173              21        1295           48          1122                  256\n"}
+,{"stream_name":"stdout","time":30.511187945,"data":"liraglutide                    43               6         145           13           196                   48\n"}
+,{"stream_name":"stdout","time":30.511192302,"data":"metformin                     383             104        2471          635          3871                  811\n"}
+,{"stream_name":"stdout","time":30.51119717,"data":"naltrexone_bupropion            8               2          19            0            93                   13\n"}
+,{"stream_name":"stdout","time":30.511202099,"data":"orlistat                        1               0           5            0            17                    4\n"}
+,{"stream_name":"stdout","time":30.51120709,"data":"phentermine                    13               1          45            6           363                   33\n"}
+,{"stream_name":"stdout","time":30.51121198,"data":"semaglutide                   131              10         724           65          1131                 1263\n"}
+,{"stream_name":"stdout","time":30.51121702,"data":"tirzepatide                   115              17         431           34           917                  882\n"}
+,{"stream_name":"stdout","time":33.124822856,"data":"semaglutide trials with results: 108\n"}
+,{"stream_name":"stdout","time":34.268737715,"data":"tirzepatide trials with results: 47\n"}
+,{"stream_name":"stdout","time":37.006638308,"data":"liraglutide trials with results: 137\n"}
+,{"stream_name":"stdout","time":38.484881779,"data":"dulaglutide trials with results: 58\n"}
+,{"stream_name":"stdout","time":38.877199258,"data":"retatrutide trials with results: 3\n"}
+,{"stream_name":"stdout","time":39.700152023,"data":"orforglipron trials with results: 27\n"}
+,{"stream_name":"stdout","time":39.942042827,"data":"cagrilintide trials with results: 1\n"}
+,{"stream_name":"stdout","time":40.291125228,"data":"survodutide trials with results: 2\n"}
+,{"stream_name":"stdout","time":40.52984274,"data":"mazdutide trials with results: 1\n"}
+,{"stream_name":"stdout","time":40.542119052,"data":"\n"}
+,{"stream_name":"stdout","time":40.542137638,"data":"sensory AE rows: 1246 trials: 98\n"}
+,{"stream_name":"stdout","time":40.559823147,"data":"                                                                                affected  atrisk\n"}
+,{"stream_name":"stdout","time":40.559858925,"data":"drug         term                                                      placebo                  \n"}
+,{"stream_name":"stdout","time":40.559863852,"data":"dulaglutide  Autonomic neuropathy                                      False           0     417\n"}
+,{"stream_name":"stdout","time":40.559868347,"data":"                                                                       True            1      70\n"}
+,{"stream_name":"stdout","time":40.559874194,"data":"             Burning sensation                                         False           1   13294\n"}
+,{"stream_name":"stdout","time":40.559954429,"data":"             Carpal tunnel syndrome                                    False          12   20956\n"}
+,{"stream_name":"stdout","time":40.559965385,"data":"                                                                       True            5    4949\n"}
+,{"stream_name":"stdout","time":40.559988878,"data":"             Chronic inflammatory demyelinating polyradiculoneuropathy False           1   13294\n"}
+,{"stream_name":"stdout","time":40.559994372,"data":"             Demyelinating polyneuropathy                              False           2    5968\n"}
+,{"stream_name":"stdout","time":40.559999694,"data":"                                                                       True            0    5126\n"}
+,{"stream_name":"stdout","time":40.560004509,"data":"             Diabetic Neuropathy                                       False           1     717\n"}
+,{"stream_name":"stdout","time":40.560009343,"data":"             Diabetic autonomic neuropathy                             False           1     768\n"}
+,{"stream_name":"stdout","time":40.560014169,"data":"             Diabetic mononeuropathy                                   False           1    6785\n"}
+,{"stream_name":"stdout","time":40.560019001,"data":"                                                                       True            1    4949\n"}
+,{"stream_name":"stdout","time":40.560024496,"data":"             Diabetic neuropathic ulcer                                False           1    4943\n"}
+,{"stream_name":"stdout","time":40.560028294,"data":"                                                                       True            0    4949\n"}
+,{"stream_name":"stdout","time":40.560033188,"data":"             Diabetic neuropathy                                       False          32   23576\n"}
+,{"stream_name":"stdout","time":40.560037529,"data":"                                                                       True           11    5166\n"}
+,{"stream_name":"stdout","time":40.560042277,"data":"             Dysaesthesia                                              False           1      54\n"}
+,{"stream_name":"stdout","time":40.560046956,"data":"             Hemiparaesthesia                                          False           1   13294\n"}
+,{"stream_name":"stdout","time":40.560051533,"data":"             Hereditary motor and sensory neuropathy                   False           1    4943\n"}
+,{"stream_name":"stdout","time":40.560061028,"data":"                                                                       True            0    4949\n"}
+,{"stream_name":"stdout","time":40.56011023,"data":"             Hypoaesthesia                                             False          36   23220\n"}
+,{"stream_name":"stdout","time":40.560115865,"data":"                                                                       True            8    5198\n"}
+,{"stream_name":"stdout","time":40.560120679,"data":"             Intercostal neuralgia                                     False           3    1111\n"}
+,{"stream_name":"stdout","time":40.560125447,"data":"                                                                       True            0     107\n"}
+,{"stream_name":"stdout","time":40.560130268,"data":"             Ischaemic neuropathy                                      False           4   18237\n"}
+,{"stream_name":"stdout","time":40.560134938,"data":"                                                                       True            1    4949\n"}
+,{"stream_name":"stdout","time":40.560139696,"data":"             Lumbosacral radiculoplexus neuropathy                     False           1   13294\n"}
+,{"stream_name":"stdout","time":40.560144434,"data":"             Neuralgia                                                 False           5   16166\n"}
+,{"stream_name":"stdout","time":40.560149012,"data":"             Neuralgic amyotrophy                                      False           1   13294\n"}
+,{"stream_name":"stdout","time":40.560153721,"data":"             Neuropathic arthropathy                                   False           1   18237\n"}
+,{"stream_name":"stdout","time":40.560164347,"data":"                                                                       True            2    4949\n"}
+,{"stream_name":"stdout","time":40.560169657,"data":"             Neuropathic ulcer                                         False           1    4943\n"}
+,{"stream_name":"stdout","time":40.560174529,"data":"                                                                       True            0    4949\n"}
+,{"stream_name":"stdout","time":40.560179362,"data":"             Neuropathy peripheral                                     False           9   19875\n"}
+,{"stream_name":"stdout","time":40.560184647,"data":"                                                                       True            3    4981\n"}
+,{"stream_name":"stdout","time":40.56018958,"data":"             Optic ischaemic neuropathy                                False           4   18631\n"}
+,{"stream_name":"stdout","time":40.560194427,"data":"                                                                       True            0    4949\n"}
+,{"stream_name":"stdout","time":40.560199329,"data":"             Palmar-plantar erythrodysaesthesia syndrome               False           1   13294\n"}
+,{"stream_name":"stdout","time":40.560204359,"data":"             Paraesthesia                                              False          13   16935\n"}
+,{"stream_name":"stdout","time":40.560209323,"data":"                                                                       True            2     132\n"}
+,{"stream_name":"stdout","time":40.560222848,"data":"             Peripheral sensorimotor neuropathy                        False           0    4943\n"}
+,{"stream_name":"stdout","time":40.560227965,"data":"                                                                       True            1    4949\n"}
+,{"stream_name":"stdout","time":40.560232771,"data":"             Peroneal nerve palsy                                      False           3    6617\n"}
+,{"stream_name":"stdout","time":40.560237599,"data":"                                                                       True            2    5214\n"}
+,{"stream_name":"stdout","time":40.560242515,"data":"             Polyneuropathy                                            False           4   18836\n"}
+,{"stream_name":"stdout","time":40.560247667,"data":"                                                                       True            1    4949\n"}
+,{"stream_name":"stdout","time":40.560252351,"data":"             Post herpetic neuralgia                                   False           1    5529\n"}
+,{"stream_name":"stdout","time":40.560257039,"data":"                                                                       True            2    4949\n"}
+,{"stream_name":"stdout","time":40.560261932,"data":"             Sensitive skin                                            False           5     685\n"}
+,{"stream_name":"stdout","time":40.560266825,"data":"                                                                       True            0       7\n"}
+,{"stream_name":"stdout","time":40.560271681,"data":"             Skin burning sensation                                    False          17      49\n"}
+,{"stream_name":"stdout","time":40.560276557,"data":"                                                                       True            0       7\n"}
+,{"stream_name":"stdout","time":40.560281342,"data":"             Trigeminal neuralgia                                      False           5   19267\n"}
+,{"stream_name":"stdout","time":40.560286212,"data":"                                                                       True            0    4949\n"}
+,{"stream_name":"stdout","time":40.56030284,"data":"             Unilateral carpal tunnel syndrome                         False           1     884\n"}
+,{"stream_name":"stdout","time":40.560307721,"data":"liraglutide  Autonomic neuropathy                                      False           0     417\n"}
+,{"stream_name":"stdout","time":40.560312582,"data":"                                                                       True            1      70\n"}
+,{"stream_name":"stdout","time":40.560317281,"data":"             BURNING SENSATION AT INJECTION S                          False           1      89\n"}
+,{"stream_name":"stdout","time":40.560321849,"data":"                                                                       True            0      43\n"}
+,{"stream_name":"stdout","time":40.560327639,"data":"             Burning sensation                                         False           0      42\n"}
+,{"stream_name":"stdout","time":40.560332901,"data":"                                                                       True            1      30\n"}
+,{"stream_name":"stdout","time":40.560338614,"data":"             Carpal tunnel                                             False           1     200\n"}
+,{"stream_name":"stdout","time":40.560343445,"data":"                                                                       True            0      67\n"}
+,{"stream_name":"stdout","time":40.560348082,"data":"             Carpal tunnel syndrome                                    False          10    7807\n"}
+,{"stream_name":"stdout","time":40.560352722,"data":"                                                                       True            4    5020\n"}
+,{"stream_name":"stdout","time":40.560357241,"data":"             Chronic inflammatory demyelinating polyradiculoneuropathy False           0    4668\n"}
+,{"stream_name":"stdout","time":40.560361922,"data":"                                                                       True            1    4672\n"}
+,{"stream_name":"stdout","time":40.560366578,"data":"             Diabetic Neuropathy                                       False           1     717\n"}
+,{"stream_name":"stdout","time":40.560375507,"data":"             Diabetic mononeuropathy                                   False           0    4668\n"}
+,{"stream_name":"stdout","time":40.560380351,"data":"                                                                       True            1    4672\n"}
+,{"stream_name":"stdout","time":40.560385276,"data":"             Diabetic neuropathic ulcer                                False           1    4668\n"}
+,{"stream_name":"stdout","time":40.560390218,"data":"                                                                       True            0    4672\n"}
+,{"stream_name":"stdout","time":40.560395038,"data":"             Diabetic neuropathy                                       False          15    7463\n"}
+,{"stream_name":"stdout","time":40.560399819,"data":"                                                                       True            8    4996\n"}
+,{"stream_name":"stdout","time":40.560404887,"data":"             Hyperaesthesia                                            False           1    4668\n"}
+,{"stream_name":"stdout","time":40.560409727,"data":"                                                                       True            0    4672\n"}
+,{"stream_name":"stdout","time":40.560414582,"data":"             Hypoaesthesia                                             False          19   11998\n"}
+,{"stream_name":"stdout","time":40.560419442,"data":"                                                                       True            9    6172\n"}
+,{"stream_name":"stdout","time":40.560424524,"data":"             Intercostal neuralgia                                     False           3    7791\n"}
+,{"stream_name":"stdout","time":40.560433158,"data":"                                                                       True            2    6209\n"}
+,{"stream_name":"stdout","time":40.560440252,"data":"             Mononeuropathy                                            False           1    5066\n"}
+,{"stream_name":"stdout","time":40.560444859,"data":"                                                                       True            1    4672\n"}
+,{"stream_name":"stdout","time":40.560450123,"data":"             Neuralgia                                                 False           0    4668\n"}
+,{"stream_name":"stdout","time":40.560454676,"data":"                                                                       True            1    4672\n"}
+,{"stream_name":"stdout","time":40.560459587,"data":"             Neuropathic arthropathy                                   False           1    4668\n"}
+,{"stream_name":"stdout","time":40.560464427,"data":"                                                                       True            1    4672\n"}
+,{"stream_name":"stdout","time":40.560469223,"data":"             Neuropathic ulcer                                         False           3    4668\n"}
+,{"stream_name":"stdout","time":40.56047415,"data":"                                                                       True            0    4672\n"}
+,{"stream_name":"stdout","time":40.560484932,"data":"             Neuropathy peripheral                                     False           4    4699\n"}
+,{"stream_name":"stdout","time":40.560489788,"data":"                                                                       True            1    4672\n"}
+,{"stream_name":"stdout","time":40.560494626,"data":"             Optic ischaemic neuropathy                                False           1    4668\n"}
+,{"stream_name":"stdout","time":40.560499465,"data":"                                                                       True            3    4672\n"}
+,{"stream_name":"stdout","time":40.56050437,"data":"             Paraesthesia                                              False           2     722\n"}
+,{"stream_name":"stdout","time":40.560509271,"data":"                                                                       True            2     127\n"}
+,{"stream_name":"stdout","time":40.560514024,"data":"             Paraesthesia oral                                         False           1      26\n"}
+,{"stream_name":"stdout","time":40.560518547,"data":"                                                                       True            0       8\n"}
+,{"stream_name":"stdout","time":40.560523479,"data":"             Peroneal nerve palsy                                      False           0    4668\n"}
+,{"stream_name":"stdout","time":40.560528615,"data":"                                                                       True            1    4672\n"}
+,{"stream_name":"stdout","time":40.560533874,"data":"             Polyneuropathy                                            False           3    5267\n"}
+,{"stream_name":"stdout","time":40.560538709,"data":"                                                                       True            2    4672\n"}
+,{"stream_name":"stdout","time":40.560543271,"data":"             Post herpetic neuralgia                                   False           0    4668\n"}
+,{"stream_name":"stdout","time":40.560547751,"data":"                                                                       True            1    4672\n"}
+,{"stream_name":"stdout","time":40.560552493,"data":"             Trigeminal neuralgia                                      False           1     569\n"}
+,{"stream_name":"stdout","time":40.56056154,"data":"                                                                       True            0     142\n"}
+,{"stream_name":"stdout","time":40.560566825,"data":"             Ulnocarpal abutment syndrome                              False           0    4668\n"}
+,{"stream_name":"stdout","time":40.560571643,"data":"                                                                       True            1    4672\n"}
+,{"stream_name":"stdout","time":40.560576676,"data":"             Vaginal itching or foreskin pain                          False           2      45\n"}
+,{"stream_name":"stdout","time":40.56058178,"data":"mazdutide    Sensitive skin                                            False           4     130\n"}
+,{"stream_name":"stdout","time":40.560586527,"data":"                                                                       True            0      47\n"}
+,{"stream_name":"stdout","time":40.560591206,"data":"orforglipron Burning sensation                                         False           3    1383\n"}
+,{"stream_name":"stdout","time":40.560596162,"data":"                                                                       True            0     138\n"}
+,{"stream_name":"stdout","time":40.560600707,"data":"             Carpal tunnel syndrome                                    False           3    1366\n"}
+,{"stream_name":"stdout","time":40.560605404,"data":"                                                                       True            0     140\n"}
+,{"stream_name":"stdout","time":40.560609917,"data":"             Diabetic neuropathy                                       False           7    3150\n"}
+,{"stream_name":"stdout","time":40.560614455,"data":"                                                                       True            2     278\n"}
+,{"stream_name":"stdout","time":40.560618957,"data":"             Dysaesthesia                                              False           2     582\n"}
+,{"stream_name":"stdout","time":40.560623272,"data":"                                                                       True            0     200\n"}
+,{"stream_name":"stdout","time":40.560627637,"data":"             Hyperaesthesia                                            False          11    1578\n"}
+,{"stream_name":"stdout","time":40.560632107,"data":"                                                                       True            0      15\n"}
+,{"stream_name":"stdout","time":40.560637072,"data":"             Hypoaesthesia                                             False          15    3732\n"}
+,{"stream_name":"stdout","time":40.560641988,"data":"                                                                       True            1     478\n"}
+,{"stream_name":"stdout","time":40.560646613,"data":"             Neuralgia                                                 False           3    1561\n"}
+,{"stream_name":"stdout","time":40.560651144,"data":"                                                                       True            0     198\n"}
+,{"stream_name":"stdout","time":40.560655789,"data":"             Neuropathic arthropathy                                   False           1     962\n"}
+,{"stream_name":"stdout","time":40.560661213,"data":"             Neuropathy peripheral                                     False           6    1945\n"}
+,{"stream_name":"stdout","time":40.560666668,"data":"                                                                       True            0     200\n"}
+,{"stream_name":"stdout","time":40.56067141,"data":"             Occipital neuralgia                                       False           1     178\n"}
+,{"stream_name":"stdout","time":40.560676195,"data":"                                                                       True            0      60\n"}
+,{"stream_name":"stdout","time":40.560684098,"data":"             Optic ischaemic neuropathy                                False           1     962\n"}
+,{"stream_name":"stdout","time":40.560688995,"data":"             Paraesthesia                                              False          13    2671\n"}
+,{"stream_name":"stdout","time":40.560693797,"data":"                                                                       True            3     337\n"}
+,{"stream_name":"stdout","time":40.560698558,"data":"             Paraesthesia oral                                         False           3     568\n"}
+,{"stream_name":"stdout","time":40.560703475,"data":"                                                                       True            0     138\n"}
+,{"stream_name":"stdout","time":40.560708316,"data":"             Peripheral sensorimotor neuropathy                        False           1     404\n"}
+,{"stream_name":"stdout","time":40.560712945,"data":"                                                                       True            0     140\n"}
+,{"stream_name":"stdout","time":40.56071871,"data":"             Post herpetic neuralgia                                   False           2     404\n"}
+,{"stream_name":"stdout","time":40.560723307,"data":"                                                                       True            0     140\n"}
+,{"stream_name":"stdout","time":40.560728053,"data":"             Sensitive skin                                            False           2     401\n"}
+,{"stream_name":"stdout","time":40.560732997,"data":"             Skin burning sensation                                    False           2     599\n"}
+,{"stream_name":"stdout","time":40.560737866,"data":"                                                                       True            0     198\n"}
+,{"stream_name":"stdout","time":40.560742642,"data":"             Trigeminal neuralgia                                      False           2    1140\n"}
+,{"stream_name":"stdout","time":40.560747032,"data":"                                                                       True            0      60\n"}
+,{"stream_name":"stdout","time":40.560751708,"data":"retatrutide  Allodynia                                                 False           4     267\n"}
+,{"stream_name":"stdout","time":40.560756612,"data":"                                                                       True            0      70\n"}
+,{"stream_name":"stdout","time":40.560761484,"data":"             Hyperaesthesia                                            False           7     267\n"}
+,{"stream_name":"stdout","time":40.560767213,"data":"                                                                       True            1      70\n"}
+,{"stream_name":"stdout","time":40.560772442,"data":"             Sensitive skin                                            False           5     267\n"}
+,{"stream_name":"stdout","time":40.560777406,"data":"                                                                       True            0      70\n"}
+,{"stream_name":"stdout","time":40.560782118,"data":"semaglutide  Allodynia                                                 False           1     335\n"}
+,{"stream_name":"stdout","time":40.560787186,"data":"                                                                       True            0     166\n"}
+,{"stream_name":"stdout","time":40.560791955,"data":"             Autonomic neuropathy                                      False           0    1767\n"}
+,{"stream_name":"stdout","time":40.560796958,"data":"                                                                       True            1    1766\n"}
+,{"stream_name":"stdout","time":40.560805297,"data":"             Burning sensation                                         False           2     335\n"}
+,{"stream_name":"stdout","time":40.560812069,"data":"                                                                       True            0     166\n"}
+,{"stream_name":"stdout","time":40.560817104,"data":"             Carpal tunnel syndrome                                    False          13   18746\n"}
+,{"stream_name":"stdout","time":40.560821705,"data":"                                                                       True            9   16186\n"}
+,{"stream_name":"stdout","time":40.560826527,"data":"             Chronic inflammatory demyelinating polyradiculoneuropathy False           2   12312\n"}
+,{"stream_name":"stdout","time":40.56083146,"data":"                                                                       True            1   10450\n"}
+,{"stream_name":"stdout","time":40.560836366,"data":"             Demyelinating polyneuropathy                              False           0   13628\n"}
+,{"stream_name":"stdout","time":40.560841206,"data":"                                                                       True            3   13626\n"}
+,{"stream_name":"stdout","time":40.560846004,"data":"             Diabetic autonomic neuropathy                             False           1    1767\n"}
+,{"stream_name":"stdout","time":40.560850542,"data":"                                                                       True            1    1766\n"}
+,{"stream_name":"stdout","time":40.560855172,"data":"             Diabetic mononeuropathy                                   False           1    1648\n"}
+,{"stream_name":"stdout","time":40.560860075,"data":"                                                                       True            0    1649\n"}
+,{"stream_name":"stdout","time":40.560865077,"data":"             Diabetic neuropathy                                       False          11   10896\n"}
+,{"stream_name":"stdout","time":40.560869807,"data":"                                                                       True            7    9105\n"}
+,{"stream_name":"stdout","time":40.560875151,"data":"             Dysaesthesia                                              False           1     335\n"}
+,{"stream_name":"stdout","time":40.560880017,"data":"                                                                       True            0     166\n"}
+,{"stream_name":"stdout","time":40.560884832,"data":"             Hemihyperaesthesia                                        False           0    4825\n"}
+,{"stream_name":"stdout","time":40.560889727,"data":"                                                                       True            1    4825\n"}
+,{"stream_name":"stdout","time":40.560894709,"data":"             Hemiparaesthesia                                          False           2   15065\n"}
+,{"stream_name":"stdout","time":40.560899637,"data":"                                                                       True            1   13894\n"}
+,{"stream_name":"stdout","time":40.56090451,"data":"             Hyperaesthesia                                            False          74    2661\n"}
+,{"stream_name":"stdout","time":40.560909433,"data":"                                                                       True            3     894\n"}
+,{"stream_name":"stdout","time":40.560914257,"data":"             Hyperaesthesia teeth                                      False           1     335\n"}
+,{"stream_name":"stdout","time":40.56091899,"data":"                                                                       True            0     166\n"}
+,{"stream_name":"stdout","time":40.560923381,"data":"             Hypoaesthesia                                             False          14   19957\n"}
+,{"stream_name":"stdout","time":40.560931298,"data":"                                                                       True           12   18970\n"}
+,{"stream_name":"stdout","time":40.560936163,"data":"             Hypoaesthesia oral                                        False           1    2102\n"}
+,{"stream_name":"stdout","time":40.560941122,"data":"                                                                       True            1    1932\n"}
+,{"stream_name":"stdout","time":40.560954542,"data":"             Intercostal neuralgia                                     False           0   13628\n"}
+,{"stream_name":"stdout","time":40.560960408,"data":"                                                                       True            2   13626\n"}
+,{"stream_name":"stdout","time":40.560971465,"data":"             Ischaemic neuropathy                                      False           1    4825\n"}
+,{"stream_name":"stdout","time":40.560976627,"data":"                                                                       True            0    4825\n"}
+,{"stream_name":"stdout","time":40.560981396,"data":"             Mononeuropathy                                            False           0     546\n"}
+,{"stream_name":"stdout","time":40.560986281,"data":"                                                                       True            1     184\n"}
+,{"stream_name":"stdout","time":40.560991265,"data":"             Neuralgia                                                 False           5   18199\n"}
+,{"stream_name":"stdout","time":40.560996411,"data":"                                                                       True            2   15326\n"}
+,{"stream_name":"stdout","time":40.561001807,"data":"             Neuralgic amyotrophy                                      False           1    8803\n"}
+,{"stream_name":"stdout","time":40.561006812,"data":"                                                                       True            0    8801\n"}
+,{"stream_name":"stdout","time":40.561011673,"data":"             Neuropathic arthropathy                                   False           2    7397\n"}
+,{"stream_name":"stdout","time":40.561016823,"data":"                                                                       True            6    6993\n"}
+,{"stream_name":"stdout","time":40.561021138,"data":"             Neuropathy peripheral                                     False           6   17788\n"}
+,{"stream_name":"stdout","time":40.561026,"data":"                                                                       True            6   15609\n"}
+,{"stream_name":"stdout","time":40.561031065,"data":"             Occipital neuralgia                                       False           1   13628\n"}
+,{"stream_name":"stdout","time":40.561035975,"data":"                                                                       True            1   13626\n"}
+,{"stream_name":"stdout","time":40.561041103,"data":"             Optic ischaemic neuropathy                                False          10   16340\n"}
+,{"stream_name":"stdout","time":40.561045863,"data":"                                                                       True            1   11306\n"}
+,{"stream_name":"stdout","time":40.561050662,"data":"             Pain of skin                                              False           0     335\n"}
+,{"stream_name":"stdout","time":40.561055508,"data":"                                                                       True            3     166\n"}
+,{"stream_name":"stdout","time":40.561060412,"data":"             Paraesthesia                                              False          20   17191\n"}
+,{"stream_name":"stdout","time":40.561086982,"data":"                                                                       True           12   14221\n"}
+,{"stream_name":"stdout","time":40.561106115,"data":"             Paraesthesia oral                                         False           1     335\n"}
+,{"stream_name":"stdout","time":40.561111453,"data":"                                                                       True            0     166\n"}
+,{"stream_name":"stdout","time":40.561116511,"data":"             Peripheral sensorimotor neuropathy                        False           0    4825\n"}
+,{"stream_name":"stdout","time":40.561121598,"data":"                                                                       True            2    4825\n"}
+,{"stream_name":"stdout","time":40.56112658,"data":"             Peroneal nerve palsy                                      False           0   10419\n"}
+,{"stream_name":"stdout","time":40.561131481,"data":"                                                                       True            3    9762\n"}
+,{"stream_name":"stdout","time":40.561136342,"data":"             Polyneuropathy                                            False           3   14221\n"}
+,{"stream_name":"stdout","time":40.561141857,"data":"                                                                       True            1   14072\n"}
+,{"stream_name":"stdout","time":40.561146744,"data":"             Polyneuropathy alcoholic                                  False           0    8803\n"}
+,{"stream_name":"stdout","time":40.561151675,"data":"                                                                       True            1    8801\n"}
+,{"stream_name":"stdout","time":40.56115656,"data":"             Post herpetic neuralgia                                   False           1    1767\n"}
+,{"stream_name":"stdout","time":40.561160967,"data":"                                                                       True            0    1766\n"}
+,{"stream_name":"stdout","time":40.561165768,"data":"             Sensitive skin                                            False          95    1950\n"}
+,{"stream_name":"stdout","time":40.561170572,"data":"                                                                       True            4     469\n"}
+,{"stream_name":"stdout","time":40.561175418,"data":"             Skin burning sensation                                    False           0     335\n"}
+,{"stream_name":"stdout","time":40.561180366,"data":"                                                                       True            1     166\n"}
+,{"stream_name":"stdout","time":40.561184867,"data":"             Trigeminal neuralgia                                      False           5   14401\n"}
+,{"stream_name":"stdout","time":40.561189733,"data":"                                                                       True            0   13870\n"}
+,{"stream_name":"stdout","time":40.561194472,"data":"tirzepatide  Burning sensation                                         False           1   13294\n"}
+,{"stream_name":"stdout","time":40.561199244,"data":"             Carpal tunnel syndrome                                    False           9   16158\n"}
+,{"stream_name":"stdout","time":40.561204144,"data":"                                                                       True            1     234\n"}
+,{"stream_name":"stdout","time":40.561208924,"data":"             Chronic inflammatory demyelinating polyradiculoneuropathy False           1   13294\n"}
+,{"stream_name":"stdout","time":40.56121373,"data":"             Diabetic neuropathy                                       False          13   14731\n"}
+,{"stream_name":"stdout","time":40.561218792,"data":"             Dysaesthesia                                              False           3     593\n"}
+,{"stream_name":"stdout","time":40.56122818,"data":"                                                                       True            0      75\n"}
+,{"stream_name":"stdout","time":40.561233095,"data":"             Hemiparaesthesia                                          False           1   13294\n"}
+,{"stream_name":"stdout","time":40.56123788,"data":"             Hypoaesthesia                                             False          20   16985\n"}
+,{"stream_name":"stdout","time":40.561242734,"data":"                                                                       True            4    1051\n"}
+,{"stream_name":"stdout","time":40.561247798,"data":"             Hypoaesthesia oral                                        False           1     150\n"}
+,{"stream_name":"stdout","time":40.561252794,"data":"                                                                       True            0      75\n"}
+,{"stream_name":"stdout","time":40.561257311,"data":"             Intercostal neuralgia                                     False           2     593\n"}
+,{"stream_name":"stdout","time":40.561262155,"data":"                                                                       True            0      75\n"}
+,{"stream_name":"stdout","time":40.561266942,"data":"             Ischaemic neuropathy                                      False           2   13294\n"}
+,{"stream_name":"stdout","time":40.561271534,"data":"             Lumbosacral radiculoplexus neuropathy                     False           1   13294\n"}
+,{"stream_name":"stdout","time":40.56127629,"data":"             Neuralgia                                                 False           5   14305\n"}
+,{"stream_name":"stdout","time":40.56128127,"data":"                                                                       True            0     282\n"}
+,{"stream_name":"stdout","time":40.561285968,"data":"             Neuralgic amyotrophy                                      False           1   13294\n"}
+,{"stream_name":"stdout","time":40.561290855,"data":"             Neuropathic arthropathy                                   False           2   15190\n"}
+,{"stream_name":"stdout","time":40.561295751,"data":"                                                                       True            0     643\n"}
+,{"stream_name":"stdout","time":40.561300564,"data":"             Neuropathy peripheral                                     False           4   15289\n"}
+,{"stream_name":"stdout","time":40.561305688,"data":"             Occipital neuralgia                                       False           1    1896\n"}
+,{"stream_name":"stdout","time":40.561310747,"data":"                                                                       True            0     643\n"}
+,{"stream_name":"stdout","time":40.561315903,"data":"             Optic ischaemic neuropathy                                False           3   13449\n"}
+,{"stream_name":"stdout","time":40.561320851,"data":"                                                                       True            0      51\n"}
+,{"stream_name":"stdout","time":40.561325858000004,"data":"             Pain of skin                                              False           1     443\n"}
+,{"stream_name":"stdout","time":40.561330921,"data":"             Palmar-plantar erythrodysaesthesia syndrome               False           1   13294\n"}
+,{"stream_name":"stdout","time":40.561335817,"data":"             Paraesthesia                                              False           9   14258\n"}
+,{"stream_name":"stdout","time":40.561340625,"data":"                                                                       True            0     123\n"}
+,{"stream_name":"stdout","time":40.561345265,"data":"             Polyneuropathy                                            False           2   13294\n"}
+,{"stream_name":"stdout","time":40.561355186,"data":"             Sensitive skin                                            False           1     636\n"}
+,{"stream_name":"stdout","time":40.561360537,"data":"             Trigeminal neuralgia                                      False           4   14523\n"}
+,{"stream_name":"stdout","time":40.56136541,"data":"                                                                       True            1      75\n"}
+,{"stream_name":"stdout","time":40.571280037,"data":"                                                                                                                       affected  atrisk\n"}
+,{"stream_name":"stdout","time":40.571312982,"data":"nct         drug         group                                            term                                                         \n"}
+,{"stream_name":"stdout","time":40.571317662,"data":"NCT01179048 liraglutide  Liraglutide                                      Hyperaesthesia                                      1    4668\n"}
+,{"stream_name":"stdout","time":40.571321517,"data":"                         Placebo                                          Hyperaesthesia                                      0    4672\n"}
+,{"stream_name":"stdout","time":40.57132503,"data":"NCT01301092 dulaglutide  Part A: 0.1 mg IV LY2189265                      Dysaesthesia                                        0       6\n"}
+,{"stream_name":"stdout","time":40.571328222,"data":"                         Part B: 0.1 mg IV LY2189265                      Dysaesthesia                                        0      16\n"}
+,{"stream_name":"stdout","time":40.571331476,"data":"                         Part B: 1.5 mg SC LY2189265                      Dysaesthesia                                        1      16\n"}
+,{"stream_name":"stdout","time":40.571336439,"data":"                         Part C: 0.75 mg IM LY2189265                     Dysaesthesia                                        0       8\n"}
+,{"stream_name":"stdout","time":40.571341277,"data":"                         Part C: 0.75 mg SC LY2189265                     Dysaesthesia                                        0       8\n"}
+,{"stream_name":"stdout","time":40.571346111,"data":"NCT01870297 liraglutide  0.5 mg LY3025876                                 Burning sensation                                   0      15\n"}
+,{"stream_name":"stdout","time":40.571350855,"data":"                         1.5 mg LY3025876                                 Burning sensation                                   0       8\n"}
+,{"stream_name":"stdout","time":40.571355797,"data":"                         15 mg LY3025876                                  Burning sensation                                   0      10\n"}
+,{"stream_name":"stdout","time":40.571360657,"data":"                         5.0 mg LY3025876                                 Burning sensation                                   0       9\n"}
+,{"stream_name":"stdout","time":40.571365554,"data":"                         Placebo + Liraglutide                            Burning sensation                                   1      10\n"}
+,{"stream_name":"stdout","time":40.571370599,"data":"                         Placebo Part A                                   Burning sensation                                   0      11\n"}
+,{"stream_name":"stdout","time":40.571376439,"data":"                         Placebo Part B                                   Burning sensation                                   0       9\n"}
+,{"stream_name":"stdout","time":40.57138138,"data":"NCT02324842 liraglutide  Canagliflozin                                    Vaginal itching or foreskin pain                    2      15\n"}
+,{"stream_name":"stdout","time":40.571399624,"data":"                         Canagliflozin Plus Liraglutide                   Vaginal itching or foreskin pain                    0      15\n"}
+,{"stream_name":"stdout","time":40.571404643,"data":"                         Liraglutide                                      Vaginal itching or foreskin pain                    0      15\n"}
+,{"stream_name":"stdout","time":40.571407977,"data":"NCT03048578 liraglutide  Placebo                                          BURNING SENSATION AT INJECTION S                    0      43\n"}
+,{"stream_name":"stdout","time":40.571411427,"data":"                         Saxenda                                          BURNING SENSATION AT INJECTION S                    1      89\n"}
+,{"stream_name":"stdout","time":40.57141651,"data":"NCT03552757 semaglutide  Placebo                                          Hyperaesthesia                                      0     402\n"}
+,{"stream_name":"stdout","time":40.571421867,"data":"                         Semaglutide 1.0 mg                               Hyperaesthesia                                      0     402\n"}
+,{"stream_name":"stdout","time":40.571426659,"data":"                         Semaglutide 2.4 mg                               Hyperaesthesia                                      1     403\n"}
+,{"stream_name":"stdout","time":40.571431592,"data":"NCT03861039 tirzepatide  10 mg Tirzepatide                                Dysaesthesia                                        0     147\n"}
+,{"stream_name":"stdout","time":40.571436167,"data":"                                                                          Pain of skin                                        1     147\n"}
+,{"stream_name":"stdout","time":40.571440653,"data":"                         15 mg Tirzepatide                                Dysaesthesia                                        1     148\n"}
+,{"stream_name":"stdout","time":40.571445375,"data":"                                                                          Pain of skin                                        0     148\n"}
+,{"stream_name":"stdout","time":40.571450099,"data":"                         5 mg Tirzepatide                                 Dysaesthesia                                        0     148\n"}
+,{"stream_name":"stdout","time":40.571454512,"data":"                                                                          Pain of skin                                        0     148\n"}
+,{"stream_name":"stdout","time":40.571459682,"data":"NCT03861052 dulaglutide  0.75 mg Dulaglutide                              Sensitive skin                                      0     159\n"}
+,{"stream_name":"stdout","time":40.57146857,"data":"                         10 mg Tirzepatide                                Sensitive skin                                      0     158\n"}
+,{"stream_name":"stdout","time":40.571473425,"data":"                         15 mg Tirzepatide                                Sensitive skin                                      1     160\n"}
+,{"stream_name":"stdout","time":40.571478627,"data":"                         5 mg Tirzepatide                                 Sensitive skin                                      0     159\n"}
+,{"stream_name":"stdout","time":40.571483367,"data":"            tirzepatide  0.75 mg Dulaglutide                              Sensitive skin                                      0     159\n"}
+,{"stream_name":"stdout","time":40.571488109,"data":"                         10 mg Tirzepatide                                Sensitive skin                                      0     158\n"}
+,{"stream_name":"stdout","time":40.57149305,"data":"                         15 mg Tirzepatide                                Sensitive skin                                      1     160\n"}
+,{"stream_name":"stdout","time":40.571503043,"data":"                         5 mg Tirzepatide                                 Sensitive skin                                      0     159\n"}
+,{"stream_name":"stdout","time":40.571508147,"data":"NCT03914326 semaglutide  Oral Semaglutide                                 Hemihyperaesthesia                                  0    4825\n"}
+,{"stream_name":"stdout","time":40.571513057,"data":"                         Placebo                                          Hemihyperaesthesia                                  1    4825\n"}
+,{"stream_name":"stdout","time":40.571518052,"data":"NCT04255433 dulaglutide  1.5 mg Dulaglutide                               Burning sensation                                   0    6647\n"}
+,{"stream_name":"stdout","time":40.571523152,"data":"                                                                          Palmar-plantar erythrodysaesthesia syndrome         1    6647\n"}
+,{"stream_name":"stdout","time":40.57152801,"data":"                         Tirzepatide (MTD)                                Burning sensation                                   1    6647\n"}
+,{"stream_name":"stdout","time":40.571532857,"data":"                                                                          Palmar-plantar erythrodysaesthesia syndrome         0    6647\n"}
+,{"stream_name":"stdout","time":40.571538152,"data":"            tirzepatide  1.5 mg Dulaglutide                               Burning sensation                                   0    6647\n"}
+,{"stream_name":"stdout","time":40.571542125,"data":"                                                                          Palmar-plantar erythrodysaesthesia syndrome         1    6647\n"}
+,{"stream_name":"stdout","time":40.571545299,"data":"                         Tirzepatide (MTD)                                Burning sensation                                   1    6647\n"}
+,{"stream_name":"stdout","time":40.571548399,"data":"                                                                          Palmar-plantar erythrodysaesthesia syndrome         0    6647\n"}
+,{"stream_name":"stdout","time":40.57155165,"data":"NCT04515576 dulaglutide  0.3 mg LY3493269 QW                              Sensitive skin                                      0       8\n"}
+,{"stream_name":"stdout","time":40.571554772,"data":"                                                                          Skin burning sensation                              0       8\n"}
+,{"stream_name":"stdout","time":40.571557912,"data":"                         0.75/1.5/3 mg LY3493269 QW                       Sensitive skin                                      0      11\n"}
+,{"stream_name":"stdout","time":40.571561083,"data":"                                                                          Skin burning sensation                              7      11\n"}
+,{"stream_name":"stdout","time":40.571564175,"data":"                         1 mg LY3493269 QW                                Sensitive skin                                      0       8\n"}
+,{"stream_name":"stdout","time":40.571567267,"data":"                                                                          Skin burning sensation                              3       8\n"}
+,{"stream_name":"stdout","time":40.571570382,"data":"                         1.5 mg Dulaglutide QW                            Sensitive skin                                      0       8\n"}
+,{"stream_name":"stdout","time":40.571573492,"data":"                                                                          Skin burning sensation                              0       8\n"}
+,{"stream_name":"stdout","time":40.571576615,"data":"                         1.5/3/4/5 mg LY3493269 QW                        Sensitive skin                                      4      14\n"}
+,{"stream_name":"stdout","time":40.571581923,"data":"                                                                          Skin burning sensation                              7      14\n"}
+,{"stream_name":"stdout","time":40.571586826,"data":"                         Placebo                                          Sensitive skin                                      0       7\n"}
+,{"stream_name":"stdout","time":40.571591934,"data":"                                                                          Skin burning sensation                              0       7\n"}
+,{"stream_name":"stdout","time":40.571597108,"data":"NCT04844918 tirzepatide  10 mg Tirzepatide                                Dysaesthesia                                        1      73\n"}
+,{"stream_name":"stdout","time":40.571602012,"data":"                         15 mg Tirzepatide                                Dysaesthesia                                        1      77\n"}
+,{"stream_name":"stdout","time":40.571606692,"data":"                         Placebo                                          Dysaesthesia                                        0      75\n"}
+,{"stream_name":"stdout","time":40.571611185,"data":"NCT04881760 retatrutide  1 mg LY3437943                                   Allodynia                                           0      69\n"}
+,{"stream_name":"stdout","time":40.571615786,"data":"                                                                          Hyperaesthesia                                      0      69\n"}
+,{"stream_name":"stdout","time":40.571620652,"data":"                                                                          Sensitive skin                                      0      69\n"}
+,{"stream_name":"stdout","time":40.571625549,"data":"                         12 mg LY3437943 (2 mg)                           Allodynia                                           4      62\n"}
+,{"stream_name":"stdout","time":40.571630762,"data":"                                                                          Hyperaesthesia                                      2      62\n"}
+,{"stream_name":"stdout","time":40.571635709,"data":"                                                                          Sensitive skin                                      2      62\n"}
+,{"stream_name":"stdout","time":40.571640713,"data":"                         4 mg LY3437943                                   Allodynia                                           0      33\n"}
+,{"stream_name":"stdout","time":40.571645722,"data":"                                                                          Hyperaesthesia                                      1      33\n"}
+,{"stream_name":"stdout","time":40.571650719,"data":"                                                                          Sensitive skin                                      1      33\n"}
+,{"stream_name":"stdout","time":40.571655425,"data":"                         4 mg LY3437943 (2 mg)                            Allodynia                                           0      33\n"}
+,{"stream_name":"stdout","time":40.571659819,"data":"                                                                          Hyperaesthesia                                      2      33\n"}
+,{"stream_name":"stdout","time":40.571664766,"data":"                                                                          Sensitive skin                                      0      33\n"}
+,{"stream_name":"stdout","time":40.571670074,"data":"                         8 mg LY3437943 (2 mg)                            Allodynia                                           0      35\n"}
+,{"stream_name":"stdout","time":40.571675187,"data":"                                                                          Hyperaesthesia                                      1      35\n"}
+,{"stream_name":"stdout","time":40.571683847,"data":"                                                                          Sensitive skin                                      0      35\n"}
+,{"stream_name":"stdout","time":40.571689242,"data":"                         8 mg LY3437943 (4 mg)                            Allodynia                                           0      35\n"}
+,{"stream_name":"stdout","time":40.571693947,"data":"                                                                          Hyperaesthesia                                      1      35\n"}
+,{"stream_name":"stdout","time":40.571698779,"data":"                                                                          Sensitive skin                                      2      35\n"}
+,{"stream_name":"stdout","time":40.571703476,"data":"                         Placebo                                          Allodynia                                           0      70\n"}
+,{"stream_name":"stdout","time":40.571708265,"data":"                                                                          Hyperaesthesia                                      1      70\n"}
+,{"stream_name":"stdout","time":40.5717132,"data":"                                                                          Sensitive skin                                      0      70\n"}
+,{"stream_name":"stdout","time":40.571718292,"data":"NCT05051566 orforglipron Part A - 16 mg Capsule                           Hyperaesthesia                                      0      11\n"}
+,{"stream_name":"stdout","time":40.571723573,"data":"                         Part A - 16 mg Prototype 1 Tablet                Hyperaesthesia                                      0      10\n"}
+,{"stream_name":"stdout","time":40.571728764,"data":"                         Part A - 16 mg Prototype 2 Tablet                Hyperaesthesia                                      0      10\n"}
+,{"stream_name":"stdout","time":40.571733692,"data":"                         Part A - 2 mg Capsule                            Hyperaesthesia                                      0      12\n"}
+,{"stream_name":"stdout","time":40.571738728,"data":"                         Part A - 4 mg Capsule                            Hyperaesthesia                                      0      12\n"}
+,{"stream_name":"stdout","time":40.571744002,"data":"                         Part A - 8 mg Capsule                            Hyperaesthesia                                      0      12\n"}
+,{"stream_name":"stdout","time":40.571749492,"data":"                         Part B - 16 mg Prototype 2 Tablet + PPI          Hyperaesthesia                                      0      12\n"}
+,{"stream_name":"stdout","time":40.571754534,"data":"                         Part B - 16 mg Prototype 2 Tablet/Fed            Hyperaesthesia                                      0      12\n"}
+,{"stream_name":"stdout","time":40.571759835,"data":"                         Part B - 2 mg Capsule                            Hyperaesthesia                                      1      14\n"}
+,{"stream_name":"stdout","time":40.571764944,"data":"                         Part B - 4 mg Capsule                            Hyperaesthesia                                      0      14\n"}
+,{"stream_name":"stdout","time":40.571795702,"data":"                         Part B - 8 mg Capsule                            Hyperaesthesia                                      0      14\n"}
+,{"stream_name":"stdout","time":40.571801947,"data":"                         Part B -16 mg Prototype 2 Tablet/Fasted          Hyperaesthesia                                      1      14\n"}
+,{"stream_name":"stdout","time":40.571806855,"data":"NCT05086445 orforglipron 2 mg LY3502970 - Part A                          Hyperaesthesia                                      0      10\n"}
+,{"stream_name":"stdout","time":40.571815445,"data":"                         2(or 3)/3/6/12 mg LY3502970 QD - Part B          Hyperaesthesia                                      0      14\n"}
+,{"stream_name":"stdout","time":40.57182107,"data":"                         2(or 3)/3/6/12/24/36/45 mg LY3502970 QD - Part B Hyperaesthesia                                      2      18\n"}
+,{"stream_name":"stdout","time":40.571826161,"data":"                         2/3/6/8/12/24 mg LY3502970 QD - Part B           Hyperaesthesia                                      2      17\n"}
+,{"stream_name":"stdout","time":40.571831062,"data":"                         3 mg LY3502970 - Part A                          Hyperaesthesia                                      0       9\n"}
+,{"stream_name":"stdout","time":40.571836027,"data":"                         Placebo - Part A                                 Hyperaesthesia                                      0       4\n"}
+,{"stream_name":"stdout","time":40.571841022,"data":"                         Placebo QD - Part B                              Hyperaesthesia                                      0      11\n"}
+,{"stream_name":"stdout","time":40.571846115,"data":"NCT05132088 semaglutide  Oral Semaglutide 50 mg                           Hyperaesthesia                                     10     134\n"}
+,{"stream_name":"stdout","time":40.571851242,"data":"                         Oral Semaglutide Placebo                         Hyperaesthesia                                      0      66\n"}
+,{"stream_name":"stdout","time":40.57185678,"data":"NCT05486065 semaglutide  Placebo                                          Hyperaesthesia                                      0      59\n"}
+,{"stream_name":"stdout","time":40.571861946,"data":"                         Semaglutide 16.0 mg                              Hyperaesthesia                                      5      62\n"}
+,{"stream_name":"stdout","time":40.571867072,"data":"                         Semaglutide 2.0 mg                               Hyperaesthesia                                      0      60\n"}
+,{"stream_name":"stdout","time":40.571872154,"data":"                         Semaglutide 8.0 mg                               Hyperaesthesia                                      0      60\n"}
+,{"stream_name":"stdout","time":40.57187719,"data":"NCT05616013 semaglutide  10 mg/kg Bimagrumab + 1.0 mg Semaglutide         Allodynia                                           0      56\n"}
+,{"stream_name":"stdout","time":40.571882282,"data":"                                                                          Burning sensation                                   0      56\n"}
+,{"stream_name":"stdout","time":40.571887584,"data":"                                                                          Dysaesthesia                                        0      56\n"}
+,{"stream_name":"stdout","time":40.571892419,"data":"                                                                          Hyperaesthesia                                      0      56\n"}
+,{"stream_name":"stdout","time":40.57189748,"data":"                                                                          Hyperaesthesia teeth                                0      56\n"}
+,{"stream_name":"stdout","time":40.571902121,"data":"                                                                          Pain of skin                                        0      56\n"}
+,{"stream_name":"stdout","time":40.57190671,"data":"                                                                          Sensitive skin                                      1      56\n"}
+,{"stream_name":"stdout","time":40.571911543,"data":"                                                                          Skin burning sensation                              0      56\n"}
+,{"stream_name":"stdout","time":40.571920174,"data":"                         10 mg/kg Bimagrumab + 2.4 mg Semaglutide         Allodynia                                           1      55\n"}
+,{"stream_name":"stdout","time":40.571925408,"data":"                                                                          Burning sensation                                   1      55\n"}
+,{"stream_name":"stdout","time":40.571930329,"data":"                                                                          Dysaesthesia                                        0      55\n"}
+,{"stream_name":"stdout","time":40.571935768,"data":"                                                                          Hyperaesthesia                                      0      55\n"}
+,{"stream_name":"stdout","time":40.571940784,"data":"                                                                          Hyperaesthesia teeth                                0      55\n"}
+,{"stream_name":"stdout","time":40.571945881,"data":"                                                                          Pain of skin                                        0      55\n"}
+,{"stream_name":"stdout","time":40.571950892,"data":"                                                                          Sensitive skin                                      1      55\n"}
+,{"stream_name":"stdout","time":40.571955907,"data":"                                                                          Skin burning sensation                              0      55\n"}
+,{"stream_name":"stdout","time":40.571960985,"data":"                         10/30 mg/kg Bimagrumab                           Allodynia                                           0      56\n"}
+,{"stream_name":"stdout","time":40.57196614,"data":"                                                                          Burning sensation                                   1      56\n"}
+,{"stream_name":"stdout","time":40.571971105,"data":"                                                                          Dysaesthesia                                        0      56\n"}
+,{"stream_name":"stdout","time":40.571976059,"data":"                                                                          Hyperaesthesia                                      0      56\n"}
+,{"stream_name":"stdout","time":40.571981296,"data":"                                                                          Hyperaesthesia teeth                                1      56\n"}
+,{"stream_name":"stdout","time":40.571986075,"data":"                                                                          Pain of skin                                        0      56\n"}
+,{"stream_name":"stdout","time":40.571990892,"data":"                                                                          Sensitive skin                                      0      56\n"}
+,{"stream_name":"stdout","time":40.57199582,"data":"                                                                          Skin burning sensation                              0      56\n"}
+,{"stream_name":"stdout","time":40.572000358,"data":"                         30 mg/kg Bimagrumab                              Allodynia                                           0      57\n"}
+,{"stream_name":"stdout","time":40.572005067,"data":"                                                                          Burning sensation                                   0      57\n"}
+,{"stream_name":"stdout","time":40.572010355,"data":"                                                                          Dysaesthesia                                        0      57\n"}
+,{"stream_name":"stdout","time":40.572015775,"data":"                                                                          Hyperaesthesia                                      0      57\n"}
+,{"stream_name":"stdout","time":40.572024716,"data":"                                                                          Hyperaesthesia teeth                                0      57\n"}
+,{"stream_name":"stdout","time":40.572029742,"data":"                                                                          Pain of skin                                        0      57\n"}
+,{"stream_name":"stdout","time":40.572034768,"data":"                                                                          Sensitive skin                                      0      57\n"}
+,{"stream_name":"stdout","time":40.572039722,"data":"                                                                          Skin burning sensation                              0      57\n"}
+,{"stream_name":"stdout","time":40.572044748,"data":"                         30 mg/kg Bimagrumab + 1.0 mg Semaglutide         Allodynia                                           0      56\n"}
+,{"stream_name":"stdout","time":40.572049747,"data":"                                                                          Burning sensation                                   0      56\n"}
+,{"stream_name":"stdout","time":40.572054882,"data":"                                                                          Dysaesthesia                                        0      56\n"}
+,{"stream_name":"stdout","time":40.572059982,"data":"                                                                          Hyperaesthesia                                      0      56\n"}
+,{"stream_name":"stdout","time":40.572093259,"data":"                                                                          Hyperaesthesia teeth                                0      56\n"}
+,{"stream_name":"stdout","time":40.572098562,"data":"                                                                          Pain of skin                                        0      56\n"}
+,{"stream_name":"stdout","time":40.57210364,"data":"                                                                          Sensitive skin                                      1      56\n"}
+,{"stream_name":"stdout","time":40.572108707,"data":"                                                                          Skin burning sensation                              0      56\n"}
+,{"stream_name":"stdout","time":40.572113672,"data":"                         30 mg/kg Bimagrumab + 2.4 mg Semaglutide         Allodynia                                           0      55\n"}
+,{"stream_name":"stdout","time":40.572119399,"data":"                                                                          Burning sensation                                   0      55\n"}
+,{"stream_name":"stdout","time":40.572124434,"data":"                                                                          Dysaesthesia                                        1      55\n"}
+,{"stream_name":"stdout","time":40.572129432,"data":"                                                                          Hyperaesthesia                                      2      55\n"}
+,{"stream_name":"stdout","time":40.57213443,"data":"                                                                          Hyperaesthesia teeth                                0      55\n"}
+,{"stream_name":"stdout","time":40.5721395,"data":"                                                                          Pain of skin                                        0      55\n"}
+,{"stream_name":"stdout","time":40.572246272,"data":"                                                                          Sensitive skin                                      1      55\n"}
+,{"stream_name":"stdout","time":40.57225176,"data":"                                                                          Skin burning sensation                              0      55\n"}
+,{"stream_name":"stdout","time":40.572262954,"data":"                         Placebo + 1.0 mg Semaglutide                     Allodynia                                           0      55\n"}
+,{"stream_name":"stdout","time":40.572267848,"data":"                                                                          Burning sensation                                   0      55\n"}
+,{"stream_name":"stdout","time":40.572272802,"data":"                                                                          Dysaesthesia                                        0      55\n"}
+,{"stream_name":"stdout","time":40.57227769,"data":"                                                                          Hyperaesthesia                                      1      55\n"}
+,{"stream_name":"stdout","time":40.572282452,"data":"                                                                          Hyperaesthesia teeth                                0      55\n"}
+,{"stream_name":"stdout","time":40.572287275,"data":"                                                                          Pain of skin                                        0      55\n"}
+,{"stream_name":"stdout","time":40.57229197,"data":"                                                                          Sensitive skin                                      2      55\n"}
+,{"stream_name":"stdout","time":40.572297142,"data":"                                                                          Skin burning sensation                              1      55\n"}
+,{"stream_name":"stdout","time":40.572309154,"data":"                         Placebo + 2.4 mg Semaglutide                     Allodynia                                           0      56\n"}
+,{"stream_name":"stdout","time":40.572314572,"data":"                                                                          Burning sensation                                   0      56\n"}
+,{"stream_name":"stdout","time":40.572319715,"data":"                                                                          Dysaesthesia                                        0      56\n"}
+,{"stream_name":"stdout","time":40.57232463,"data":"                                                                          Hyperaesthesia                                      1      56\n"}
+,{"stream_name":"stdout","time":40.572329632,"data":"                                                                          Hyperaesthesia teeth                                0      56\n"}
+,{"stream_name":"stdout","time":40.572334602,"data":"                                                                          Pain of skin                                        2      56\n"}
+,{"stream_name":"stdout","time":40.5723397,"data":"                                                                          Sensitive skin                                      2      56\n"}
+,{"stream_name":"stdout","time":40.572344777,"data":"                                                                          Skin burning sensation                              0      56\n"}
+,{"stream_name":"stdout","time":40.572349902,"data":"                         Placebo/30 mg/kg Bimagrumab                      Allodynia                                           0      55\n"}
+,{"stream_name":"stdout","time":40.572354932,"data":"                                                                          Burning sensation                                   0      55\n"}
+,{"stream_name":"stdout","time":40.572361121,"data":"                                                                          Dysaesthesia                                        0      55\n"}
+,{"stream_name":"stdout","time":40.57236647,"data":"                                                                          Hyperaesthesia                                      0      55\n"}
+,{"stream_name":"stdout","time":40.57237595,"data":"                                                                          Hyperaesthesia teeth                                0      55\n"}
+,{"stream_name":"stdout","time":40.572380954,"data":"                                                                          Pain of skin                                        1      55\n"}
+,{"stream_name":"stdout","time":40.572385831,"data":"                                                                          Sensitive skin                                      0      55\n"}
+,{"stream_name":"stdout","time":40.572391417,"data":"                                                                          Skin burning sensation                              0      55\n"}
+,{"stream_name":"stdout","time":40.572396352,"data":"NCT05646706 semaglutide  Placebo                                          Hyperaesthesia                                      1     201\n"}
+,{"stream_name":"stdout","time":40.572401233,"data":"                                                                          Sensitive skin                                      0     201\n"}
+,{"stream_name":"stdout","time":40.5724062,"data":"                         Semaglutide 2.4 mg                               Hyperaesthesia                                      1     201\n"}
+,{"stream_name":"stdout","time":40.572411114,"data":"                                                                          Sensitive skin                                      0     201\n"}
+,{"stream_name":"stdout","time":40.572416225,"data":"                         Semaglutide 7.2 mg                               Hyperaesthesia                                     55    1004\n"}
+,{"stream_name":"stdout","time":40.572421155,"data":"                                                                          Sensitive skin                                     71    1004\n"}
+,{"stream_name":"stdout","time":40.572426172,"data":"NCT05649137 semaglutide  Placebo                                          Sensitive skin                                      0     102\n"}
+,{"stream_name":"stdout","time":40.572431114,"data":"                         Semaglutide 2.4 mg                               Sensitive skin                                      2     103\n"}
+,{"stream_name":"stdout","time":40.572435965,"data":"                         Semaglutide 7.2 mg                               Sensitive skin                                     18     307\n"}
+,{"stream_name":"stdout","time":40.57244096,"data":"NCT05931380 orforglipron 12 mg Orforglipron QD                            Dysaesthesia                                        0      57\n"}
+,{"stream_name":"stdout","time":40.572445854,"data":"                                                                          Skin burning sensation                              0      57\n"}
+,{"stream_name":"stdout","time":40.572450828,"data":"                         36 mg Orforglipron QD                            Dysaesthesia                                        1      60\n"}
+,{"stream_name":"stdout","time":40.572455912,"data":"                                                                          Skin burning sensation                              1      60\n"}
+,{"stream_name":"stdout","time":40.572461061,"data":"                         6 mg Orforglipron QD                             Dysaesthesia                                        0      61\n"}
+,{"stream_name":"stdout","time":40.572466272,"data":"                                                                          Skin burning sensation                              0      61\n"}
+,{"stream_name":"stdout","time":40.572474979,"data":"                         Placebo QD                                       Dysaesthesia                                        0      60\n"}
+,{"stream_name":"stdout","time":40.572479673,"data":"                                                                          Skin burning sensation                              0      60\n"}
+,{"stream_name":"stdout","time":40.572484387,"data":"NCT05971940 orforglipron 12 mg Orforglipron                               Burning sensation                                   0     137\n"}
+,{"stream_name":"stdout","time":40.572489208,"data":"                                                                          Skin burning sensation                              0     137\n"}
+,{"stream_name":"stdout","time":40.572494155,"data":"                         3 mg Orforglipron                                Burning sensation                                   1     143\n"}
+,{"stream_name":"stdout","time":40.572499408,"data":"                                                                          Skin burning sensation                              1     143\n"}
+,{"stream_name":"stdout","time":40.572504594,"data":"                         36 mg Orforglipron                               Burning sensation                                   1     141\n"}
+,{"stream_name":"stdout","time":40.572509477,"data":"                                                                          Skin burning sensation                              0     141\n"}
+,{"stream_name":"stdout","time":40.572514624,"data":"                         Placebo                                          Burning sensation                                   0     138\n"}
+,{"stream_name":"stdout","time":40.572519611,"data":"                                                                          Skin burning sensation                              0     138\n"}
+,{"stream_name":"stdout","time":40.572524498,"data":"NCT06010004 orforglipron 12 mg Orforglipron                               Hyperaesthesia                                      0     135\n"}
+,{"stream_name":"stdout","time":40.572529445,"data":"                                                                          Sensitive skin                                      0     135\n"}
+,{"stream_name":"stdout","time":40.572534522,"data":"                         3 mg Orforglipron                                Hyperaesthesia                                      0     132\n"}
+,{"stream_name":"stdout","time":40.572539549,"data":"                                                                          Sensitive skin                                      0     132\n"}
+,{"stream_name":"stdout","time":40.572544842,"data":"                         36 mg Orforglipron                               Hyperaesthesia                                      2     134\n"}
+,{"stream_name":"stdout","time":40.572549824,"data":"                                                                          Sensitive skin                                      2     134\n"}
+,{"stream_name":"stdout","time":40.572555151,"data":"NCT06109311 orforglipron 12 mg Orforglipron QD                            Dysaesthesia                                        0     132\n"}
+,{"stream_name":"stdout","time":40.572559995,"data":"                         3 mg Orforglipron QD                             Dysaesthesia                                        0     137\n"}
+,{"stream_name":"stdout","time":40.572564819,"data":"                         36 mg Orforglipron QD                            Dysaesthesia                                        1     135\n"}
+,{"stream_name":"stdout","time":40.57256942,"data":"                         Placebo                                          Dysaesthesia                                        0     140\n"}
+,{"stream_name":"stdout","time":40.572578277,"data":"NCT06124807 mazdutide    10 mg Mazdutide                                  Sensitive skin                                      3      47\n"}
+,{"stream_name":"stdout","time":40.572583282,"data":"                         16 mg Mazdutide                                  Sensitive skin                                      0      51\n"}
+,{"stream_name":"stdout","time":40.572587907,"data":"                         3/6 Milligrams (mg) Mazdutide                    Sensitive skin                                      1      32\n"}
+,{"stream_name":"stdout","time":40.572592662,"data":"                         Placebo                                          Sensitive skin                                      0      47\n"}
+,{"stream_name":"stdout","time":40.57259765,"data":"NCT06192108 orforglipron Dapagliflozin 10 mg                              Burning sensation                                   1     240\n"}
+,{"stream_name":"stdout","time":40.572602619,"data":"                                                                          Hyperaesthesia                                      0     240\n"}
+,{"stream_name":"stdout","time":40.572607559,"data":"                         Orforglipron 12 mg                               Burning sensation                                   0     241\n"}
+,{"stream_name":"stdout","time":40.572612485,"data":"                                                                          Hyperaesthesia                                      0     241\n"}
+,{"stream_name":"stdout","time":40.572617377,"data":"                         Orforglipron 3 mg                                Burning sensation                                   0     240\n"}
+,{"stream_name":"stdout","time":40.57262298,"data":"                                                                          Hyperaesthesia                                      0     240\n"}
+,{"stream_name":"stdout","time":40.572628027,"data":"                         Orforglipron 36 mg                               Burning sensation                                   0     241\n"}
+,{"stream_name":"stdout","time":40.572632947,"data":"                                                                          Hyperaesthesia                                      3     241\n"}
+,{"stream_name":"stdout","time":40.572637967,"data":"\n"}
+,{"stream_name":"stdout","time":40.572642598,"data":"weight rows: 470 trials: 99\n"}
+,{"stream_name":"stderr","time":43.596909528,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":43.596942886,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":43.907510921,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":43.907539836,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":45.652150662,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":46.910418274,"data":"[NbConvertApp] Writing 309847 bytes to __results__.html\n"}
+]

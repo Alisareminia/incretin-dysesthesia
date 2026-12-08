@@ -1,0 +1,160 @@
+[{"stream_name":"stdout","time":7.893553584,"data":"== BAX_B\n"}
+,{"stream_name":"stdout","time":8.330968652,"data":"   SEQN | Respondent sequence number\n"}
+,{"stream_name":"stdout","time":8.331005873,"data":"   WTSBA4YR | Balance Subsample 4 Year Mec Weight\n"}
+,{"stream_name":"stdout","time":8.331011516,"data":"   BAAEXSTS | Status of a MEC exam\n"}
+,{"stream_name":"stdout","time":8.331016008,"data":"   BAAEXCMT | Comment code for an exam\n"}
+,{"stream_name":"stdout","time":8.331020252,"data":"   BAQ110 | Can you stand on your own?\n"}
+,{"stream_name":"stdout","time":8.331024593,"data":"   BAQ120 | Do you have a leg brace?\n"}
+,{"stream_name":"stdout","time":8.331028883,"data":"   BAQ130 | Feeling dizzy or lightheaded now?\n"}
+,{"stream_name":"stdout","time":8.331037676,"data":"   BAXPFC11 | Cond 1 Trial 1 Feet together eyes open\n"}
+,{"stream_name":"stdout","time":8.331042555,"data":"   BAXFTC11 | Cond 1 Trial 1 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":8.331047162,"data":"   BAXPFC12 | Cond 1 Trial 2 Feet together eyes open\n"}
+,{"stream_name":"stdout","time":8.331161601,"data":"   BAXFTC12 | Cond 1 Trial 2 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":8.331189608,"data":"   BAXPFC21 | Cond 2 Trial 1 Feet together eyes closed\n"}
+,{"stream_name":"stdout","time":8.331238143,"data":"   BAXFTC21 | Cond 2 Trial 1 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":8.331269173,"data":"   BAXPFC22 | Cond 2 Trial 2 Feet together eyes closed\n"}
+,{"stream_name":"stdout","time":8.331274514,"data":"   BAXFTC22 | Cond 2 Trial 2 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":8.331279151,"data":"   BAXPFC31 | Cond 3 Trial 1 Foam Pad Eyes Open\n"}
+,{"stream_name":"stdout","time":8.331283618,"data":"   BAXFTC31 | Cond 3 Trial 1 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":8.331288195,"data":"   BAXPFC32 | Cond 3 Trial 2 Foam Pad Eyes Open\n"}
+,{"stream_name":"stdout","time":8.331292476,"data":"   BAXFTC32 | Cond 3 Trial 2 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":8.331296755,"data":"   BAXPFC41 | Cond 4 Trial 1 Foam Pad Eyes Closed\n"}
+,{"stream_name":"stdout","time":8.331304565,"data":"   BAXFTC41 | Cond 4 Trial 1 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":8.331309191,"data":"   BAXPFC42 | Cond 4 Trial 2 Foam Pad Eyes Closed\n"}
+,{"stream_name":"stdout","time":8.331313647,"data":"   BAXFTC42 | Cond 4 Trial 2 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":8.331360663,"data":"== BAQ_B\n"}
+,{"stream_name":"stdout","time":8.874886848,"data":"   SEQN | Respondent sequence number\n"}
+,{"stream_name":"stdout","time":8.874923484,"data":"   BAQ010 | Dizzy/balance/falling problems/past yr\n"}
+,{"stream_name":"stdout","time":8.874928683,"data":"   BAQ020A | Dizziness problems in past year\n"}
+,{"stream_name":"stdout","time":8.874933187,"data":"   BAQ020B | Balance problems in past year\n"}
+,{"stream_name":"stdout","time":8.874937599,"data":"   BAQ020C | Falling problems in past year\n"}
+,{"stream_name":"stdout","time":8.874941936,"data":"   BAQ030A | How long did dizziness last\n"}
+,{"stream_name":"stdout","time":8.874945999,"data":"   BAQ030B | How long did balance problem last\n"}
+,{"stream_name":"stdout","time":8.874950363,"data":"   BAQ040 | Get dizzy when turn over in bed\n"}
+,{"stream_name":"stdout","time":8.874954804,"data":"   BAQ060A | Off balance due to cold or flu\n"}
+,{"stream_name":"stdout","time":8.874959107,"data":"   BAQ060B | Off balance due to injury or accident\n"}
+,{"stream_name":"stdout","time":8.874963405,"data":"   BAQ060C | Off balance due to drugs or medicine\n"}
+,{"stream_name":"stdout","time":8.874988849,"data":"   BAQ060D | Off balance due to aging\n"}
+,{"stream_name":"stdout","time":8.875009732,"data":"   BAQ060E | Off balance due to surgery\n"}
+,{"stream_name":"stdout","time":8.875014493,"data":"   BAQ060F | Off balance due to hearing problem\n"}
+,{"stream_name":"stdout","time":8.875018746,"data":"   BAQ060G | Off balance due to vision problem\n"}
+,{"stream_name":"stdout","time":8.87502293,"data":"   BAQ060H | Nothing related to balance problem\n"}
+,{"stream_name":"stdout","time":8.875027179,"data":"   BAQ070 | Received treatment for dizziness/balance\n"}
+,{"stream_name":"stdout","time":8.87503173,"data":"   BAQ075 | How long ago were you treated\n"}
+,{"stream_name":"stdout","time":8.875046543,"data":"   BAQ080A | Did treatment involve medication\n"}
+,{"stream_name":"stdout","time":8.875060582,"data":"   BAQ080B | Did treatment involve surgery to ear\n"}
+,{"stream_name":"stdout","time":8.875077247,"data":"   BAQ080C | Did treatment involve other type surgery\n"}
+,{"stream_name":"stdout","time":8.875092339,"data":"   BAQ080D | Did treatment involve exercises\n"}
+,{"stream_name":"stdout","time":8.875117968,"data":"   BAQ090 | Treatment affect on dizziness/balance\n"}
+,{"stream_name":"stdout","time":8.875625447000001,"data":"   BAQ100 | Blood relative dizziness/balance problem\n"}
+,{"stream_name":"stdout","time":8.875652324,"data":"== BAX_C\n"}
+,{"stream_name":"stdout","time":9.135063206,"data":"   SEQN | Respondent sequence number\n"}
+,{"stream_name":"stdout","time":9.135111503,"data":"   BAAEXSTS | Status of a MEC exam\n"}
+,{"stream_name":"stdout","time":9.135116946,"data":"   BAAEXCMT | Comment code for an exam\n"}
+,{"stream_name":"stdout","time":9.135121576,"data":"   BAQ110 | Can you stand on your own?\n"}
+,{"stream_name":"stdout","time":9.135134476,"data":"   BAQ120 | Do you have a leg brace?\n"}
+,{"stream_name":"stdout","time":9.135248488,"data":"   BAQ130 | Feeling dizzy or lightheaded now?\n"}
+,{"stream_name":"stdout","time":9.135280028,"data":"   BAXPFC11 | Cond 1 Trial 1 Feet together eyes open\n"}
+,{"stream_name":"stdout","time":9.135285525,"data":"   BAXFTC11 | Cond 1 Trial 1 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":9.135290024,"data":"   BAXPFC12 | Cond 1 Trial 2 Feet together eyes open\n"}
+,{"stream_name":"stdout","time":9.135303256,"data":"   BAXFTC12 | Cond 1 Trial 2 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":9.135307983,"data":"   BAXPFC21 | Cond 2 Trial 1 Feet together eyes closed\n"}
+,{"stream_name":"stdout","time":9.1353125,"data":"   BAXFTC21 | Cond 2 Trial 1 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":9.135330862,"data":"   BAXPFC22 | Cond 2 Trial 2 Feet together eyes closed\n"}
+,{"stream_name":"stdout","time":9.135336318,"data":"   BAXFTC22 | Cond 2 Trial 2 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":9.135340914,"data":"   BAXPFC31 | Cond 3 Trial 1 Foam Pad Eyes Open\n"}
+,{"stream_name":"stdout","time":9.135345187,"data":"   BAXFTC31 | Cond 3 Trial 1 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":9.135349781,"data":"   BAXPFC32 | Cond 3 Trial 2 Foam Pad Eyes Open\n"}
+,{"stream_name":"stdout","time":9.135354122,"data":"   BAXFTC32 | Cond 3 Trial 2 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":9.135358698,"data":"   BAXPFC41 | Cond 4 Trial 1 Foam Pad Eyes Closed\n"}
+,{"stream_name":"stdout","time":9.135363084,"data":"   BAXFTC41 | Cond 4 Trial 1 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":9.135367908,"data":"   BAXPFC42 | Cond 4 Trial 2 Foam Pad Eyes Closed\n"}
+,{"stream_name":"stdout","time":9.135392998,"data":"   BAXFTC42 | Cond 4 Trial 2 Failure Time(seconds)\n"}
+,{"stream_name":"stdout","time":9.135396746,"data":"== BAQ_C\n"}
+,{"stream_name":"stdout","time":9.386973683,"data":"   SEQN | Respondent sequence number\n"}
+,{"stream_name":"stdout","time":9.387010843,"data":"   BAQ010 | Dizzy/balance/falling problems/past yr\n"}
+,{"stream_name":"stdout","time":9.387056405,"data":"   BAQ020A | Dizziness problems in past year\n"}
+,{"stream_name":"stdout","time":9.38706136,"data":"   BAQ020B | Balance problems in past year\n"}
+,{"stream_name":"stdout","time":9.387065768,"data":"   BAQ020C | Falling problems in past year\n"}
+,{"stream_name":"stdout","time":9.387070384,"data":"   BAQ030A | How long did dizziness last\n"}
+,{"stream_name":"stdout","time":9.387074988,"data":"   BAQ030B | How long did balance problem last\n"}
+,{"stream_name":"stdout","time":9.38707938,"data":"   BAQ040 | Get dizzy when turn over in bed\n"}
+,{"stream_name":"stdout","time":9.387083914,"data":"   BAQ050 | Off balance due to cold or flu\n"}
+,{"stream_name":"stdout","time":9.387090938,"data":"   BAQ060A | Off balance due to injury or accident\n"}
+,{"stream_name":"stdout","time":9.387095658,"data":"   BAQ060B | Off balance due to drugs or medicine\n"}
+,{"stream_name":"stdout","time":9.387100071,"data":"   BAQ060C | Off balance due to aging\n"}
+,{"stream_name":"stdout","time":9.387104334,"data":"   BAQ060D | Off balance due to surgery\n"}
+,{"stream_name":"stdout","time":9.387108693,"data":"   BAQ060E | Off balance due to hearing problem\n"}
+,{"stream_name":"stdout","time":9.387113774,"data":"   BAQ060F | Off balance due to vision problem\n"}
+,{"stream_name":"stdout","time":9.387118478,"data":"   BAQ060G | Nothing related to balance problem\n"}
+,{"stream_name":"stdout","time":9.387132396,"data":"   BAQ060H | Received treatment for dizziness/balance\n"}
+,{"stream_name":"stdout","time":9.387151794,"data":"   BAQ070 | How long ago were you treated\n"}
+,{"stream_name":"stdout","time":9.387175703,"data":"   BAQ075 | Did treatment involve medication\n"}
+,{"stream_name":"stdout","time":9.387211295,"data":"   BAQ080A | Did treatment involve surgery to ear\n"}
+,{"stream_name":"stdout","time":9.387217334,"data":"   BAQ080B | Did treatment involve other type surgery\n"}
+,{"stream_name":"stdout","time":9.387236515,"data":"   BAQ080C | Did treatment involve exercises\n"}
+,{"stream_name":"stdout","time":9.387270993,"data":"   BAQ080D | Treatment affect on dizziness/balance\n"}
+,{"stream_name":"stdout","time":9.387277175,"data":"   BAQ090 | Blood relative dizziness/balance problem\n"}
+,{"stream_name":"stdout","time":11.198495922,"data":"DEMO (21161, 47)\n"}
+,{"stream_name":"stdout","time":12.621714802,"data":"LEXPN (6270, 47)\n"}
+,{"stream_name":"stdout","time":13.919831158000001,"data":"DIQ (20115, 17)\n"}
+,{"stream_name":"stdout","time":15.247607385,"data":"BAX (6270, 23)\n"}
+,{"stream_name":"stdout","time":15.737352155,"data":"BAQ (6785, 24)\n"}
+,{"stream_name":"stdout","time":17.326083041,"data":"BMX (20120, 33)\n"}
+,{"stream_name":"stdout","time":17.827960546,"data":"GHB (14435, 2)\n"}
+,{"stream_name":"stdout","time":21.4799812,"data":"grp\n"}
+,{"stream_name":"stdout","time":21.480024018,"data":"insensate_PN    736\n"}
+,{"stream_name":"stdout","time":21.480030501,"data":"painful_PN      185\n"}
+,{"stream_name":"stdout","time":21.480035283,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":21.480046344,"data":"columns BAX/BAQ present: ['BAAEXSTS', 'BAAEXCMT', 'BAQ110', 'BAQ120', 'BAQ130', 'BAXPFC11', 'BAXFTC11', 'BAXPFC12', 'BAXFTC12', 'BAXPFC21', 'BAXFTC21', 'BAXPFC22', 'BAXFTC22', 'BAXPFC31', 'BAXFTC31', 'BAXPFC32', 'BAXFTC32', 'BAXPFC41', 'BAXFTC41', 'BAXPFC42', 'BAXFTC42', 'BAQ010', 'BAQ020A', 'BAQ020B', 'BAQ020C', 'BAQ030A', 'BAQ030B', 'BAQ040', 'BAQ060A', 'BAQ060B', 'BAQ060C', 'BAQ060D', 'BAQ060E', 'BAQ060F', 'BAQ060G', 'BAQ060H', 'BAQ070', 'BAQ075', 'BAQ080A', 'BAQ080B', 'BAQ080C', 'BAQ080D', 'BAQ090', 'BAQ100']\n"}
+,{"stream_name":"stdout","time":21.482786087,"data":"BAAEXSTS {1.0: 725, 3.0: 160, 2.0: 36}\n"}
+,{"stream_name":"stdout","time":21.48378219,"data":"BAAEXCMT {nan: 725, 1.0: 131, 2.0: 23, 99.0: 19, 4.0: 12, 3.0: 5, 7.0: 3, 56.0: 2}\n"}
+,{"stream_name":"stdout","time":21.484406607,"data":"BAQ110 {1.0: 818, nan: 73, 2.0: 30}\n"}
+,{"stream_name":"stdout","time":21.485259399,"data":"BAQ120 {2.0: 809, nan: 103, 1.0: 9}\n"}
+,{"stream_name":"stdout","time":21.485770518,"data":"BAQ130 {2.0: 761, nan: 112, 1.0: 48}\n"}
+,{"stream_name":"stdout","time":21.486223331,"data":"BAXPFC11 {1.0: 749, nan: 165, 2.0: 7}\n"}
+,{"stream_name":"stdout","time":21.486669538,"data":"BAXFTC11 {nan: 914, 2.0: 3, 13.0: 2, 4.0: 1, 10.0: 1}\n"}
+,{"stream_name":"stdout","time":21.487000018,"data":"BAXPFC12 {nan: 914, 2.0: 4, 1.0: 3}\n"}
+,{"stream_name":"stdout","time":21.487413793,"data":"BAXFTC12 {nan: 917, 2.0: 1, 7.0: 1, 1.0: 1, 5.397605346934028e-79: 1}\n"}
+,{"stream_name":"stdout","time":21.487928542,"data":"BAXPFC21 {1.0: 639, nan: 170, 2.0: 112}\n"}
+,{"stream_name":"stdout","time":21.488427458,"data":"BAXFTC21 {nan: 809, 2.0: 15, 4.0: 13, 3.0: 13, 5.0: 10, 9.0: 9, 11.0: 9, 6.0: 8}\n"}
+,{"stream_name":"stdout","time":21.488662749,"data":"BAXPFC22 {nan: 810, 2.0: 57, 1.0: 54}\n"}
+,{"stream_name":"stdout","time":21.489158765,"data":"BAXFTC22 {nan: 864, 4.0: 10, 2.0: 8, 3.0: 6, 8.0: 6, 5.0: 6, 9.0: 5, 13.0: 4}\n"}
+,{"stream_name":"stdout","time":21.489587779,"data":"BAXPFC31 {1.0: 642, nan: 240, 2.0: 39}\n"}
+,{"stream_name":"stdout","time":21.489883054,"data":"BAXFTC31 {nan: 882, 5.397605346934028e-79: 6, 2.0: 5, 6.0: 3, 3.0: 3, 1.0: 3, 15.0: 3, 20.0: 2}\n"}
+,{"stream_name":"stdout","time":21.490459723,"data":"BAXPFC32 {nan: 886, 2.0: 21, 1.0: 14}\n"}
+,{"stream_name":"stdout","time":21.490780729,"data":"BAXFTC32 {nan: 901, 5.397605346934028e-79: 4, 2.0: 3, 20.0: 2, 18.0: 2, 24.0: 1, 6.0: 1, 9.0: 1}\n"}
+,{"stream_name":"stdout","time":21.491242022,"data":"BAXPFC41 {2.0: 459, nan: 265, 1.0: 197}\n"}
+,{"stream_name":"stdout","time":21.491657717,"data":"BAXFTC41 {nan: 463, 3.0: 61, 4.0: 59, 2.0: 58, 5.0: 45, 6.0: 34, 1.0: 27, 10.0: 24}\n"}
+,{"stream_name":"stdout","time":21.492059931,"data":"BAXPFC42 {nan: 472, 2.0: 384, 1.0: 65}\n"}
+,{"stream_name":"stdout","time":21.492503131,"data":"BAXFTC42 {nan: 538, 2.0: 54, 3.0: 49, 4.0: 43, 5.0: 39, 6.0: 22, 10.0: 21, 8.0: 19}\n"}
+,{"stream_name":"stdout","time":21.493164908,"data":"BAQ010 {2.0: 626, 1.0: 295}\n"}
+,{"stream_name":"stdout","time":21.493679342,"data":"BAQ020A {nan: 626, 1.0: 195, 2.0: 99, 9.0: 1}\n"}
+,{"stream_name":"stdout","time":21.494262657,"data":"BAQ020B {nan: 626, 1.0: 220, 2.0: 74, 9.0: 1}\n"}
+,{"stream_name":"stdout","time":21.494637083,"data":"BAQ020C {nan: 626, 2.0: 181, 1.0: 113, 9.0: 1}\n"}
+,{"stream_name":"stdout","time":21.494943668,"data":"BAQ030A {nan: 726, 1.0: 132, 3.0: 48, 2.0: 15}\n"}
+,{"stream_name":"stdout","time":21.495432737,"data":"BAQ030B {nan: 701, 3.0: 102, 1.0: 99, 2.0: 17, 9.0: 2}\n"}
+,{"stream_name":"stdout","time":21.495808188,"data":"BAQ040 {nan: 626, 2.0: 254, 1.0: 39, 9.0: 2}\n"}
+,{"stream_name":"stdout","time":21.496254692,"data":"BAQ060A {nan: 888, 99.0: 21, 1.0: 12}\n"}
+,{"stream_name":"stdout","time":21.49654438,"data":"BAQ060B {nan: 901, 2.0: 20}\n"}
+,{"stream_name":"stdout","time":21.497009518,"data":"BAQ060C {nan: 864, 3.0: 57}\n"}
+,{"stream_name":"stdout","time":21.497475012,"data":"BAQ060D {nan: 798, 4.0: 123}\n"}
+,{"stream_name":"stdout","time":21.497711772,"data":"BAQ060E {nan: 910, 5.0: 11}\n"}
+,{"stream_name":"stdout","time":21.498216757,"data":"BAQ060F {nan: 874, 6.0: 47}\n"}
+,{"stream_name":"stdout","time":21.498439616,"data":"BAQ060G {nan: 885, 7.0: 36}\n"}
+,{"stream_name":"stdout","time":21.498914146,"data":"BAQ060H {nan: 867, 8.0: 54}\n"}
+,{"stream_name":"stdout","time":21.49935349,"data":"BAQ070 {2.0: 785, 1.0: 134, 9.0: 2}\n"}
+,{"stream_name":"stdout","time":21.499640593,"data":"BAQ075 {nan: 787, 1.0: 70, 2.0: 35, 3.0: 28, 9.0: 1}\n"}
+,{"stream_name":"stdout","time":21.50007128,"data":"BAQ080A {nan: 787, 1.0: 94, 2.0: 40}\n"}
+,{"stream_name":"stdout","time":21.500375289,"data":"BAQ080B {nan: 787, 2.0: 129, 1.0: 5}\n"}
+,{"stream_name":"stdout","time":21.500709356,"data":"BAQ080C {nan: 787, 2.0: 125, 1.0: 9}\n"}
+,{"stream_name":"stdout","time":21.501180893,"data":"BAQ080D {nan: 787, 2.0: 116, 1.0: 17, 9.0: 1}\n"}
+,{"stream_name":"stdout","time":21.501448287,"data":"BAQ090 {nan: 787, 1.0: 94, 3.0: 36, 2.0: 4}\n"}
+,{"stream_name":"stdout","time":21.501899671,"data":"BAQ100 {2.0: 724, 1.0: 128, 9.0: 69}\n"}
+,{"stream_name":"stderr","time":25.278195556,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":25.278229894,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":25.649085304,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":25.649119268,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":27.753712858,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":29.212450553,"data":"[NbConvertApp] Writing 295843 bytes to __results__.html\n"}
+]

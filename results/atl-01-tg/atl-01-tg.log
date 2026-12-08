@@ -1,0 +1,26 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+human magic bytes after gunzip: b'\x1f\x8b\x08\x00\x00\x00\x00\x00'
+class dgCMatrix 
+dim 32214 38028 
+ 
+human duplicated meta barcodes dropped: 0
+human barcodes matched 38028 of 38028
+SAVED panel_GSE197289_human_TG.csv.gz: 38028 cells; compartments {'non-neuronal': 34155, 'other neuron': 2401, 'nociceptor': 1328, 'TRPM8 neuron': 144}; targets missing []; null genes found 39/50; median total 2348
+mouse magic bytes after gunzip: b'\x1f\x8b\x08\x00\x00\x00\x00\x00'
+class dgCMatrix 
+dim 29820 96933 
+ 
+mouse duplicated meta barcodes dropped: 1270
+mouse barcodes matched 95663 of 96933
+SAVED panel_GSE197289_mouse_TG.csv.gz: 40199 cells; compartments {'non-neuronal': 27421, 'other neuron': 7848, 'nociceptor': 3201, 'TRPM8 neuron': 1729}; targets missing []; null genes found 45/50; median total 3154
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 331907 bytes to __results__.html

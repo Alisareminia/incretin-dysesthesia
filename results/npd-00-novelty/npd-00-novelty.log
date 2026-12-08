@@ -1,0 +1,30 @@
+[{"stream_name":"stderr","time":93.483751129,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":93.484383508,"data":"  File \"/usr/local/lib/python3.13/dist-packages/requests/models.py\", line 1116, in json\n"}
+,{"stream_name":"stderr","time":93.484408099,"data":"    return complexjson.loads(self.text, **kwargs)\n"}
+,{"stream_name":"stderr","time":93.484412208,"data":"           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":93.484415908,"data":"  File \"/usr/local/lib/python3.13/dist-packages/simplejson/__init__.py\", line 517, in loads\n"}
+,{"stream_name":"stderr","time":93.484419328,"data":"    return _default_decoder.decode(s)\n"}
+,{"stream_name":"stderr","time":93.484422188,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^\n"}
+,{"stream_name":"stderr","time":93.484425328,"data":"  File \"/usr/local/lib/python3.13/dist-packages/simplejson/decoder.py\", line 398, in decode\n"}
+,{"stream_name":"stderr","time":93.484428808,"data":"    obj, end = self.raw_decode(s)\n"}
+,{"stream_name":"stderr","time":93.484431588,"data":"               ~~~~~~~~~~~~~~~^^^\n"}
+,{"stream_name":"stderr","time":93.484434608,"data":"  File \"/usr/local/lib/python3.13/dist-packages/simplejson/decoder.py\", line 428, in raw_decode\n"}
+,{"stream_name":"stderr","time":93.484437759,"data":"    return self.scan_once(s, idx=_w(s, idx).end())\n"}
+,{"stream_name":"stderr","time":93.484440488,"data":"           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":93.484443659,"data":"simplejson.errors.JSONDecodeError: Expecting value: line 1 column 1 (char 0)\n"}
+,{"stream_name":"stderr","time":93.484446599,"data":"\n"}
+,{"stream_name":"stderr","time":93.484449668,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":93.484452788,"data":"\n"}
+,{"stream_name":"stderr","time":93.484455628,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":93.484775838,"data":"  File \"/kaggle/src/script.py\", line 16, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":93.484796198,"data":"    r=S.get(\"https://www.ebi.ac.uk/europepmc/webservices/rest/search\",params={\"query\":q,\"format\":\"json\",\"pageSize\":25,\"sort\":\"CITED desc\"},timeout=60).json()\n"}
+,{"stream_name":"stderr","time":93.484800908,"data":"  File \"/usr/local/lib/python3.13/dist-packages/requests/models.py\", line 1120, in json\n"}
+,{"stream_name":"stderr","time":93.484804588,"data":"    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)\n"}
+,{"stream_name":"stderr","time":93.484807958,"data":"requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)\n"}
+,{"stream_name":"stderr","time":96.235929605,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":96.235967656,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":96.633718713,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":96.633750293,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":99.01552418,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":100.401552279,"data":"[NbConvertApp] Writing 280376 bytes to __results__.html\n"}
+]

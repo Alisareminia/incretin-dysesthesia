@@ -1,0 +1,279 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+/kaggle/src/script.py:114: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  with tarfile.open(t) as tf: tf.extractall(d,members=[m for m in tf.getmembers() if "raw_feature" not in m.name and keep(m.name)])
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+GSE201653 (44499, 52636)
+/kaggle/src/script.py:128: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.scrublet(A,batch_key="sample"); nd=int(A.obs.predicted_doublet.sum()); A=A[~A.obs.predicted_doublet.values].copy(); print(gse,"scrublet doublets removed",nd)
+GSE201653 scrublet doublets removed 12
+/kaggle/src/script.py:99: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key="sample" if A.obs["sample"].nunique()>1 else None)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796654579.137990       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796654596.152920       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/kaggle/src/script.py:100: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:104: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=pd.DataFrame({g:s.groupby(A.obs.cl).mean() for g,s in D.items()})
+cluster marker fractions:
+     SCN10A  SCN9A  NEFH  PRDM12  CALCA  APOE  FABP7   DCN  PTPRC   MPZ  neuronal    noc
+cl                                                                                     
+0     0.02   0.02  0.07    0.01   0.15  1.00   0.73  0.02   0.00  0.59     False  False
+1     0.16   0.11  0.49    0.08   0.88  0.97   0.50  0.03   0.00  0.36     False  False
+2     0.02   0.02  0.11    0.02   0.17  0.97   0.55  0.02   0.00  0.32     False  False
+3     0.72   0.70  0.91    0.47   0.97  0.94   0.71  0.43   0.03  0.62      True   True
+4     0.28   0.23  0.59    0.17   0.87  1.00   0.89  0.11   0.00  0.68     False  False
+5     0.10   0.08  0.24    0.06   0.42  0.58   0.10  0.86   0.00  0.15     False  False
+6     0.26   0.20  0.59    0.15   0.89  0.79   0.36  0.21   0.01  0.34      True  False
+7     0.15   0.13  0.34    0.09   0.55  0.64   0.19  0.11   0.01  0.21     False  False
+8     0.13   0.12  0.29    0.07   0.47  0.91   0.26  0.08   0.00  0.66     False  False
+9     0.25   0.19  0.54    0.15   0.85  0.61   0.23  0.18   0.00  1.00     False  False
+10    0.99   0.98  0.80    0.89   0.95  0.90   0.50  0.26   0.01  0.39      True   True
+11    0.40   0.68  0.97    0.30   0.88  0.74   0.38  0.26   0.00  0.31      True   True
+12    0.03   0.02  0.06    0.01   0.13  0.36   0.05  0.03   0.00  1.00     False  False
+13    0.85   0.79  0.90    0.57   0.99  0.68   0.26  0.28   0.00  0.22      True   True
+14    0.94   0.97  0.75    0.85   0.99  0.87   0.48  0.37   0.01  0.40      True   True
+15    0.08   0.05  0.21    0.04   0.37  0.43   0.12  0.56   0.00  0.14     False  False
+16    0.98   1.00  0.62    0.83   0.78  0.82   0.42  0.16   0.02  0.30      True   True
+17    0.73   0.97  0.97    0.64   0.96  0.88   0.46  0.30   0.01  0.37      True   True
+18    0.93   0.81  0.69    0.59   0.97  0.68   0.26  0.12   0.01  0.20      True   True
+19    0.77   0.86  0.67    0.68   0.79  0.80   0.37  0.15   0.00  0.27      True   True
+20    0.17   0.13  0.39    0.07   0.57  0.62   0.19  0.94   0.01  0.23     False  False
+21    0.10   0.08  0.29    0.05   0.42  0.98   0.67  0.50   0.01  0.76     False  False
+22    0.12   0.09  0.29    0.06   0.53  0.62   0.11  0.08   0.52  0.13     False  False
+23    0.16   0.12  0.36    0.08   0.57  0.62   0.16  0.11   0.00  0.20     False  False
+24    0.29   0.98  0.65    0.69   0.73  0.78   0.37  0.20   0.01  0.32      True   True
+25    0.08   0.05  0.20    0.04   0.39  0.67   0.12  0.30   0.00  0.15     False  False
+26    1.00   0.98  0.71    0.94   0.90  0.84   0.46  0.33   0.01  0.45      True   True
+GSE201653 cluster median depth: {'cl0': 1684.0, 'cl1': 1670.0, 'cl10': 22807.0, 'cl11': 4096.0, 'cl12': 1146.0, 'cl13': 4191.0, 'cl14': 18546.0, 'cl15': 1875.0, 'cl16': 18318.0, 'cl17': 30712.0, 'cl18': 4125.0, 'cl19': 6410.0, 'cl2': 1393.0, 'cl20': 1517.0, 'cl21': 3070.0, 'cl22': 1139.0, 'cl23': 1362.0, 'cl24': 9992.0, 'cl25': 1782.0, 'cl26': 17239.0, 'cl3': 4515.0, 'cl4': 2867.0, 'cl5': 1446.0, 'cl6': 819.0, 'cl7': 1401.0, 'cl8': 1322.0, 'cl9': 1562.0}
+SAVED panel_GSE201653_Jung_mouse_DRG_no_depth_filter.csv.gz: 44487 cells; compartments {'non-neuronal': 30413, 'nociceptor': 11716, 'other neuron': 2358}; targets missing []; null genes found 46/50; median total 1896
+/kaggle/src/script.py:114: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  with tarfile.open(t) as tf: tf.extractall(d,members=[m for m in tf.getmembers() if "raw_feature" not in m.name and keep(m.name)])
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+GSE201585 (124881, 29324)
+/kaggle/src/script.py:128: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.scrublet(A,batch_key="sample"); nd=int(A.obs.predicted_doublet.sum()); A=A[~A.obs.predicted_doublet.values].copy(); print(gse,"scrublet doublets removed",nd)
+GSE201585 scrublet doublets removed 164
+/kaggle/src/script.py:99: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key="sample" if A.obs["sample"].nunique()>1 else None)
+/kaggle/src/script.py:100: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:104: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=pd.DataFrame({g:s.groupby(A.obs.cl).mean() for g,s in D.items()})
+cluster marker fractions:
+     SCN10A  SCN9A  NEFH  PRDM12  CALCA  APOE  FABP7   DCN  PTPRC   MPZ  neuronal    noc
+cl                                                                                     
+0     0.03   0.28  0.11    0.01   0.40  0.99   0.14  0.06   0.02  0.15     False  False
+1     0.03   0.27  0.09    0.01   0.37  1.00   0.24  0.05   0.02  0.21     False  False
+2     0.17   0.53  0.59    0.04   0.80  0.99   0.16  0.03   0.03  0.20     False  False
+3     0.02   0.12  0.06    0.01   0.29  0.89   0.04  0.86   0.02  0.07     False  False
+4     0.14   0.39  0.26    0.02   0.51  0.95   0.08  0.09   0.04  0.11     False  False
+5     0.16   0.55  0.23    0.03   0.56  1.00   0.48  0.19   0.28  0.38     False  False
+6     0.01   0.27  0.04    0.00   0.05  1.00   0.33  0.09   0.03  0.44     False  False
+7     0.12   0.63  0.71    0.03   0.60  0.93   0.07  0.07   0.02  0.07     False  False
+8     0.04   0.18  0.10    0.01   0.36  0.91   0.05  0.78   0.06  0.08     False  False
+9     0.50   0.84  0.61    0.07   0.82  0.90   0.03  0.01   0.01  0.05     False  False
+10    0.27   0.69  0.87    0.05   0.72  0.87   0.04  0.02   0.01  0.05     False  False
+11    0.04   0.17  0.12    0.01   0.37  0.96   0.06  0.09   0.59  0.07     False  False
+12    0.00   0.21  0.01    0.00   0.01  0.97   0.17  0.04   0.01  0.20     False  False
+13    0.01   0.22  0.06    0.00   0.28  1.00   0.15  0.10   0.04  0.11     False  False
+14    0.04   0.15  0.13    0.01   0.33  0.89   0.05  0.15   0.04  0.09     False  False
+15    0.42   0.91  0.16    0.10   0.88  0.95   0.08  0.07   0.03  0.08     False  False
+16    0.02   0.13  0.10    0.01   0.28  0.89   0.05  0.09   0.89  0.07     False  False
+17    0.05   0.19  0.14    0.01   0.32  0.90   0.08  0.11   0.04  0.97     False  False
+18    0.05   0.24  0.22    0.01   0.40  1.00   0.37  0.04   0.02  0.19     False  False
+19    0.02   0.16  0.09    0.00   0.27  0.95   0.06  0.87   0.05  0.10     False  False
+20    0.00   0.03  0.02    0.00   0.02  0.67   0.04  0.93   0.06  0.10     False  False
+21    0.04   0.44  0.15    0.01   0.27  1.00   0.77  0.12   0.05  0.53     False  False
+22    0.95   0.97  0.23    0.42   0.91  0.98   0.17  0.17   0.09  0.22     False  False
+23    0.01   0.11  0.05    0.01   0.25  0.91   0.04  0.54   0.06  0.08     False  False
+24    0.88   0.99  0.61    0.40   0.95  0.98   0.10  0.12   0.15  0.14      True   True
+25    0.18   0.79  0.25    0.06   0.98  0.90   0.06  0.08   0.04  0.06      True  False
+26    0.04   0.18  0.11    0.01   0.37  0.95   0.05  0.18   0.03  0.08     False  False
+27    0.21   0.53  0.67    0.03   0.92  0.91   0.04  0.44   0.01  0.04      True  False
+28    0.97   0.98  0.72    0.56   0.95  0.98   0.05  0.05   0.03  0.11      True   True
+29    0.31   0.86  0.32    0.08   0.93  1.00   0.28  0.08   0.05  0.22     False  False
+30    0.03   0.30  0.13    0.01   0.38  1.00   0.22  0.83   0.07  0.21     False  False
+31    0.35   0.87  0.57    0.14   0.70  0.99   0.12  0.12   0.09  0.17     False  False
+32    0.01   0.04  0.08    0.01   0.05  0.98   0.09  0.09   0.76  0.17     False  False
+GSE201585 cluster median depth: {'cl0': 1089.0, 'cl1': 1351.0, 'cl10': 3865.0, 'cl11': 1083.0, 'cl12': 1431.0, 'cl13': 1231.0, 'cl14': 1344.0, 'cl15': 4607.0, 'cl16': 854.0, 'cl17': 1749.0, 'cl18': 1302.0, 'cl19': 1465.0, 'cl2': 2578.0, 'cl20': 1718.0, 'cl21': 5738.0, 'cl22': 37586.0, 'cl23': 1292.0, 'cl24': 18893.0, 'cl25': 2194.0, 'cl26': 1464.0, 'cl27': 2403.0, 'cl28': 17552.0, 'cl29': 4175.0, 'cl3': 1152.0, 'cl30': 2244.0, 'cl31': 12255.0, 'cl32': 1686.0, 'cl4': 1056.0, 'cl5': 2965.0, 'cl6': 1977.0, 'cl7': 1849.0, 'cl8': 1114.0, 'cl9': 3815.0}
+SAVED panel_GSE201585_Jung_macaque_DRG_no_depth_filter.csv.gz: 124717 cells; compartments {'non-neuronal': 119371, 'nociceptor': 2821, 'other neuron': 2525}; targets missing []; null genes found 39/50; median total 1648
+/kaggle/src/script.py:114: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  with tarfile.open(t) as tf: tf.extractall(d,members=[m for m in tf.getmembers() if "raw_feature" not in m.name and keep(m.name)])
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+GSE201546 (47454, 26855)
+/kaggle/src/script.py:128: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.scrublet(A,batch_key="sample"); nd=int(A.obs.predicted_doublet.sum()); A=A[~A.obs.predicted_doublet.values].copy(); print(gse,"scrublet doublets removed",nd)
+GSE201546 scrublet doublets removed 15
+/kaggle/src/script.py:99: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key="sample" if A.obs["sample"].nunique()>1 else None)
+/kaggle/src/script.py:100: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:104: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=pd.DataFrame({g:s.groupby(A.obs.cl).mean() for g,s in D.items()})
+cluster marker fractions:
+     SCN10A  SCN9A  NEFH  PRDM12  APOE  FABP7   DCN  PTPRC   MPZ  neuronal    noc
+cl                                                                              
+0     0.01   0.02  0.10    0.02  1.00   0.14  0.02   0.00  0.21     False  False
+1     0.01   0.07  0.09    0.02  0.98   0.07  0.02   0.00  0.39     False  False
+2     0.03   0.09  0.43    0.19  1.00   0.16  0.03   0.00  0.14     False  False
+3     0.04   0.13  0.39    0.17  1.00   0.31  0.06   0.01  0.30     False  False
+4     0.17   0.47  0.76    0.45  1.00   0.25  0.11   0.01  0.33     False  False
+5     0.06   0.17  0.55    0.25  0.92   0.12  0.05   0.00  0.17     False  False
+6     0.03   0.27  0.99    0.19  0.69   0.05  0.02   0.00  0.07      True  False
+7     0.03   0.08  0.29    0.06  1.00   0.12  0.03   0.00  0.18     False  False
+8     0.50   0.77  0.73    0.57  0.93   0.18  0.13   0.02  0.29     False  False
+9     0.02   0.10  0.37    0.15  0.98   0.07  0.03   0.00  0.28     False  False
+10    0.24   0.62  0.87    0.62  0.84   0.05  0.04   0.00  0.10      True   True
+11    0.34   0.69  0.60    0.77  0.88   0.05  0.19   0.00  0.11     False  False
+12    0.00   0.03  0.14    0.04  0.99   0.05  0.02   0.00  1.00     False  False
+13    0.06   0.18  0.53    0.21  0.99   0.08  0.05   0.00  1.00     False  False
+14    0.07   0.48  0.75    0.28  0.83   0.05  0.02   0.00  0.11     False  False
+15    0.03   0.08  0.28    0.11  0.95   0.05  0.91   0.00  0.20     False  False
+16    0.04   0.09  0.31    0.14  0.86   0.07  0.09   0.01  0.19     False  False
+17    0.98   0.98  0.81    0.92  0.96   0.13  0.39   0.01  0.22      True   True
+18    0.01   0.02  0.17    0.06  0.84   0.03  0.56   0.01  0.15     False  False
+19    0.98   1.00  0.96    0.99  0.98   0.11  0.06   0.01  0.28      True   True
+20    0.04   0.09  0.30    0.13  0.96   0.05  0.06   0.65  0.23     False  False
+21    0.03   0.07  0.28    0.10  0.87   0.03  0.05   0.00  0.20     False  False
+22    0.30   0.70  0.60    0.67  0.90   0.04  0.03   0.00  0.10     False  False
+GSE201546 cluster median depth: {'cl0': 1900.0, 'cl1': 1356.0, 'cl10': 2971.0, 'cl11': 3400.0, 'cl12': 2414.0, 'cl13': 1874.0, 'cl14': 2484.0, 'cl15': 1694.0, 'cl16': 1667.0, 'cl17': 23032.0, 'cl18': 1887.0, 'cl19': 45344.0, 'cl2': 1610.0, 'cl20': 1349.0, 'cl21': 1306.0, 'cl22': 3045.0, 'cl3': 2408.0, 'cl4': 3379.0, 'cl5': 1007.0, 'cl6': 2253.0, 'cl7': 3152.0, 'cl8': 8762.0, 'cl9': 1130.0}
+SAVED panel_GSE201546_Jung_guinea_pig_DRG_no_depth_filter.csv.gz: 47439 cells; compartments {'non-neuronal': 41156, 'nociceptor': 3411, 'other neuron': 2872}; targets missing []; null genes found 29/50; median total 1944
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 318527 bytes to __results__.html

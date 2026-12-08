@@ -1,0 +1,57 @@
+[{"stream_name":"stdout","time":3.866267744,"data":"GSE168243 ['GSE168243_RAW.tar', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']\n"}
+,{"stream_name":"stdout","time":4.2167847290000005,"data":"!Series_title = Single nucleus transcriptomic analysis of human dorsal root ganglion neurons\n"}
+,{"stream_name":"stdout","time":4.216837587,"data":"!Series_summary = Somatosensory neurons with cell bodies in the dorsal root ganglia (DRG) project to the skin, muscles, bones, and viscera to detect touch and temperature as well as to mediate proprioception and many types of interoception. In addition, the somatosensory system conveys the clinically relevant noxious sensations of pain and itch. Here we used single nuclear transcriptomics to characterize the classes of human DRG neurons that detect these diverse types of stimuli. Notably, multiple types of human DRG neurons have transcriptomic features that resemble their mouse counterparts although expression of genes considered important for sensory function often differed between species. More unexpectedly, we demonstrated that several classes of mouse neurons have no direct equivalents in humans and human specific cell-types were also identified. This dataset should serve as a valuable resource for the community, for example as means of focusing translational efforts on molecules with conserved expression across species.\n"}
+,{"stream_name":"stdout","time":4.216854575,"data":"!Series_overall_design = Nuclei from dorsal root ganglia (DRG) from 5 organ donors (1 male, 4 female) were isolated.  One DRG was divided into two preparations (hDRG3 and hDRG5 are from the same donor).  Neuronal nuclei were purified with anti-NeuN antibody and single nucleus RNA-seq were performed with 10x Genomics method (v2 chemistry for hDRG1-hDRG3 and v3 chemistry for hDRG4-hDRG6).\n"}
+,{"stream_name":"stdout","time":4.216902565,"data":"!Series_sample_id = GSM5134537\n"}
+,{"stream_name":"stdout","time":4.216905755,"data":"!Series_sample_id = GSM5134538\n"}
+,{"stream_name":"stdout","time":4.216908693,"data":"!Series_sample_id = GSM5134539\n"}
+,{"stream_name":"stdout","time":4.216911691,"data":"!Series_sample_id = GSM5134540\n"}
+,{"stream_name":"stdout","time":4.216914542,"data":"!Series_sample_id = GSM5134541\n"}
+,{"stream_name":"stdout","time":4.216917372,"data":"!Series_sample_id = GSM5134542\n"}
+,{"stream_name":"stdout","time":4.216920442,"data":"!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE168nnn/GSE168243/suppl/GSE168243_RAW.tar\n"}
+,{"stream_name":"stdout","time":4.286242503,"data":"GSE201586 ['GSE201586_RAW.tar', 'GSE201586_humanallcelltypes.rds.gz', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']\n"}
+,{"stream_name":"stdout","time":4.581285205,"data":"!Series_title = Cross-species single-nuclei transcriptome atlas of dorsal root ganglion sensory neurons [humanDRG]\n"}
+,{"stream_name":"stdout","time":4.581339529,"data":"!Series_summary = Sensory neurons of the dorsal root ganglion (DRG) play a crucial role in maintaining tissue homeostasis by sensing and initiating responses to stimuli. While most preclinical studies of DRGs are conducted in rodents, much less is known about the mechanisms of sensory perception in primates. We generated a transcriptome atlas for mouse, guinea pig, cynomolgus monkey, and human DRGs using a framework that implements a common laboratory workflow (i.e sequencing technologies, laboratory protocols, and sample archival methods) and multiple data-integration approaches to generate accurate cross-species mappings of sensory neuron subtypes.\n"}
+,{"stream_name":"stdout","time":4.581347222,"data":"!Series_overall_design = Fresh or frozen DRG tissues from mouse, guinea pig, cynomologus monkey and human were collected and nuclei were isolated with FACS or density-gradient centrifugation and analyzed with snRNA-seq.\n"}
+,{"stream_name":"stdout","time":4.581369421,"data":"!Series_sample_id = GSM6068093\n"}
+,{"stream_name":"stdout","time":4.581373259,"data":"!Series_sample_id = GSM6068094\n"}
+,{"stream_name":"stdout","time":4.581376293,"data":"!Series_sample_id = GSM6068095\n"}
+,{"stream_name":"stdout","time":4.581379213,"data":"!Series_sample_id = GSM6068096\n"}
+,{"stream_name":"stdout","time":4.581382102,"data":"!Series_sample_id = GSM6068097\n"}
+,{"stream_name":"stdout","time":4.5813849300000005,"data":"!Series_sample_id = GSM6068098\n"}
+,{"stream_name":"stdout","time":4.581387922,"data":"!Series_sample_id = GSM6068099\n"}
+,{"stream_name":"stdout","time":4.581390768,"data":"!Series_sample_id = GSM6068100\n"}
+,{"stream_name":"stdout","time":4.581393596,"data":"!Series_sample_id = GSM6068101\n"}
+,{"stream_name":"stdout","time":4.581396445,"data":"!Series_sample_id = GSM6068102\n"}
+,{"stream_name":"stdout","time":4.581399521,"data":"!Series_sample_id = GSM6068103\n"}
+,{"stream_name":"stdout","time":4.581402393,"data":"!Series_sample_id = GSM6068104\n"}
+,{"stream_name":"stdout","time":4.581405265,"data":"!Series_sample_id = GSM6068105\n"}
+,{"stream_name":"stdout","time":4.58140821,"data":"!Series_sample_id = GSM6068106\n"}
+,{"stream_name":"stdout","time":4.581411213,"data":"!Series_sample_id = GSM6068107\n"}
+,{"stream_name":"stdout","time":4.581414056,"data":"!Series_sample_id = GSM6068108\n"}
+,{"stream_name":"stdout","time":4.581416903,"data":"!Series_sample_id = GSM6068109\n"}
+,{"stream_name":"stdout","time":4.581419781,"data":"!Series_sample_id = GSM6068110\n"}
+,{"stream_name":"stdout","time":4.581422913,"data":"!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE201nnn/GSE201586/suppl/GSE201586_RAW.tar\n"}
+,{"stream_name":"stdout","time":4.581455776,"data":"!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE201nnn/GSE201586/suppl/GSE201586_humanallcelltypes.rds.gz\n"}
+,{"stream_name":"stdout","time":4.670392665,"data":"GSE310000 ['GSE310000_RAW.tar', 'filelist.txt', 'https://www.hhs.gov/vulnerability-disclosure-policy/index.html']\n"}
+,{"stream_name":"stdout","time":5.005127495,"data":"!Series_title = snRNA-sequencing of two human dorsal root ganglia\n"}
+,{"stream_name":"stdout","time":5.005190873,"data":"!Series_summary = The dorsal root ganglion (DRG) integrates peripheral sensory signals and plays a central role in pain and neuropathy. Using single-nucleus RNA sequencing (snRNA-seq) of human DRG. We spearted 17 clusters and identified 6 major cell types, including sensory neurons and satellite glial cells (SGCs).\n"}
+,{"stream_name":"stdout","time":5.005201094,"data":"!Series_overall_design = We performed single-nucleus RNA sequencing (snRNA-seq) on 2 human DRG tissue\n"}
+,{"stream_name":"stdout","time":5.005206038,"data":"!Series_sample_id = GSM9286289\n"}
+,{"stream_name":"stdout","time":5.005210428,"data":"!Series_sample_id = GSM9286290\n"}
+,{"stream_name":"stdout","time":5.005215551,"data":"!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE310nnn/GSE310000/suppl/GSE310000_RAW.tar\n"}
+,{"stream_name":"stdout","time":6.120232409,"data":"Description                     SCN9A  SCN10A  GLP1R  CALCA  TRPV1   GCGR  PIEZO2  GIPR\n"}
+,{"stream_name":"stdout","time":6.120272063,"data":"Brain - Hypothalamus             7.51    0.00   0.39   0.16   6.79   0.05    1.14  2.04\n"}
+,{"stream_name":"stdout","time":6.120284971,"data":"Heart - Atrial Appendage         0.36    0.07   1.75   0.13   5.53   0.02    0.15  9.33\n"}
+,{"stream_name":"stdout","time":6.120290408,"data":"Lung                             1.73    0.00   0.33   0.65   6.32   0.15    7.95  5.79\n"}
+,{"stream_name":"stdout","time":6.120309231,"data":"Nerve - Tibial                   8.91    0.00   0.91   0.22  29.62  12.86    5.18  0.49\n"}
+,{"stream_name":"stdout","time":6.120314033,"data":"Pancreas                         1.28    0.00   4.68   0.13   4.66   0.76    0.70  4.78\n"}
+,{"stream_name":"stdout","time":6.120318531,"data":"Skin - Sun Exposed (Lower leg)   0.50    0.00   0.22   0.00   9.22   1.51    0.63  5.03\n"}
+,{"stream_name":"stdout","time":6.120323148,"data":"Stomach                          0.37    0.00   0.42   0.09   6.88   0.10    0.45  8.53\n"}
+,{"stream_name":"stderr","time":9.372959357,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":9.372998004,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":9.738836768,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":9.738866885,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11.932744227,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":13.35209901,"data":"[NbConvertApp] Writing 278993 bytes to __results__.html\n"}
+]

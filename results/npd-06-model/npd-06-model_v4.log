@@ -1,0 +1,140 @@
+[{"stream_name":"stdout","time":5.84422977,"data":"arms: 1221 trials: 418 listing trials: 23\n"}
+,{"stream_name":"stdout","time":5.8844760019999995,"data":"           arms      N  dys  listed\n"}
+,{"stream_name":"stdout","time":5.884506017,"data":"oral tier                          \n"}
+,{"stream_name":"stdout","time":5.884511477,"data":"0    0.0     46  17302    2       5\n"}
+,{"stream_name":"stdout","time":5.884515473,"data":"     1.0     29   4324    0       0\n"}
+,{"stream_name":"stdout","time":5.884519371,"data":"     2.0     38   9049    2       2\n"}
+,{"stream_name":"stdout","time":5.884523312,"data":"     3.0     34  16479    6       5\n"}
+,{"stream_name":"stdout","time":5.8845271310000005,"data":"     4.0      3   1371   89       3\n"}
+,{"stream_name":"stdout","time":5.884530902,"data":"     5.0      2    121    5       1\n"}
+,{"stream_name":"stdout","time":5.884534775,"data":"1    0.0     16   8033    0       1\n"}
+,{"stream_name":"stdout","time":5.884539194,"data":"     1.0     13   2880    0       0\n"}
+,{"stream_name":"stdout","time":5.884543125,"data":"     2.0     10   2023    0       0\n"}
+,{"stream_name":"stdout","time":5.884546996,"data":"     3.0     19  10463    0       0\n"}
+,{"stream_name":"stdout","time":5.884550697,"data":"     4.0      3    808    0       0\n"}
+,{"stream_name":"stdout","time":5.884554568,"data":"     5.0      8   2037   10       1\n"}
+,{"stream_name":"stdout","time":6.304298795,"data":"\n"}
+,{"stream_name":"stdout","time":6.304346548,"data":"### H1 primary (listing trials): arms=18, trials=6, events=114, censored arms=0, sigma=2.42, conv=True\n"}
+,{"stream_name":"stdout","time":6.306979701,"data":"         coef      se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":6.3070096079999995,"data":"const -4.1608  0.9314  0.0156  0.0025  0.0968  0.0000\n"}
+,{"stream_name":"stdout","time":6.307015545,"data":"tier   1.2382  0.2505  3.4494  2.1112  5.6359  0.0000\n"}
+,{"stream_name":"stdout","time":6.307020162,"data":"oral   0.2992  0.4742  1.3488  0.5324  3.4170  0.5281\n"}
+,{"stream_name":"stdout","time":7.330634961,"data":"\n"}
+,{"stream_name":"stdout","time":7.330677034,"data":"### H1 sens: censored all trials: arms=221, trials=91, events=114, censored arms=194, sigma=1.09, conv=True\n"}
+,{"stream_name":"stdout","time":7.33302241,"data":"         coef      se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":7.333050247,"data":"const -8.5671  1.0655  0.0002  0.0000  0.0015  0.0000\n"}
+,{"stream_name":"stdout","time":7.333055474,"data":"tier   1.2395  0.2271  3.4539  2.2133  5.3900  0.0000\n"}
+,{"stream_name":"stdout","time":7.333059783,"data":"oral  -1.7857  0.5824  0.1677  0.0536  0.5251  0.0022\n"}
+,{"stream_name":"stdout","time":7.645936548,"data":"\n"}
+,{"stream_name":"stdout","time":7.645974772,"data":"### H1 sens: dys_sum: arms=18, trials=6, events=174, censored arms=0, sigma=1.59, conv=True\n"}
+,{"stream_name":"stdout","time":7.648299588,"data":"         coef      se      OR      lo      hi    p\n"}
+,{"stream_name":"stdout","time":7.6483476580000005,"data":"const -4.7278  0.7926  0.0088  0.0019  0.0418  0.0\n"}
+,{"stream_name":"stdout","time":7.648354155,"data":"tier   1.4797  0.2367  4.3915  2.7614  6.9838  0.0\n"}
+,{"stream_name":"stdout","time":7.648358475,"data":"oral  -5.6085  0.8712  0.0037  0.0007  0.0202  0.0\n"}
+,{"stream_name":"stdout","time":9.238498646,"data":"\n"}
+,{"stream_name":"stdout","time":9.238545828,"data":"### H1 negative control: nausea (censored): arms=221, trials=91, events=10604, censored arms=8, sigma=0.83, conv=True\n"}
+,{"stream_name":"stdout","time":9.240892779,"data":"         coef      se      OR      lo      hi    p\n"}
+,{"stream_name":"stdout","time":9.240982629,"data":"const -2.6469  0.0266  0.0709  0.0673  0.0747  0.0\n"}
+,{"stream_name":"stdout","time":9.240989379,"data":"tier   0.4349  0.0090  1.5449  1.5178  1.5724  0.0\n"}
+,{"stream_name":"stdout","time":9.240993556,"data":"oral   0.3094  0.0392  1.3627  1.2620  1.4713  0.0\n"}
+,{"stream_name":"stdout","time":9.245892301,"data":"\n"}
+,{"stream_name":"stdout","time":9.245920292,"data":"H2 arms by class:\n"}
+,{"stream_name":"stdout","time":9.255171592,"data":"                           arms      N  dys  wl_mean  listed\n"}
+,{"stream_name":"stdout","time":9.25521406,"data":"cls          molecule                                       \n"}
+,{"stream_name":"stdout","time":9.255219958,"data":"GIP_GLP1     tirzepatide     16  11050    3     16.5       3\n"}
+,{"stream_name":"stdout","time":9.255224601,"data":"GIP_GLP1_GCG retatrutide      7    340   10     12.8       6\n"}
+,{"stream_name":"stdout","time":9.255229463,"data":"GLP1         albiglutide      8    270    0      0.8       0\n"}
+,{"stream_name":"stdout","time":9.255234019,"data":"             dulaglutide      2   6712    0      2.3       1\n"}
+,{"stream_name":"stdout","time":9.255238514,"data":"             exenatide        7    430    0      0.9       0\n"}
+,{"stream_name":"stdout","time":9.25524295,"data":"             liraglutide     25   5569    0      3.2       0\n"}
+,{"stream_name":"stdout","time":9.255247846,"data":"             orforglipron    23   3774    7      6.9      12\n"}
+,{"stream_name":"stdout","time":9.255252046,"data":"             semaglutide     78  30307  102      6.4       5\n"}
+,{"stream_name":"stdout","time":9.255256026,"data":"GLP1_GCG     mazdutide        3    130    4     12.8       3\n"}
+,{"stream_name":"stdout","time":9.25525995,"data":"             survodutide     10    611    0      6.4       0\n"}
+,{"stream_name":"stdout","time":9.830683363,"data":"\n"}
+,{"stream_name":"stdout","time":9.830723578,"data":"### H2 primary (listing trials): arms=30, trials=12, events=126, censored arms=0, sigma=1.04, conv=True\n"}
+,{"stream_name":"stdout","time":9.83387875,"data":"             coef      se      OR      lo       hi       p\n"}
+,{"stream_name":"stdout","time":9.833904561,"data":"const     -6.2376  0.9375  0.0020  0.0003   0.0123  0.0000\n"}
+,{"stream_name":"stdout","time":9.833907944,"data":"GIP       -0.2099  0.7139  0.8107  0.2001   3.2847  0.7687\n"}
+,{"stream_name":"stdout","time":9.833911133,"data":"GCG_noGIP  0.6291  1.2420  1.8760  0.1644  21.4026  0.6125\n"}
+,{"stream_name":"stdout","time":9.833936687,"data":"wl         0.7026  0.2984  2.0190  1.1250   3.6233  0.0185\n"}
+,{"stream_name":"stdout","time":9.833941101,"data":"abs_wt    -2.7857  1.0452  0.0617  0.0080   0.4785  0.0077\n"}
+,{"stream_name":"stdout","time":9.833945798,"data":"T2D        0.5229  0.5197  1.6870  0.6092   4.6719  0.3143\n"}
+,{"stream_name":"stdout","time":10.221966515,"data":"\n"}
+,{"stream_name":"stdout","time":10.222035492,"data":"### H2 primary (listing trials) | weight only: arms=30, trials=12, events=126, censored arms=0, sigma=1.04, conv=True\n"}
+,{"stream_name":"stdout","time":10.224454937,"data":"          coef      se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":10.224486403,"data":"const  -6.1650  0.9248  0.0021  0.0003  0.0129  0.0000\n"}
+,{"stream_name":"stdout","time":10.224492311,"data":"wl      0.6800  0.2906  1.9739  1.1167  3.4891  0.0193\n"}
+,{"stream_name":"stdout","time":10.2244972,"data":"abs_wt -2.8647  1.0265  0.0570  0.0076  0.4262  0.0053\n"}
+,{"stream_name":"stdout","time":10.224501823,"data":"T2D     0.4875  0.5157  1.6282  0.5926  4.4737  0.3445\n"}
+,{"stream_name":"stdout","time":11.862950788,"data":"\n"}
+,{"stream_name":"stdout","time":11.862999519,"data":"### H2 sens: censored all trials: arms=179, trials=88, events=126, censored arms=137, sigma=1.08, conv=True\n"}
+,{"stream_name":"stdout","time":11.865572388,"data":"             coef      se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":11.86563748,"data":"const     -7.0108  0.8064  0.0009  0.0002  0.0044  0.0000\n"}
+,{"stream_name":"stdout","time":11.865643931,"data":"GIP       -1.0691  0.6688  0.3433  0.0926  1.2734  0.1099\n"}
+,{"stream_name":"stdout","time":11.865648722,"data":"GCG_noGIP  0.2258  0.9888  1.2533  0.1804  8.7046  0.8194\n"}
+,{"stream_name":"stdout","time":11.865653274,"data":"wl         0.9190  0.2457  2.5067  1.5486  4.0574  0.0002\n"}
+,{"stream_name":"stdout","time":11.865658102,"data":"abs_wt    -1.9462  1.0411  0.1428  0.0186  1.0989  0.0616\n"}
+,{"stream_name":"stdout","time":11.865662157,"data":"T2D        0.2719  0.5514  1.3125  0.4454  3.8678  0.6219\n"}
+,{"stream_name":"stdout","time":12.973426976,"data":"\n"}
+,{"stream_name":"stdout","time":12.97346602,"data":"### H2 sens: censored all trials | weight only: arms=179, trials=88, events=126, censored arms=137, sigma=1.15, conv=True\n"}
+,{"stream_name":"stdout","time":12.976006277,"data":"          coef      se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":12.976047658,"data":"const  -6.9837  0.8334  0.0009  0.0002  0.0047  0.0000\n"}
+,{"stream_name":"stdout","time":12.976054449,"data":"wl      0.6743  0.2362  1.9627  1.2353  3.1185  0.0043\n"}
+,{"stream_name":"stdout","time":12.976058783,"data":"abs_wt -2.1243  1.0489  0.1195  0.0153  0.9338  0.0428\n"}
+,{"stream_name":"stdout","time":12.976063155,"data":"T2D     0.4846  0.4388  1.6235  0.6870  3.8364  0.2694\n"}
+,{"stream_name":"stdout","time":15.173725173,"data":"\n"}
+,{"stream_name":"stdout","time":15.173770834,"data":"### EXPL tirz+reta separate (listing): arms=30, trials=12, events=126, censored arms=0, sigma=0.73, conv=True\n"}
+,{"stream_name":"stdout","time":15.176526922,"data":"             coef      se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":15.176586899,"data":"const     -6.6715  0.9941  0.0013  0.0002  0.0089  0.0000\n"}
+,{"stream_name":"stdout","time":15.176593577,"data":"tirz      -2.0165  1.0324  0.1331  0.0176  1.0070  0.0508\n"}
+,{"stream_name":"stdout","time":15.176599073,"data":"reta       0.3572  0.8585  1.4294  0.2657  7.6900  0.6773\n"}
+,{"stream_name":"stdout","time":15.176603313,"data":"GCG_noGIP -0.2072  0.9716  0.8128  0.1211  5.4577  0.8311\n"}
+,{"stream_name":"stdout","time":15.176607683,"data":"wl         1.1110  0.3703  3.0373  1.4700  6.2756  0.0027\n"}
+,{"stream_name":"stdout","time":15.176611736,"data":"abs_wt    -2.6130  0.9319  0.0733  0.0118  0.4555  0.0051\n"}
+,{"stream_name":"stdout","time":15.176615739,"data":"T2D        0.6697  0.7450  1.9536  0.4536  8.4132  0.3687\n"}
+,{"stream_name":"stdout","time":17.204123814,"data":"\n"}
+,{"stream_name":"stdout","time":17.204171843,"data":"### EXPL tirz+reta separate (censored): arms=179, trials=88, events=126, censored arms=137, sigma=0.70, conv=True\n"}
+,{"stream_name":"stdout","time":17.207347311,"data":"             coef      se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":17.207376661,"data":"const     -7.3385  0.7768  0.0007  0.0001  0.0030  0.0000\n"}
+,{"stream_name":"stdout","time":17.207383171,"data":"tirz      -2.8787  0.7074  0.0562  0.0140  0.2249  0.0000\n"}
+,{"stream_name":"stdout","time":17.207387927,"data":"reta      -0.0614  0.6750  0.9404  0.2505  3.5307  0.9275\n"}
+,{"stream_name":"stdout","time":17.207407491,"data":"GCG_noGIP -0.3635  0.7803  0.6953  0.1506  3.2090  0.6414\n"}
+,{"stream_name":"stdout","time":17.207411673,"data":"wl         1.3133  0.2554  3.7185  2.2541  6.1344  0.0000\n"}
+,{"stream_name":"stdout","time":17.207421335,"data":"abs_wt    -2.1514  0.8566  0.1163  0.0217  0.6234  0.0120\n"}
+,{"stream_name":"stdout","time":17.207424899,"data":"T2D        0.6903  0.6034  1.9943  0.6112  6.5075  0.2526\n"}
+,{"stream_name":"stderr","time":18.741888047,"data":"/usr/local/lib/python3.13/dist-packages/pandas/core/arraylike.py:399: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":18.741921855,"data":"  result = getattr(ufunc, method)(*inputs, **kwargs)\n"}
+,{"stream_name":"stdout","time":18.743443883,"data":"\n"}
+,{"stream_name":"stdout","time":18.743469915,"data":"### EXPL semaglutide: tier + weight (censored): arms=75, trials=46, events=102, censored arms=70, sigma=0.25, conv=True\n"}
+,{"stream_name":"stdout","time":18.746050155,"data":"           coef          se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":18.746117506,"data":"const   -9.6750      1.8794  0.0001  0.0000  0.0025  0.0000\n"}
+,{"stream_name":"stdout","time":18.746128506,"data":"tier     1.2804      0.3970  3.5980  1.6525  7.8341  0.0013\n"}
+,{"stream_name":"stdout","time":18.746134143,"data":"wl       0.6566      0.2821  1.9282  1.1093  3.3517  0.0199\n"}
+,{"stream_name":"stdout","time":18.746139014,"data":"oral    -1.4516      0.5833  0.2342  0.0746  0.7347  0.0128\n"}
+,{"stream_name":"stdout","time":18.746143377,"data":"abs_wt -12.6458  73252.0224  0.0000  0.0000     inf  0.9999\n"}
+,{"stream_name":"stdout","time":18.748561342,"data":"\n"}
+,{"stream_name":"stdout","time":18.748589431,"data":"H3 arms:\n"}
+,{"stream_name":"stdout","time":18.75627351,"data":"                        arms      N  dys\n"}
+,{"stream_name":"stdout","time":18.756305822,"data":"molecule    listed_dys                  \n"}
+,{"stream_name":"stdout","time":18.756309761,"data":"semaglutide False         35  17682    0\n"}
+,{"stream_name":"stdout","time":18.756312616,"data":"            True           9   2330  110\n"}
+,{"stream_name":"stdout","time":18.756315344,"data":"tirzepatide False        111  12788    0\n"}
+,{"stream_name":"stdout","time":18.756318083,"data":"            True           9   7717    6\n"}
+,{"stream_name":"stdout","time":18.959906051,"data":"\n"}
+,{"stream_name":"stdout","time":18.959944658,"data":"### H3 primary (listing trials): arms=18, trials=10, events=116, censored arms=0, sigma=0.93, conv=True\n"}
+,{"stream_name":"stdout","time":18.962284671,"data":"         coef      se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":18.962338698,"data":"const -4.0465  0.4089  0.0175  0.0078  0.0390  0.0000\n"}
+,{"stream_name":"stdout","time":18.962346154,"data":"tirz  -2.3704  0.7961  0.0934  0.0196  0.4449  0.0029\n"}
+,{"stream_name":"stdout","time":19.452699967,"data":"\n"}
+,{"stream_name":"stdout","time":19.45276015,"data":"### H3 sens: censored all trials: arms=164, trials=77, events=116, censored arms=140, sigma=0.90, conv=True\n"}
+,{"stream_name":"stdout","time":19.454978771,"data":"         coef      se      OR      lo      hi       p\n"}
+,{"stream_name":"stdout","time":19.455028499,"data":"const -4.5339  0.4680  0.0107  0.0043  0.0269  0.0000\n"}
+,{"stream_name":"stdout","time":19.455034615,"data":"tirz  -2.3556  0.6813  0.0948  0.0250  0.3605  0.0005\n"}
+,{"stream_name":"stderr","time":22.562705499,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":22.562761872,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":22.894058094000002,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":22.894109114,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":24.787430374,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":26.017484986,"data":"[NbConvertApp] Writing 321928 bytes to __results__.html\n"}
+]

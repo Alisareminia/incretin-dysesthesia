@@ -1,0 +1,373 @@
+[{"stream_name":"stderr","time":15.510313156,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":15.51037505,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\n"}
+,{"stream_name":"stderr","time":15.510381659,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":15.510385086,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":15.510388249,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":15.51039135,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":39.886775058,"data":"/kaggle/src/script.py:44: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":39.88681349,"data":"  os.remove(f); A=sc.read_h5ad(\"/kaggle/working/islet.h5ad\")\n"}
+,{"stream_name":"stdout","time":40.347445477,"data":"ISLET (68484, 1910) obs cols: ['percent_mito', 'n_counts', 'log10_n_counts', 'log_n_counts', 'n_genes', 'log10_n_genes', 'batch', 'donor', 'norm_log_counts', 'log10_usable_counts', 'log_usable_counts', 'leiden', 'subset', 'anno', 'anno1', 'anno2']\n"}
+,{"stream_name":"stdout","time":40.368681216,"data":"                             percent_mito  n_counts  log10_n_counts  log_n_counts  n_genes  log10_n_genes batch donor  norm_log_counts  log10_usable_counts  log_usable_counts leiden subset  anno       anno1  anno2\n"}
+,{"stream_name":"stdout","time":40.368723011,"data":"HPAP_019_AAACCTGAGTTCGCAT-1      0.051821   29368.0        4.476382     10.307251     4491       3.652343     0   019         6.129798             3.130012           7.207119      2      2  beta  beta_adult  beta3\n"}
+,{"stream_name":"stdout","time":40.368731111,"data":"HPAP_019_AAACCTGCATATACGC-1      0.042090   54074.0        4.740749     10.915979     5863       3.768120     0   019         6.091280             3.378398           7.779048      4      4  beta  beta_adult  beta4\n"}
+,{"stream_name":"stdout","time":40.368737598,"data":"HPAP_019_AAACCTGGTTCATGGT-1      0.025212   11264.0        4.059299      9.346880     2437       3.386856     0   019         6.439171             2.848189           6.558198      2      2  beta  beta_adult  beta3\n"}
+,{"stream_name":"stdout","time":40.368744096,"data":"layers [None] raw False\n"}
+,{"stream_name":"stdout","time":40.421414182,"data":"integer counts: False max 63.818073\n"}
+,{"stream_name":"stdout","time":40.422020985,"data":"annotation candidates: ['leiden']\n"}
+,{"stream_name":"stdout","time":40.425041164,"data":"leiden {'0': 25317, '1': 14288, '2': 11842, '3': 7790, '4': 5598, '5': 2929, '6': 720}\n"}
+,{"stream_name":"stderr","time":44.884263274,"data":"/kaggle/src/script.py:71: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":44.88431211,"data":"  tf=tarfile.open(fileobj=io.BytesIO(r.content)); tf.extractall(d,members=[m for m in tf.getmembers() if \"raw_feature\" not in m.name])\n"}
+,{"stream_name":"stdout","time":44.896813504,"data":"GSE168243 FAILED: ValueError('No objects to concatenate')\n"}
+,{"stream_name":"stderr","time":111.829119275,"data":"/kaggle/src/script.py:71: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":111.829203137,"data":"  tf=tarfile.open(fileobj=io.BytesIO(r.content)); tf.extractall(d,members=[m for m in tf.getmembers() if \"raw_feature\" not in m.name])\n"}
+,{"stream_name":"stderr","time":112.24680139,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":112.246864657,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":113.361854496,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":113.361892009,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":113.402796171,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":113.402836687,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":113.761948422,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":113.762203804,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":114.125465709,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":114.125506159,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":114.167518642,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":114.167614958,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":114.281682661,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":114.281742967,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":115.035027943,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":115.035074392,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":115.075539301,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":115.075672723,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":115.321533721,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":115.321602985,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":115.986094503,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":115.98614933,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":116.025183167,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":116.025221642,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":116.255254135,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":116.255317785,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":116.762656154,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":116.762695551,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":116.799324575,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":116.799383422,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":116.969024314,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":116.969069424,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":117.745973125,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":117.746019138,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":117.78544522,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":117.785508377,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":118.078503563,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":118.078566086,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":120.072129467,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":120.0721728,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":120.108401447,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":120.108452101,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":120.841353175,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":120.841410131,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":122.79311531,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":122.793169414,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":122.832607663,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":122.832648658,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":123.52236889,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":123.522429332,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":124.115240101,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":124.115284214,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":124.153717691,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":124.153757856,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":124.296613611,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":124.296658676,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":125.794901025,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":125.794941852,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":125.834047047,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":125.834095049,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":126.159651582,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":126.159703679,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":127.349445445,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":127.349485849,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":127.391454212,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":127.391514774,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":127.69572158,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":127.695756477,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":129.5992008,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":129.599242351,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":129.637571598,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":129.63760739,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":130.086169308,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":130.086206811,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":131.441227788,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":131.441288484,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":131.479059445,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":131.479123078,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":131.791653753,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":131.791713831,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":132.875092093,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":132.875136804,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":132.914862207,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":132.914901054,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":133.164668887,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":133.164715014,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":133.982159512,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":133.982202777,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":134.019828318,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":134.019868584,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":134.207440992,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":134.207489635,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":135.379753439,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":135.379795988,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":135.41868555,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":135.418732943,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":135.696644986,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":135.696704762,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":137.239599469,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":137.239647981,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":137.28049114,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":137.280529481,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":137.633020687,"data":"/kaggle/src/script.py:76: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":137.63305908,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":138.455833655,"data":"/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.\n"}
+,{"stream_name":"stderr","time":138.455872222,"data":"  adata = adata.copy()\n"}
+,{"stream_name":"stderr","time":138.492739663,"data":"/kaggle/src/script.py:76: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']\n"}
+,{"stream_name":"stderr","time":138.492781531,"data":"  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs[\"sample\"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)\n"}
+,{"stream_name":"stderr","time":154.787046413,"data":"/kaggle/src/script.py:98: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.\n"}
+,{"stream_name":"stderr","time":154.787101501,"data":"  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key=\"sample\" if A.obs[\"sample\"].nunique()\u003e1 else None)\n"}
+,{"stream_name":"stderr","time":241.99504831,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":241.995125439,"data":"I0000 00:00:1796252831.776663       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":258.789008124,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":258.789049977,"data":"I0000 00:00:1796252848.573776       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":280.865627937,"data":"/kaggle/src/script.py:99: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.\n"}
+,{"stream_name":"stderr","time":280.865679866,"data":"  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added=\"cl\")\n"}
+,{"stream_name":"stderr","time":280.866731312,"data":"/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.\n"}
+,{"stream_name":"stderr","time":280.866773078,"data":"In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.\n"}
+,{"stream_name":"stderr","time":280.86678265,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2130.386620899,"data":"/kaggle/src/script.py:102: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.\n"}
+,{"stream_name":"stderr","time":2130.386845142,"data":"  frac=det.groupby(\"cl\").mean()\n"}
+,{"stream_name":"stdout","time":2130.549148246,"data":"GSE201586: 145035 nuclei; neurons 27638, nociceptors 2301; median UMI neurons 3491, non-neuronal 1800\n"}
+,{"stream_name":"stderr","time":2134.925135732,"data":"/kaggle/src/script.py:71: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":2134.925175633,"data":"  tf=tarfile.open(fileobj=io.BytesIO(r.content)); tf.extractall(d,members=[m for m in tf.getmembers() if \"raw_feature\" not in m.name])\n"}
+,{"stream_name":"stderr","time":2134.983637074,"data":"/kaggle/src/script.py:91: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":2134.983669793,"data":"  a=sc.read_10x_mtx(sd); a.var_names_make_unique(); a.obs[\"sample\"]=p[:10]; ads.append(a)\n"}
+,{"stream_name":"stderr","time":2140.257476623,"data":"/kaggle/src/script.py:91: FutureWarning: Import from `scanpy.io` instead\n"}
+,{"stream_name":"stderr","time":2140.257521566,"data":"  a=sc.read_10x_mtx(sd); a.var_names_make_unique(); a.obs[\"sample\"]=p[:10]; ads.append(a)\n"}
+,{"stream_name":"stderr","time":2142.608128435,"data":"/kaggle/src/script.py:98: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.\n"}
+,{"stream_name":"stderr","time":2142.608230464,"data":"  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key=\"sample\" if A.obs[\"sample\"].nunique()\u003e1 else None)\n"}
+,{"stream_name":"stderr","time":2148.733072571,"data":"/kaggle/src/script.py:99: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.\n"}
+,{"stream_name":"stderr","time":2148.733117743,"data":"  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added=\"cl\")\n"}
+,{"stream_name":"stderr","time":2148.733124434,"data":"/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.\n"}
+,{"stream_name":"stderr","time":2148.73313706,"data":"In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.\n"}
+,{"stream_name":"stderr","time":2148.733141994,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2170.464201978,"data":"/kaggle/src/script.py:102: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.\n"}
+,{"stream_name":"stderr","time":2170.464252103,"data":"  frac=det.groupby(\"cl\").mean()\n"}
+,{"stream_name":"stdout","time":2170.48334293,"data":"GSE310000: 11669 nuclei; neurons 8879, nociceptors 1382; median UMI neurons 2063, non-neuronal 1281\n"}
+,{"stream_name":"stdout","time":2175.065660977,"data":"SOMA (39757, 1136) median reads/neuron 145998 median genes 7726\n"}
+,{"stream_name":"stderr","time":2180.752659922,"data":"/kaggle/src/script.py:130: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":2180.752706084,"data":"  tarfile.open(f).extractall(\"/kaggle/working/bh\"); os.remove(f)\n"}
+,{"stream_name":"stdout","time":2201.042209586,"data":"[1] \"Seurat\"\n"}
+,{"stream_name":"stdout","time":2201.042257025,"data":"attr(,\"package\")\n"}
+,{"stream_name":"stdout","time":2201.042264831,"data":"[1] \"SeuratObject\"\n"}
+,{"stream_name":"stdout","time":2201.042270858,"data":"An object of class Seurat \n"}
+,{"stream_name":"stdout","time":2201.042276659,"data":"42354 features across 7393 samples within 1 assay \n"}
+,{"stream_name":"stdout","time":2201.042282045,"data":"Active assay: RNA (42354 features, 2000 variable features)\n"}
+,{"stream_name":"stdout","time":2201.042287018,"data":" 3 layers present: counts, data, scale.data\n"}
+,{"stream_name":"stdout","time":2201.042292033,"data":" 3 dimensional reductions calculated: pca, tsne, umap\n"}
+,{"stream_name":"stdout","time":2201.042297028,"data":"META COLS: orig.ident nCount_RNA nFeature_RNA percent.mt RNA_snn_res.0.5 seurat_clusters tSNE_1 tSNE_2 UMAP_1 UMAP_2 \n"}
+,{"stream_name":"stdout","time":2201.042302371,"data":"                   orig.ident nCount_RNA nFeature_RNA percent.mt\n"}
+,{"stream_name":"stdout","time":2201.042307396,"data":"AAACCCAAGAAGGGAT-1      pilot       1244          826          0\n"}
+,{"stream_name":"stdout","time":2201.042312266,"data":"AAACCCACATCGAGCC-1      pilot        922          618          0\n"}
+,{"stream_name":"stdout","time":2201.042317188,"data":"AAACCCAGTCCTACAA-1      pilot       1460          920          0\n"}
+,{"stream_name":"stdout","time":2201.042340405,"data":"                   RNA_snn_res.0.5 seurat_clusters       tSNE_1    tSNE_2\n"}
+,{"stream_name":"stdout","time":2201.042345888,"data":"AAACCCAAGAAGGGAT-1               4               4  15.13053565 26.197554\n"}
+,{"stream_name":"stdout","time":2201.042350996,"data":"AAACCCACATCGAGCC-1               1               1  -0.05642232  8.090025\n"}
+,{"stream_name":"stdout","time":2201.042354925,"data":"AAACCCAGTCCTACAA-1               0               0 -20.87543775 -7.639350\n"}
+,{"stream_name":"stdout","time":2201.042358956,"data":"                      UMAP_1     UMAP_2\n"}
+,{"stream_name":"stdout","time":2201.042362961,"data":"AAACCCAAGAAGGGAT-1  6.834744 -1.3403624\n"}
+,{"stream_name":"stdout","time":2201.042366881,"data":"AAACCCACATCGAGCC-1 -9.873110 -0.8458789\n"}
+,{"stream_name":"stdout","time":2201.042370786,"data":"AAACCCAGTCCTACAA-1 -4.582019 -3.7695032\n"}
+,{"stream_name":"stdout","time":2201.042374658,"data":"COL orig.ident \n"}
+,{"stream_name":"stdout","time":2201.042378482,"data":"\n"}
+,{"stream_name":"stdout","time":2201.042382179,"data":"pilot \n"}
+,{"stream_name":"stdout","time":2201.04238628,"data":" 7393 \n"}
+,{"stream_name":"stdout","time":2201.042390025,"data":"COL RNA_snn_res.0.5 \n"}
+,{"stream_name":"stdout","time":2201.04239413,"data":"\n"}
+,{"stream_name":"stdout","time":2201.042398588,"data":"   0    1    2    3    4    5    6    7    8    9   10   11   12   13   14   15 \n"}
+,{"stream_name":"stdout","time":2201.042403142,"data":"1510 1028  778  669  648  524  430  379  347  226  201  125  111  106   97   94 \n"}
+,{"stream_name":"stdout","time":2201.042407423,"data":"  16   17 \n"}
+,{"stream_name":"stdout","time":2201.042410996,"data":"  71   49 \n"}
+,{"stream_name":"stdout","time":2201.042415391,"data":"COL seurat_clusters \n"}
+,{"stream_name":"stdout","time":2201.042420105,"data":"\n"}
+,{"stream_name":"stdout","time":2201.042424735,"data":"   0    1    2    3    4    5    6    7    8    9   10   11   12   13   14   15 \n"}
+,{"stream_name":"stdout","time":2201.042429566,"data":"1510 1028  778  669  648  524  430  379  347  226  201  125  111  106   97   94 \n"}
+,{"stream_name":"stdout","time":2201.042433919,"data":"  16   17 \n"}
+,{"stream_name":"stdout","time":2201.042438309,"data":"  71   49 \n"}
+,{"stream_name":"stdout","time":2201.042442423,"data":"dims 42354 7393 \n"}
+,{"stream_name":"stdout","time":2201.042445927,"data":"\n"}
+,{"stream_name":"stdout","time":2201.042449577,"data":"Installing package into ‘/usr/local/lib/R/site-library’\n"}
+,{"stream_name":"stdout","time":2201.042455282,"data":"(as ‘lib’ is unspecified)\n"}
+,{"stream_name":"stdout","time":2201.042460034,"data":"also installing the dependencies ‘globals’, ‘listenv’, ‘parallelly’, ‘dotCall64’, ‘sp’, ‘future’, ‘future.apply’, ‘progressr’, ‘spam’, ‘RcppEigen’\n"}
+,{"stream_name":"stdout","time":2201.042467229,"data":"\n"}
+,{"stream_name":"stdout","time":2201.042471308,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/globals_0.20.0.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042478102,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/listenv_1.1.0.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042482659,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/parallelly_1.50.0.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042487537,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/dotCall64_1.2.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042492302,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/sp_2.2-4.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042502524,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/future_1.82.0.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042507409,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/future.apply_1.21.0.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042512066,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/progressr_1.1.0.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042517202,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/spam_2.11-4.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042521145,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/RcppEigen_0.3.4.0.2.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042525206,"data":"trying URL 'https://packagemanager.posit.co/cran/__linux__/noble/latest/src/contrib/SeuratObject_5.4.0.tar.gz'\n"}
+,{"stream_name":"stdout","time":2201.042529822,"data":"* installing *binary* package ‘globals’ ...\n"}
+,{"stream_name":"stdout","time":2201.042533704,"data":"* package ‘globals’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042565414,"data":"* DONE (globals)\n"}
+,{"stream_name":"stdout","time":2201.042569861,"data":"* installing *binary* package ‘listenv’ ...\n"}
+,{"stream_name":"stdout","time":2201.042574227,"data":"* package ‘listenv’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042578549,"data":"* DONE (listenv)\n"}
+,{"stream_name":"stdout","time":2201.042583109,"data":"* installing *binary* package ‘parallelly’ ...\n"}
+,{"stream_name":"stdout","time":2201.04258725,"data":"* package ‘parallelly’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042592093,"data":"* DONE (parallelly)\n"}
+,{"stream_name":"stdout","time":2201.042596356,"data":"* installing *binary* package ‘dotCall64’ ...\n"}
+,{"stream_name":"stdout","time":2201.042600977,"data":"* package ‘dotCall64’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042605711,"data":"* DONE (dotCall64)\n"}
+,{"stream_name":"stdout","time":2201.042609648,"data":"* installing *binary* package ‘sp’ ...\n"}
+,{"stream_name":"stdout","time":2201.04261365,"data":"* package ‘sp’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042617711,"data":"* DONE (sp)\n"}
+,{"stream_name":"stdout","time":2201.04262144,"data":"* installing *binary* package ‘progressr’ ...\n"}
+,{"stream_name":"stdout","time":2201.042625447,"data":"* package ‘progressr’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042629551,"data":"* DONE (progressr)\n"}
+,{"stream_name":"stdout","time":2201.042633373,"data":"* installing *binary* package ‘RcppEigen’ ...\n"}
+,{"stream_name":"stdout","time":2201.04263723,"data":"* package ‘RcppEigen’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042641265,"data":"* DONE (RcppEigen)\n"}
+,{"stream_name":"stdout","time":2201.042645318,"data":"* installing *binary* package ‘future’ ...\n"}
+,{"stream_name":"stdout","time":2201.042650368,"data":"* package ‘future’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042654488,"data":"* DONE (future)\n"}
+,{"stream_name":"stdout","time":2201.042658424,"data":"* installing *binary* package ‘spam’ ...\n"}
+,{"stream_name":"stdout","time":2201.042662427,"data":"* package ‘spam’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042672707,"data":"* DONE (spam)\n"}
+,{"stream_name":"stdout","time":2201.042676719,"data":"* installing *binary* package ‘future.apply’ ...\n"}
+,{"stream_name":"stdout","time":2201.042680607,"data":"* package ‘future.apply’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042684652,"data":"* DONE (future.apply)\n"}
+,{"stream_name":"stdout","time":2201.0426884,"data":"* installing *binary* package ‘SeuratObject’ ...\n"}
+,{"stream_name":"stdout","time":2201.042692501,"data":"* package ‘SeuratObject’ successfully unpacked and SHA256 sums checked\n"}
+,{"stream_name":"stdout","time":2201.042696493,"data":"* DONE (SeuratObject)\n"}
+,{"stream_name":"stdout","time":2201.042700231,"data":"\n"}
+,{"stream_name":"stdout","time":2201.042704341,"data":"The downloaded source packages are in\n"}
+,{"stream_name":"stdout","time":2201.042708808,"data":"\t‘/tmp/RtmpcQeF8B/downloaded_packages’\n"}
+,{"stream_name":"stdout","time":2201.042713959,"data":"\n"}
+,{"stream_name":"stdout","time":2201.056127976,"data":"BHUIYAN (7393, 4)\n"}
+,{"stream_name":"stdout","time":2201.125505978,"data":"\n"}
+,{"stream_name":"stdout","time":2201.125593895,"data":"==== GSE201586\n"}
+,{"stream_name":"stdout","time":2201.167706299,"data":"group    neurons  nociceptors  non-neuronal  other neurons\n"}
+,{"stream_name":"stdout","time":2201.167745685,"data":"gene                                                      \n"}
+,{"stream_name":"stdout","time":2201.167752105,"data":"GLP1R       0.09         0.39          0.13           0.07\n"}
+,{"stream_name":"stdout","time":2201.167757418,"data":"GIPR        0.20         1.22          0.11           0.10\n"}
+,{"stream_name":"stdout","time":2201.167762728,"data":"GCGR        0.37         2.96          1.10           0.13\n"}
+,{"stream_name":"stdout","time":2201.167767346,"data":"OPRM1       6.05        35.12          3.04           3.41\n"}
+,{"stream_name":"stdout","time":2201.167772011,"data":"OPRD1       1.71        11.95          0.27           0.78\n"}
+,{"stream_name":"stdout","time":2201.167776886,"data":"OPRK1       8.79         4.43          2.92           9.18\n"}
+,{"stream_name":"stdout","time":2201.16778187,"data":"CNR1        1.42         8.60          1.52           0.77\n"}
+,{"stream_name":"stdout","time":2201.167787559,"data":"ADRA2A      1.00         4.65          0.46           0.67\n"}
+,{"stream_name":"stdout","time":2201.167793277,"data":"ADRA2C      1.21         5.82          0.38           0.79\n"}
+,{"stream_name":"stdout","time":2201.167798884,"data":"SSTR2       0.47         1.43          0.57           0.39\n"}
+,{"stream_name":"stdout","time":2201.167804542,"data":"NPY2R       0.05         0.39          0.01           0.02\n"}
+,{"stream_name":"stdout","time":2201.167810119,"data":"MRGPRX1     0.10         0.65          0.01           0.05\n"}
+,{"stream_name":"stdout","time":2201.167926724,"data":"MRGPRD      0.01         0.00          0.00           0.01\n"}
+,{"stream_name":"stdout","time":2201.167937517,"data":"HRH1        4.86        29.12          5.44           2.66\n"}
+,{"stream_name":"stdout","time":2201.167943679,"data":"F2RL1       0.21         1.35          0.12           0.11\n"}
+,{"stream_name":"stdout","time":2201.167949434,"data":"TACR1       5.12        13.73          8.24           4.33\n"}
+,{"stream_name":"stdout","time":2201.167954948,"data":"P2RY1       2.45         8.04          1.99           1.94\n"}
+,{"stream_name":"stdout","time":2201.16796014,"data":"CHRM2       0.68         4.52          0.16           0.33\n"}
+,{"stream_name":"stdout","time":2201.167965397,"data":"CCKAR       0.21         1.96          0.02           0.06\n"}
+,{"stream_name":"stdout","time":2201.16799004,"data":"ALB         0.36         1.13          0.13           0.29\n"}
+,{"stream_name":"stdout","time":2201.167993974,"data":"INS         0.00         0.00          0.00           0.00\n"}
+,{"stream_name":"stdout","time":2201.167997735,"data":"GCG         0.00         0.00          0.00           0.00\n"}
+,{"stream_name":"stdout","time":2201.168001358,"data":"SFTPC       0.27         1.22          0.07           0.19\n"}
+,{"stream_name":"stdout","time":2201.168005187,"data":"MYH6        0.27         0.26          0.28           0.27\n"}
+,{"stream_name":"stdout","time":2201.168008703,"data":"TG          3.25         6.04          4.39           2.99\n"}
+,{"stream_name":"stdout","time":2201.16801353,"data":"PRL         0.04         0.00          0.01           0.04\n"}
+,{"stream_name":"stdout","time":2201.168018306,"data":"SCN10A      6.85        48.33          1.45           3.09\n"}
+,{"stream_name":"stdout","time":2201.168023732,"data":"CALCA      13.11        53.54         14.66           9.44\n"}
+,{"stream_name":"stdout","time":2201.168028277,"data":"TAC1       11.57        46.20         15.53           8.43\n"}
+,{"stream_name":"stdout","time":2201.169084618,"data":"PRDM12      4.88        29.51          1.36           2.64\n"}
+,{"stream_name":"stdout","time":2201.169118948,"data":"\n"}
+,{"stream_name":"stdout","time":2201.169124816,"data":"==== GSE202491 human islet snRNA-seq\n"}
+,{"stream_name":"stdout","time":2201.18988615,"data":"group   all nuclei  leiden=0  leiden=1  leiden=2  leiden=3  leiden=4  leiden=5  leiden=6\n"}
+,{"stream_name":"stdout","time":2201.189922871,"data":"gene                                                                                    \n"}
+,{"stream_name":"stdout","time":2201.189928205,"data":"GLP1R         8.73      1.09     18.06      8.57     20.80      5.38      6.08      1.67\n"}
+,{"stream_name":"stdout","time":2201.189932598,"data":"GCGR          5.82      1.60      3.30     14.07     13.22      2.59      8.40      2.92\n"}
+,{"stream_name":"stdout","time":2201.189936503,"data":"ADRA2A        6.46      1.30     13.09     12.65      5.43      3.00      4.37      1.53\n"}
+,{"stream_name":"stdout","time":2201.189940736,"data":"ALB           2.29      2.41      1.43      4.49      0.99      0.75      2.53      4.17\n"}
+,{"stream_name":"stdout","time":2201.189944912,"data":"PRSS1         7.31      9.36      3.15     11.59      2.97      3.09     10.58     14.03\n"}
+,{"stream_name":"stdout","time":2201.190103526,"data":"\n"}
+,{"stream_name":"stdout","time":2201.190147161,"data":"==== GSE249746 deep single-soma\n"}
+,{"stream_name":"stdout","time":2201.204901508,"data":"group    SCN10A/PRDM12-positive neurons  neurons\n"}
+,{"stream_name":"stdout","time":2201.204937111,"data":"gene                                            \n"}
+,{"stream_name":"stdout","time":2201.20494313,"data":"GLP1R                              3.09     3.43\n"}
+,{"stream_name":"stdout","time":2201.204948345,"data":"GIPR                               6.87     6.87\n"}
+,{"stream_name":"stdout","time":2201.204952429,"data":"GCGR                               3.65     3.08\n"}
+,{"stream_name":"stdout","time":2201.204956928,"data":"OPRM1                             72.65    57.13\n"}
+,{"stream_name":"stdout","time":2201.204961295,"data":"OPRD1                             47.41    39.61\n"}
+,{"stream_name":"stdout","time":2201.204965742,"data":"OPRK1                             22.30    20.60\n"}
+,{"stream_name":"stdout","time":2201.20497016,"data":"CNR1                              35.62    38.12\n"}
+,{"stream_name":"stdout","time":2201.204973926,"data":"ADRA2A                            24.26    24.82\n"}
+,{"stream_name":"stdout","time":2201.204995619,"data":"ADRA2C                            19.35    15.76\n"}
+,{"stream_name":"stdout","time":2201.205000753,"data":"SSTR2                              4.21     7.66\n"}
+,{"stream_name":"stdout","time":2201.205005704,"data":"NPY2R                              1.12     1.14\n"}
+,{"stream_name":"stdout","time":2201.205009757,"data":"MRGPRX1                           34.08    24.65\n"}
+,{"stream_name":"stdout","time":2201.205014558,"data":"MRGPRD                            13.18     8.63\n"}
+,{"stream_name":"stdout","time":2201.205019462,"data":"HRH1                              67.60    52.73\n"}
+,{"stream_name":"stdout","time":2201.205024523,"data":"F2RL1                             10.38     7.48\n"}
+,{"stream_name":"stdout","time":2201.205029104,"data":"TACR1                              5.19     5.19\n"}
+,{"stream_name":"stdout","time":2201.205033137,"data":"P2RY1                             39.27    34.68\n"}
+,{"stream_name":"stdout","time":2201.205037714,"data":"CHRM2                              7.43    11.80\n"}
+,{"stream_name":"stdout","time":2201.205042595,"data":"CCKAR                             39.83    43.66\n"}
+,{"stream_name":"stdout","time":2201.205047312,"data":"ALB                                2.95     3.17\n"}
+,{"stream_name":"stdout","time":2201.205051859,"data":"INS                                0.00     0.00\n"}
+,{"stream_name":"stdout","time":2201.205055537,"data":"GCG                                0.98     1.23\n"}
+,{"stream_name":"stdout","time":2201.205059251,"data":"SFTPC                              7.57    12.24\n"}
+,{"stream_name":"stdout","time":2201.205063183,"data":"MYH6                               2.81     3.26\n"}
+,{"stream_name":"stdout","time":2201.205066797,"data":"TG                                 7.99     7.57\n"}
+,{"stream_name":"stdout","time":2201.205071124,"data":"PRL                                0.84     0.70\n"}
+,{"stream_name":"stdout","time":2201.205074704,"data":"SCN10A                            98.88    81.16\n"}
+,{"stream_name":"stdout","time":2201.205078821,"data":"CALCA                             98.60    90.58\n"}
+,{"stream_name":"stdout","time":2201.205082511,"data":"TAC1                              57.50    49.03\n"}
+,{"stream_name":"stdout","time":2201.205086219,"data":"PRDM12                            87.24    60.21\n"}
+,{"stream_name":"stdout","time":2201.205103242,"data":"\n"}
+,{"stream_name":"stdout","time":2201.205107254,"data":"==== GSE310000\n"}
+,{"stream_name":"stdout","time":2201.22992531,"data":"group    neurons  nociceptors  non-neuronal  other neurons\n"}
+,{"stream_name":"stdout","time":2201.229965215,"data":"gene                                                      \n"}
+,{"stream_name":"stdout","time":2201.229971347,"data":"GLP1R       0.10         0.43          0.22           0.04\n"}
+,{"stream_name":"stdout","time":2201.229976467,"data":"GIPR        0.25         1.01          0.36           0.11\n"}
+,{"stream_name":"stdout","time":2201.229981497,"data":"GCGR        1.21         4.70          0.90           0.56\n"}
+,{"stream_name":"stdout","time":2201.229986232,"data":"OPRM1      19.43        44.43          2.80          14.82\n"}
+,{"stream_name":"stdout","time":2201.229990968,"data":"OPRD1       6.83        29.23          1.00           2.69\n"}
+,{"stream_name":"stdout","time":2201.229995055,"data":"OPRK1       2.26         1.81          0.47           2.35\n"}
+,{"stream_name":"stdout","time":2201.229999074,"data":"CNR1        1.70         7.67          0.39           0.60\n"}
+,{"stream_name":"stdout","time":2201.230002944,"data":"ADRA2A      0.21         0.65          0.04           0.13\n"}
+,{"stream_name":"stdout","time":2201.230024859,"data":"ADRA2C      0.42         1.66          0.07           0.19\n"}
+,{"stream_name":"stdout","time":2201.230029464,"data":"SSTR2       0.80         1.52          0.86           0.67\n"}
+,{"stream_name":"stdout","time":2201.230034053,"data":"NPY2R       0.00         0.00          0.04           0.00\n"}
+,{"stream_name":"stdout","time":2201.230039365,"data":"MRGPRX1     0.81         3.62          0.07           0.29\n"}
+,{"stream_name":"stdout","time":2201.230043516,"data":"MRGPRD      0.00         0.00          0.00           0.00\n"}
+,{"stream_name":"stdout","time":2201.230047951,"data":"HRH1       18.16        38.57          8.89          14.39\n"}
+,{"stream_name":"stdout","time":2201.230052501,"data":"F2RL1       0.68         2.89          0.14           0.27\n"}
+,{"stream_name":"stdout","time":2201.23005679,"data":"TACR1       9.45        10.35          9.28           9.28\n"}
+,{"stream_name":"stdout","time":2201.230061081,"data":"P2RY1       3.28         5.64          0.54           2.84\n"}
+,{"stream_name":"stdout","time":2201.230065566,"data":"CHRM2       0.54         2.24          0.50           0.23\n"}
+,{"stream_name":"stdout","time":2201.23007033,"data":"CCKAR       0.59         1.52          0.00           0.41\n"}
+,{"stream_name":"stdout","time":2201.230074733,"data":"ALB         0.59         2.10          0.18           0.31\n"}
+,{"stream_name":"stdout","time":2201.23007909,"data":"INS         0.00         0.00          0.00           0.00\n"}
+,{"stream_name":"stdout","time":2201.230083254,"data":"GCG         0.02         0.00          0.00           0.03\n"}
+,{"stream_name":"stdout","time":2201.230087829,"data":"SFTPC       0.33         1.23          0.04           0.16\n"}
+,{"stream_name":"stdout","time":2201.230091754,"data":"MYH6        0.08         0.07          0.07           0.08\n"}
+,{"stream_name":"stdout","time":2201.230096343,"data":"TG          4.66         8.03          3.05           4.04\n"}
+,{"stream_name":"stdout","time":2201.230100515,"data":"PRL         0.02         0.00          0.07           0.03\n"}
+,{"stream_name":"stdout","time":2201.23010488,"data":"SCN10A     35.11        73.44          5.77          28.04\n"}
+,{"stream_name":"stdout","time":2201.230109121,"data":"CALCA      15.38        34.80          3.44          11.80\n"}
+,{"stream_name":"stdout","time":2201.230112718,"data":"TAC1       73.38        64.40         21.79          75.03\n"}
+,{"stream_name":"stdout","time":2201.230117098,"data":"PRDM12      8.27        37.84          0.79           2.81\n"}
+,{"stream_name":"stderr","time":2209.513276557,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2209.513322723,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2209.867782491,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2209.867829418,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2211.056808103,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2212.036331802,"data":"[NbConvertApp] Writing 349259 bytes to __results__.html\n"}
+]

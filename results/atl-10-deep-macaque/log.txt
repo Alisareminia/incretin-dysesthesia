@@ -1,0 +1,23 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+GSE201585 (124881, 29324) raw files 16
+GSE201585 Jung macaque DRG scrublet removed 164
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796662584.225954       8 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796662598.077711       8 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+GSE201585 Jung macaque DRG res 0.5 {'non-neuronal': 123724, 'nociceptor': 993}
+GSE201585 Jung macaque DRG res 1.0 {'non-neuronal': 119371, 'nociceptor': 2821, 'other neuron': 2525}
+GSE201585 Jung macaque DRG res 2.0 {'non-neuronal': 116396, 'other neuron': 6572, 'nociceptor': 1749}
+WARNING: adata.X seems to be already log-transformed.
+GSE201585 Jung macaque DRG DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 405744 bytes to __results__.html

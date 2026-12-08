@@ -1,0 +1,1 @@
+{"id":"alisaremi/npd-20-detect-fig","title":"npd-20-detect-fig","code_file":"npd-20-detect-fig.py","language":"python","kernel_type":"script","is_private":true,"enable_gpu":false,"enable_tpu":false,"enable_internet":false,"dataset_sources":[],"competition_sources":[],"kernel_sources":["alisaremi/npd-18-detect","alisaremi/npd-19-thin"],"model_sources":[]}

@@ -1,0 +1,141 @@
+[{"stream_name":"stdout","time":6.694996456,"data":"unique trials with results: 509\n"}
+,{"stream_name":"stdout","time":9.533027489,"data":"(1741, 25) trials: 509 trials listing dys term: 25\n"}
+,{"stream_name":"stdout","time":9.5342222,"data":"molecule\n"}
+,{"stream_name":"stdout","time":9.534249948,"data":"other            316\n"}
+,{"stream_name":"stdout","time":9.53425387,"data":"placebo          316\n"}
+,{"stream_name":"stdout","time":9.534256939,"data":"semaglutide      195\n"}
+,{"stream_name":"stdout","time":9.534275948,"data":"liraglutide      194\n"}
+,{"stream_name":"stdout","time":9.534280697,"data":"orforglipron     194\n"}
+,{"stream_name":"stdout","time":9.534285131,"data":"exenatide        160\n"}
+,{"stream_name":"stdout","time":9.534289316,"data":"tirzepatide      121\n"}
+,{"stream_name":"stdout","time":9.534293827,"data":"dulaglutide      117\n"}
+,{"stream_name":"stdout","time":9.53429838,"data":"albiglutide       39\n"}
+,{"stream_name":"stdout","time":9.53430282,"data":"lixisenatide      33\n"}
+,{"stream_name":"stdout","time":9.534307093,"data":"LY3493269         16\n"}
+,{"stream_name":"stdout","time":9.534311891,"data":"retatrutide       13\n"}
+,{"stream_name":"stdout","time":9.534316866,"data":"survodutide       13\n"}
+,{"stream_name":"stdout","time":9.534321134,"data":"cagrilintide       5\n"}
+,{"stream_name":"stdout","time":9.534325221,"data":"cagrisema          3\n"}
+,{"stream_name":"stdout","time":9.534329101,"data":"efpeglenatide      3\n"}
+,{"stream_name":"stdout","time":9.534332999,"data":"mazdutide          3\n"}
+,{"stream_name":"stdout","time":9.534822771,"data":"arms with weight %: 306 placebo-adjusted: 245\n"}
+,{"stream_name":"stdout","time":9.554050094,"data":"              nct      pop      molecule   oral  dose_mg  combo     N  dys_max  dys_sum  wt_pct  wt_pl_adj                                             group\n"}
+,{"stream_name":"stdout","time":9.554083231,"data":"23    NCT05646706  obesity   semaglutide  False     7.20  False  1004       71      126  -19.50     -15.70                                Semaglutide 7.2 mg\n"}
+,{"stream_name":"stdout","time":9.554090945,"data":"24    NCT05646706  obesity   semaglutide  False     2.40  False   201        1        1     NaN        NaN                                Semaglutide 2.4 mg\n"}
+,{"stream_name":"stdout","time":9.554099842,"data":"25    NCT05646706  obesity       placebo  False      NaN  False   201        1        1   -3.80       0.00                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554103028,"data":"154   NCT05649137      T2D   semaglutide  False     7.20  False   307       18       18  -13.50      -9.50                                Semaglutide 7.2 mg\n"}
+,{"stream_name":"stdout","time":9.554106048,"data":"155   NCT05649137      T2D   semaglutide  False     2.40  False   103        2        2  -10.70      -6.70                                Semaglutide 2.4 mg\n"}
+,{"stream_name":"stdout","time":9.554109136,"data":"156   NCT05649137      T2D       placebo  False      NaN  False   102        0        0   -4.00       0.00                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554112145,"data":"185   NCT05132088  obesity   semaglutide   True    50.00  False   134       10       10  -14.90     -13.40                            Oral Semaglutide 50 mg\n"}
+,{"stream_name":"stdout","time":9.55411511,"data":"186   NCT05132088  obesity       placebo   True      NaN  False    66        0        0   -1.50       0.00                          Oral Semaglutide Placebo\n"}
+,{"stream_name":"stdout","time":9.554118022,"data":"196   NCT03552757  obesity   semaglutide  False     1.00  False   402        0        0     NaN        NaN                                Semaglutide 1.0 mg\n"}
+,{"stream_name":"stdout","time":9.554152785,"data":"197   NCT03552757  obesity   semaglutide  False     2.40  False   403        1        1   -9.90      -6.60                                Semaglutide 2.4 mg\n"}
+,{"stream_name":"stdout","time":9.554158644,"data":"198   NCT03552757  obesity       placebo  False     2.40  False   402        0        0   -3.30       0.00                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554163891,"data":"221   NCT05616013  obesity       placebo  False    30.00  False    55        1        1     NaN        NaN                       Placebo/30 mg/kg Bimagrumab\n"}
+,{"stream_name":"stdout","time":9.554170031,"data":"222   NCT05616013  obesity         other  False      NaN  False    56        1        1     NaN        NaN                            10/30 mg/kg Bimagrumab\n"}
+,{"stream_name":"stdout","time":9.554174529,"data":"223   NCT05616013  obesity         other  False      NaN  False    57        0        0     NaN        NaN                               30 mg/kg Bimagrumab\n"}
+,{"stream_name":"stdout","time":9.554178866,"data":"224   NCT05616013  obesity   semaglutide  False     1.00  False    55        2        4     NaN        NaN                      Placebo + 1.0 mg Semaglutide\n"}
+,{"stream_name":"stdout","time":9.554183263,"data":"225   NCT05616013  obesity   semaglutide  False     2.40  False    56        2        5     NaN        NaN                      Placebo + 2.4 mg Semaglutide\n"}
+,{"stream_name":"stdout","time":9.554187642,"data":"226   NCT05616013  obesity   semaglutide  False     1.00   True    56        1        1     NaN        NaN          10 mg/kg Bimagrumab + 1.0 mg Semaglutide\n"}
+,{"stream_name":"stdout","time":9.554191951,"data":"227   NCT05616013  obesity   semaglutide  False     2.40   True    55        1        3     NaN        NaN          10 mg/kg Bimagrumab + 2.4 mg Semaglutide\n"}
+,{"stream_name":"stdout","time":9.554196333,"data":"228   NCT05616013  obesity   semaglutide  False     1.00   True    56        1        1     NaN        NaN          30 mg/kg Bimagrumab + 1.0 mg Semaglutide\n"}
+,{"stream_name":"stdout","time":9.554200561,"data":"229   NCT05616013  obesity   semaglutide  False     2.40   True    55        2        4     NaN        NaN          30 mg/kg Bimagrumab + 2.4 mg Semaglutide\n"}
+,{"stream_name":"stdout","time":9.554204851,"data":"260   NCT05486065      T2D   semaglutide  False     2.00  False    60        0        0     NaN        NaN                                Semaglutide 2.0 mg\n"}
+,{"stream_name":"stdout","time":9.554209191,"data":"261   NCT05486065      T2D   semaglutide  False     8.00  False    60        0        0     NaN        NaN                                Semaglutide 8.0 mg\n"}
+,{"stream_name":"stdout","time":9.554220062,"data":"262   NCT05486065      T2D   semaglutide  False    16.00  False    62        5        5     NaN        NaN                               Semaglutide 16.0 mg\n"}
+,{"stream_name":"stdout","time":9.554223826,"data":"263   NCT05486065      T2D       placebo  False      NaN  False    59        0        0     NaN        NaN                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554226855,"data":"343   NCT03861039      T2D   tirzepatide   True     5.00  False   148        0        0     NaN        NaN                                  5 mg Tirzepatide\n"}
+,{"stream_name":"stdout","time":9.554243993,"data":"344   NCT03861039      T2D   tirzepatide   True    10.00  False   147        1        1     NaN        NaN                                 10 mg Tirzepatide\n"}
+,{"stream_name":"stdout","time":9.55424912,"data":"345   NCT03861039      T2D   tirzepatide   True    15.00  False   148        1        1     NaN        NaN                                 15 mg Tirzepatide\n"}
+,{"stream_name":"stdout","time":9.5542594,"data":"379   NCT03861052      T2D   tirzepatide  False     5.00  False   159        0        0     NaN        NaN                                  5 mg Tirzepatide\n"}
+,{"stream_name":"stdout","time":9.554264914,"data":"380   NCT03861052      T2D   tirzepatide  False    10.00  False   158        0        0     NaN        NaN                                 10 mg Tirzepatide\n"}
+,{"stream_name":"stdout","time":9.554269664,"data":"381   NCT03861052      T2D   tirzepatide  False    15.00  False   160        1        1     NaN        NaN                                 15 mg Tirzepatide\n"}
+,{"stream_name":"stdout","time":9.554274027,"data":"382   NCT03861052      T2D   dulaglutide  False     0.75  False   159        0        0     NaN        NaN                               0.75 mg Dulaglutide\n"}
+,{"stream_name":"stdout","time":9.554278414,"data":"411   NCT04255433      T2D   tirzepatide  False    15.00  False  6647        1        1  -11.60        NaN                                 Tirzepatide (MTD)\n"}
+,{"stream_name":"stdout","time":9.554282734000001,"data":"412   NCT04255433      T2D   dulaglutide  False     1.50  False  6647        0        0   -4.82        NaN                                1.5 mg Dulaglutide\n"}
+,{"stream_name":"stdout","time":9.554287001,"data":"425   NCT04844918  obesity   tirzepatide  False    10.00  False    73        1        1  -17.80     -16.10                                 10 mg Tirzepatide\n"}
+,{"stream_name":"stdout","time":9.554291302,"data":"426   NCT04844918  obesity   tirzepatide  False    15.00  False    77        1        1  -22.70     -21.00                                 15 mg Tirzepatide\n"}
+,{"stream_name":"stdout","time":9.554295661,"data":"427   NCT04844918  obesity       placebo  False      NaN  False    75        0        0   -1.70       0.00                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554300088,"data":"558   NCT01179048      T2D   liraglutide  False     1.80  False  4668        1        1     NaN        NaN                                       Liraglutide\n"}
+,{"stream_name":"stdout","time":9.554304452,"data":"559   NCT01179048      T2D       placebo  False     1.80  False  4672        0        0     NaN        NaN                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.55430953,"data":"737   NCT01870297      T2D       placebo  False      NaN  False    11        0        0     NaN        NaN                                    Placebo Part A\n"}
+,{"stream_name":"stdout","time":9.554313918,"data":"738   NCT01870297      T2D         other  False     0.50  False    15        0        0     NaN        NaN                                  0.5 mg LY3025876\n"}
+,{"stream_name":"stdout","time":9.55431836,"data":"739   NCT01870297      T2D         other  False     1.50  False     8        0        0     NaN        NaN                                  1.5 mg LY3025876\n"}
+,{"stream_name":"stdout","time":9.554324782,"data":"740   NCT01870297      T2D         other  False     5.00  False     9        0        0     NaN        NaN                                  5.0 mg LY3025876\n"}
+,{"stream_name":"stdout","time":9.554333471,"data":"741   NCT01870297      T2D         other  False    15.00  False    10        0        0     NaN        NaN                                   15 mg LY3025876\n"}
+,{"stream_name":"stdout","time":9.554351015,"data":"742   NCT01870297      T2D       placebo  False      NaN  False     9        0        0     NaN        NaN                                    Placebo Part B\n"}
+,{"stream_name":"stdout","time":9.554356328,"data":"743   NCT01870297      T2D   liraglutide  False      NaN  False    10        1        1     NaN        NaN                             Placebo + Liraglutide\n"}
+,{"stream_name":"stdout","time":9.554366116,"data":"857   NCT04515576      T2D       placebo  False      NaN  False     7        0        0     NaN        NaN                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.55437132,"data":"858   NCT04515576      T2D   dulaglutide  False     1.50  False     8        0        0     NaN        NaN                             1.5 mg Dulaglutide QW\n"}
+,{"stream_name":"stdout","time":9.554375682,"data":"859   NCT04515576      T2D     LY3493269  False     0.30  False     8        0        0     NaN        NaN                               0.3 mg LY3493269 QW\n"}
+,{"stream_name":"stdout","time":9.554380079,"data":"860   NCT04515576      T2D     LY3493269  False     1.00  False     8        3        3     NaN        NaN                                 1 mg LY3493269 QW\n"}
+,{"stream_name":"stdout","time":9.554384439,"data":"861   NCT04515576      T2D     LY3493269  False     3.00  False    11        7        7     NaN        NaN                        0.75/1.5/3 mg LY3493269 QW\n"}
+,{"stream_name":"stdout","time":9.554388722,"data":"862   NCT04515576      T2D     LY3493269  False     5.00  False    14        7       11     NaN        NaN                         1.5/3/4/5 mg LY3493269 QW\n"}
+,{"stream_name":"stdout","time":9.554393359,"data":"925   NCT01301092      T2D   dulaglutide  False     0.10  False     6        0        0     NaN        NaN                       Part A: 0.1 mg IV LY2189265\n"}
+,{"stream_name":"stdout","time":9.554397717,"data":"926   NCT01301092      T2D   dulaglutide  False     0.10  False    16        0        0     NaN        NaN                       Part B: 0.1 mg IV LY2189265\n"}
+,{"stream_name":"stdout","time":9.554402001,"data":"927   NCT01301092      T2D   dulaglutide  False     1.50  False    16        1        1     NaN        NaN                       Part B: 1.5 mg SC LY2189265\n"}
+,{"stream_name":"stdout","time":9.554406242,"data":"928   NCT01301092      T2D   dulaglutide  False     0.75  False     8        0        0     NaN        NaN                      Part C: 0.75 mg IM LY2189265\n"}
+,{"stream_name":"stdout","time":9.554410162,"data":"929   NCT01301092      T2D   dulaglutide  False     0.75  False     8        0        0     NaN        NaN                      Part C: 0.75 mg SC LY2189265\n"}
+,{"stream_name":"stdout","time":9.5544144,"data":"1384  NCT02229227      T2D   albiglutide  False    50.00   True   400        1        1     NaN        NaN                    Albiglutide + Insulin Glargine\n"}
+,{"stream_name":"stdout","time":9.554418685,"data":"1385  NCT02229227      T2D         other  False      NaN  False   413        0        0     NaN        NaN                 Insulin Lispro + Insulin Glargine\n"}
+,{"stream_name":"stdout","time":9.554422962,"data":"1412  NCT04881760  obesity       placebo  False      NaN  False    70        1        1   -1.55       0.00                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554433502,"data":"1413  NCT04881760  obesity   retatrutide  False     1.00  False    69        0        0   -7.18      -5.63                                    1 mg LY3437943\n"}
+,{"stream_name":"stdout","time":9.554479298,"data":"1414  NCT04881760  obesity   retatrutide  False     4.00  False    33        2        2  -12.00     -10.45                             4 mg LY3437943 (2 mg)\n"}
+,{"stream_name":"stdout","time":9.554485606,"data":"1415  NCT04881760  obesity   retatrutide  False     4.00  False    33        1        2  -13.80     -12.25                                    4 mg LY3437943\n"}
+,{"stream_name":"stdout","time":9.554490213,"data":"1416  NCT04881760  obesity   retatrutide  False     8.00  False    35        1        1  -16.64     -15.09                             8 mg LY3437943 (2 mg)\n"}
+,{"stream_name":"stdout","time":9.554498968,"data":"1417  NCT04881760  obesity   retatrutide  False     8.00  False    35        2        3  -18.26     -16.71                             8 mg LY3437943 (4 mg)\n"}
+,{"stream_name":"stdout","time":9.554504054,"data":"1418  NCT04881760  obesity   retatrutide  False    12.00  False    62        4        8  -17.39     -15.84                            12 mg LY3437943 (2 mg)\n"}
+,{"stream_name":"stdout","time":9.5545085,"data":"1422  NCT06192108      T2D  orforglipron   True     3.00  False   240        0        0   -3.50        NaN                                 Orforglipron 3 mg\n"}
+,{"stream_name":"stdout","time":9.554512982,"data":"1423  NCT06192108      T2D  orforglipron   True    12.00  False   241        0        0   -6.30        NaN                                Orforglipron 12 mg\n"}
+,{"stream_name":"stdout","time":9.554517397,"data":"1424  NCT06192108      T2D  orforglipron   True    36.00  False   241        3        3   -7.30        NaN                                Orforglipron 36 mg\n"}
+,{"stream_name":"stdout","time":9.554521882,"data":"1425  NCT06192108      T2D         other   True    10.00  False   240        1        1   -3.00        NaN                               Dapagliflozin 10 mg\n"}
+,{"stream_name":"stdout","time":9.55452624,"data":"1430  NCT05051566    other  orforglipron   True     2.00  False    12        0        0     NaN        NaN                             Part A - 2 mg Capsule\n"}
+,{"stream_name":"stdout","time":9.554530721999999,"data":"1431  NCT05051566    other  orforglipron   True     4.00  False    12        0        0     NaN        NaN                             Part A - 4 mg Capsule\n"}
+,{"stream_name":"stdout","time":9.554541982,"data":"1432  NCT05051566    other  orforglipron   True     8.00  False    12        0        0     NaN        NaN                             Part A - 8 mg Capsule\n"}
+,{"stream_name":"stdout","time":9.554559251,"data":"1433  NCT05051566    other  orforglipron   True    16.00  False    11        0        0     NaN        NaN                            Part A - 16 mg Capsule\n"}
+,{"stream_name":"stdout","time":9.554564519,"data":"1434  NCT05051566    other  orforglipron   True    16.00  False    10        0        0     NaN        NaN                 Part A - 16 mg Prototype 1 Tablet\n"}
+,{"stream_name":"stdout","time":9.554569637,"data":"1435  NCT05051566    other  orforglipron   True    16.00  False    10        0        0     NaN        NaN                 Part A - 16 mg Prototype 2 Tablet\n"}
+,{"stream_name":"stdout","time":9.55457429,"data":"1436  NCT05051566    other  orforglipron   True     2.00  False    14        1        1     NaN        NaN                             Part B - 2 mg Capsule\n"}
+,{"stream_name":"stdout","time":9.55457942,"data":"1437  NCT05051566    other  orforglipron   True     4.00  False    14        0        0     NaN        NaN                             Part B - 4 mg Capsule\n"}
+,{"stream_name":"stdout","time":9.554584648,"data":"1438  NCT05051566    other  orforglipron   True     8.00  False    14        0        0     NaN        NaN                             Part B - 8 mg Capsule\n"}
+,{"stream_name":"stdout","time":9.554589125,"data":"1439  NCT05051566    other  orforglipron   True    16.00  False    14        1        1     NaN        NaN           Part B -16 mg Prototype 2 Tablet/Fasted\n"}
+,{"stream_name":"stdout","time":9.554593518,"data":"1440  NCT05051566    other  orforglipron   True    16.00  False    12        0        0     NaN        NaN             Part B - 16 mg Prototype 2 Tablet/Fed\n"}
+,{"stream_name":"stdout","time":9.554598034,"data":"1441  NCT05051566    other  orforglipron   True    16.00   True    12        0        0     NaN        NaN           Part B - 16 mg Prototype 2 Tablet + PPI\n"}
+,{"stream_name":"stdout","time":9.554606488,"data":"1442  NCT05931380  obesity       placebo   True     1.00  False    60        0        0   -0.63       0.00                                        Placebo QD\n"}
+,{"stream_name":"stdout","time":9.554610909,"data":"1443  NCT05931380  obesity  orforglipron   True     6.00  False    61        0        0   -5.90      -5.27                              6 mg Orforglipron QD\n"}
+,{"stream_name":"stdout","time":9.55461524,"data":"1444  NCT05931380  obesity  orforglipron   True    12.00  False    57        0        0   -8.69      -8.06                             12 mg Orforglipron QD\n"}
+,{"stream_name":"stdout","time":9.554619503,"data":"1445  NCT05931380  obesity  orforglipron   True    36.00  False    60        1        2   -7.93      -7.30                             36 mg Orforglipron QD\n"}
+,{"stream_name":"stdout","time":9.554623888,"data":"1509  NCT06109311      T2D       placebo   True      NaN  False   140        0        0    0.60       0.00                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554631838,"data":"1510  NCT06109311      T2D  orforglipron   True     3.00  False   137        0        0   -2.70      -3.30                              3 mg Orforglipron QD\n"}
+,{"stream_name":"stdout","time":9.554636183,"data":"1511  NCT06109311      T2D  orforglipron   True    12.00  False   132        0        0   -5.80      -6.40                             12 mg Orforglipron QD\n"}
+,{"stream_name":"stdout","time":9.554658173,"data":"1512  NCT06109311      T2D  orforglipron   True    36.00  False   135        1        1   -6.10      -6.70                             36 mg Orforglipron QD\n"}
+,{"stream_name":"stdout","time":9.554664054,"data":"1513  NCT06010004      T2D  orforglipron   True     3.00  False   132        0        0     NaN        NaN                                 3 mg Orforglipron\n"}
+,{"stream_name":"stdout","time":9.554670254,"data":"1514  NCT06010004      T2D  orforglipron   True    12.00  False   135        0        0     NaN        NaN                                12 mg Orforglipron\n"}
+,{"stream_name":"stdout","time":9.554675278,"data":"1515  NCT06010004      T2D  orforglipron   True    36.00  False   134        2        4     NaN        NaN                                36 mg Orforglipron\n"}
+,{"stream_name":"stdout","time":9.554680226,"data":"1541  NCT05086445      T2D       placebo   True      NaN  False     4        0        0     NaN        NaN                                  Placebo - Part A\n"}
+,{"stream_name":"stdout","time":9.554684511,"data":"1542  NCT05086445      T2D  orforglipron   True     2.00  False    10        0        0     NaN        NaN                           2 mg LY3502970 - Part A\n"}
+,{"stream_name":"stdout","time":9.554688848,"data":"1543  NCT05086445      T2D  orforglipron   True     3.00  False     9        0        0     NaN        NaN                           3 mg LY3502970 - Part A\n"}
+,{"stream_name":"stdout","time":9.554693165,"data":"1544  NCT05086445      T2D       placebo   True      NaN  False    11        0        0     NaN        NaN                               Placebo QD - Part B\n"}
+,{"stream_name":"stdout","time":9.554697968,"data":"1545  NCT05086445      T2D  orforglipron   True    12.00  False    14        0        0     NaN        NaN           2(or 3)/3/6/12 mg LY3502970 QD - Part B\n"}
+,{"stream_name":"stdout","time":9.554702345,"data":"1546  NCT05086445      T2D  orforglipron   True    24.00  False    17        2        2     NaN        NaN            2/3/6/8/12/24 mg LY3502970 QD - Part B\n"}
+,{"stream_name":"stdout","time":9.554706694,"data":"1547  NCT05086445      T2D  orforglipron   True    45.00  False    18        2        2     NaN        NaN  2(or 3)/3/6/12/24/36/45 mg LY3502970 QD - Part B\n"}
+,{"stream_name":"stdout","time":9.554725517,"data":"1555  NCT05971940      T2D       placebo   True      NaN  False   138        0        0   -1.60       0.00                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554730232,"data":"1556  NCT05971940      T2D  orforglipron   True     3.00  False   143        1        2   -4.70      -3.10                                 3 mg Orforglipron\n"}
+,{"stream_name":"stdout","time":9.554734707,"data":"1557  NCT05971940      T2D  orforglipron   True    12.00  False   137        0        0   -6.10      -4.50                                12 mg Orforglipron\n"}
+,{"stream_name":"stdout","time":9.554745154,"data":"1558  NCT05971940      T2D  orforglipron   True    36.00  False   141        1        1   -7.90      -6.30                                36 mg Orforglipron\n"}
+,{"stream_name":"stdout","time":9.554763585,"data":"1633  NCT06124807  obesity       placebo  False      NaN  False    47        0        0   -0.85       0.00                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554768971,"data":"1634  NCT06124807  obesity     mazdutide  False     6.00  False    32        1        1   -7.33      -6.48                     3/6 Milligrams (mg) Mazdutide\n"}
+,{"stream_name":"stdout","time":9.554773924,"data":"1635  NCT06124807  obesity     mazdutide  False    10.00  False    47        3        3  -15.60     -14.75                                   10 mg Mazdutide\n"}
+,{"stream_name":"stdout","time":9.554778933,"data":"1636  NCT06124807  obesity     mazdutide  False    16.00  False    51        0        0  -18.10     -17.25                                   16 mg Mazdutide\n"}
+,{"stream_name":"stdout","time":9.554783901,"data":"1725  NCT04682106    other       placebo   True      NaN  False     8        0        0     NaN        NaN                                           Placebo\n"}
+,{"stream_name":"stdout","time":9.554788650999999,"data":"1726  NCT04682106    other     LY3493269   True     8.00   True     8        0        0     NaN        NaN                      8 mg LY3493269 + 600 mg SNAC\n"}
+,{"stream_name":"stdout","time":9.554793002,"data":"1727  NCT04682106    other     LY3493269   True    24.00   True     8        1        1     NaN        NaN                     24 mg LY3493269 + 600 mg SNAC\n"}
+,{"stream_name":"stdout","time":9.554797415,"data":"1728  NCT04682106    other     LY3493269   True    12.00   True     8        0        0     NaN        NaN                     12 mg LY3493269 + 300 mg SNAC\n"}
+,{"stream_name":"stdout","time":9.554801831,"data":"1729  NCT04682106    other     LY3493269   True     4.00   True     8        0        0     NaN        NaN                      4 mg LY3493269 + 300 mg SNAC\n"}
+,{"stream_name":"stderr","time":13.110761998,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":13.11079853,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":13.425125595,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":13.425157773,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15.218017205,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":16.471541163,"data":"[NbConvertApp] Writing 336827 bytes to __results__.html\n"}
+]

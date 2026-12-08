@@ -1,0 +1,421 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+/kaggle/src/script.py:114: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  with tarfile.open(t) as tf: tf.extractall(d,members=[m for m in tf.getmembers() if "raw_feature" not in m.name and keep(m.name)])
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+GSE201653 (44499, 52636)
+GSE201653 panel genes resolved 97 of 102 | targets ['GLP1R', 'GIPR', 'GCGR', 'CALCR', 'RAMP1', 'RAMP2', 'RAMP3'] | var head ['mt-Tf', 'mt-Rnr1', 'mt-Tv', 'mt-Rnr2', 'mt-Tl1']
+/kaggle/src/script.py:99: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key="sample" if A.obs["sample"].nunique()>1 else None)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796569450.577243       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796569469.181619       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/kaggle/src/script.py:100: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:104: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=pd.DataFrame({g:s.groupby(A.obs.cl).mean() for g,s in D.items()})
+cluster marker fractions:
+     SCN10A  SCN9A  NEFH  PRDM12  CALCA  APOE  FABP7   DCN  PTPRC   MPZ  neuronal    noc
+cl                                                                                     
+0     0.21   0.16  0.54    0.12   0.88  0.98   0.63  0.07   0.00  0.52     False  False
+1     0.02   0.01  0.06    0.01   0.16  1.00   0.71  0.02   0.00  0.61     False  False
+2     0.54   0.47  0.77    0.34   0.95  0.90   0.59  0.35   0.02  0.53      True   True
+3     0.03   0.02  0.12    0.02   0.17  0.98   0.64  0.02   0.00  0.33     False  False
+4     0.15   0.12  0.33    0.09   0.55  0.50   0.15  0.11   0.00  1.00     False  False
+5     0.11   0.09  0.28    0.07   0.47  0.59   0.12  0.84   0.00  0.16     False  False
+6     0.16   0.13  0.34    0.09   0.55  0.64   0.19  0.11   0.01  0.21     False  False
+7     0.02   0.04  0.08    0.01   0.14  0.91   0.27  0.03   0.00  0.66     False  False
+8     0.99   0.97  0.80    0.88   0.95  0.90   0.51  0.27   0.01  0.40      True   True
+9     0.65   0.86  0.93    0.52   0.94  0.87   0.50  0.31   0.01  0.40      True   True
+10    0.87   0.82  0.91    0.60   1.00  0.73   0.34  0.31   0.00  0.29      True   True
+11    0.29   0.63  0.97    0.21   0.85  0.69   0.32  0.20   0.00  0.26      True  False
+12    0.07   0.05  0.19    0.04   0.36  0.45   0.11  0.63   0.00  0.13     False  False
+13    0.95   0.98  0.75    0.89   0.99  0.86   0.47  0.36   0.01  0.39      True   True
+14    0.95   0.98  0.64    0.80   0.80  0.83   0.44  0.17   0.01  0.31      True   True
+15    0.14   0.10  0.35    0.06   0.52  0.74   0.36  0.88   0.02  0.37     False  False
+16    0.93   0.83  0.70    0.60   0.96  0.70   0.28  0.14   0.01  0.22      True   True
+17    0.77   0.86  0.68    0.69   0.80  0.81   0.39  0.15   0.01  0.30      True   True
+18    0.12   0.08  0.29    0.06   0.53  0.62   0.11  0.07   0.52  0.13     False  False
+19    0.16   0.12  0.37    0.07   0.57  0.63   0.17  0.11   0.00  0.21     False  False
+20    0.29   0.98  0.65    0.70   0.73  0.78   0.38  0.20   0.01  0.32      True   True
+21    0.08   0.06  0.20    0.04   0.39  0.67   0.12  0.30   0.00  0.16     False  False
+22    1.00   0.97  0.73    0.92   0.91  0.84   0.50  0.35   0.00  0.47      True   True
+23    0.08   0.07  0.31    0.08   0.47  0.99   0.66  0.09   0.00  1.00     False  False
+24    0.04   0.04  0.03    0.00   0.10  0.32   0.09  0.02   0.00  0.12     False  False
+SAVED panel_GSE201653_Jung_mouse_DRG.csv.gz: 44499 cells; compartments {'non-neuronal': 30524, 'nociceptor': 12835, 'other neuron': 1140}; targets missing []; null genes found 46/50; median total 1897
+/kaggle/src/script.py:114: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  with tarfile.open(t) as tf: tf.extractall(d,members=[m for m in tf.getmembers() if "raw_feature" not in m.name and keep(m.name)])
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+GSE201585 (124881, 29324)
+GSE201585 panel genes resolved 88 of 102 | targets ['GLP1R', 'GIPR', 'GCGR', 'CALCR', 'RAMP1', 'RAMP2', 'RAMP3'] | var head ['PGBD2', 'U6', 'ZNF692', 'ZNF672', 'SH3BP5L']
+/kaggle/src/script.py:99: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key="sample" if A.obs["sample"].nunique()>1 else None)
+/kaggle/src/script.py:100: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:104: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=pd.DataFrame({g:s.groupby(A.obs.cl).mean() for g,s in D.items()})
+cluster marker fractions:
+     SCN10A  SCN9A  NEFH  PRDM12  CALCA  APOE  FABP7   DCN  PTPRC   MPZ  neuronal    noc
+cl                                                                                     
+0     0.05   0.34  0.13    0.01   0.44  1.00   0.19  0.06   0.04  0.16     False  False
+1     0.03   0.27  0.09    0.01   0.37  1.00   0.24  0.05   0.02  0.21     False  False
+2     0.48   0.83  0.68    0.07   0.85  0.90   0.03  0.01   0.01  0.05     False  False
+3     0.17   0.53  0.59    0.04   0.81  0.99   0.16  0.03   0.03  0.20     False  False
+4     0.02   0.12  0.06    0.01   0.29  0.89   0.04  0.86   0.02  0.07     False  False
+5     0.06   0.31  0.25    0.01   0.47  0.95   0.09  0.10   0.04  0.13     False  False
+6     0.01   0.27  0.04    0.00   0.05  1.00   0.33  0.09   0.02  0.44     False  False
+7     0.03   0.15  0.11    0.01   0.32  0.96   0.06  0.11   0.62  0.08     False  False
+8     0.03   0.17  0.10    0.01   0.35  0.91   0.05  0.77   0.05  0.08     False  False
+9     0.12   0.64  0.73    0.03   0.61  0.93   0.07  0.07   0.02  0.07     False  False
+10    0.19   0.59  0.24    0.03   0.57  1.00   0.50  0.26   0.35  0.44     False  False
+11    0.00   0.21  0.01    0.00   0.01  0.97   0.17  0.04   0.01  0.20     False  False
+12    0.75   0.85  0.21    0.28   0.81  0.98   0.15  0.14   0.08  0.18     False  False
+13    0.42   0.91  0.16    0.09   0.88  0.95   0.08  0.07   0.03  0.08     False  False
+14    0.02   0.13  0.10    0.01   0.28  0.89   0.05  0.09   0.89  0.07     False  False
+15    0.06   0.23  0.16    0.01   0.36  0.95   0.06  0.85   0.05  0.10     False  False
+16    0.04   0.16  0.14    0.01   0.33  0.88   0.05  0.14   0.04  0.08     False  False
+17    0.12   0.57  0.87    0.02   0.55  0.84   0.04  0.02   0.01  0.05      True  False
+18    0.05   0.19  0.14    0.01   0.31  0.91   0.08  0.11   0.04  0.97     False  False
+19    0.05   0.24  0.22    0.01   0.39  1.00   0.37  0.04   0.02  0.20     False  False
+20    0.01   0.23  0.06    0.00   0.28  1.00   0.16  0.12   0.03  0.11     False  False
+21    0.00   0.03  0.02    0.00   0.02  0.67   0.04  0.93   0.06  0.10     False  False
+22    0.03   0.45  0.15    0.01   0.26  1.00   0.78  0.12   0.06  0.53     False  False
+23    0.89   0.99  0.61    0.40   0.95  0.98   0.10  0.12   0.16  0.14      True   True
+24    0.01   0.10  0.05    0.01   0.23  0.91   0.03  0.52   0.04  0.08     False  False
+25    0.19   0.80  0.25    0.06   0.98  0.90   0.06  0.08   0.04  0.07      True  False
+26    0.31   0.80  0.56    0.12   0.69  0.98   0.10  0.10   0.07  0.16     False  False
+27    0.91   0.94  0.71    0.49   0.94  0.97   0.05  0.04   0.03  0.10     False  False
+28    0.04   0.18  0.11    0.01   0.37  0.95   0.05  0.18   0.03  0.08     False  False
+29    0.02   0.29  0.10    0.00   0.33  1.00   0.23  0.83   0.07  0.20     False  False
+30    0.22   0.52  0.67    0.03   0.93  0.89   0.04  0.35   0.02  0.04      True  False
+31    0.02   0.13  0.11    0.00   0.31  0.91   0.05  0.23   0.04  0.10     False  False
+SAVED panel_GSE201585_Jung_macaque_DRG.csv.gz: 124881 cells; compartments {'non-neuronal': 118068, 'other neuron': 4987, 'nociceptor': 1826}; targets missing []; null genes found 39/50; median total 1649
+/kaggle/src/script.py:114: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  with tarfile.open(t) as tf: tf.extractall(d,members=[m for m in tf.getmembers() if "raw_feature" not in m.name and keep(m.name)])
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+GSE201546 (47454, 26855)
+GSE201546 panel genes resolved 75 of 102 | targets ['GLP1R', 'GIPR', 'GCGR', 'CALCR', 'RAMP1', 'RAMP2', 'RAMP3'] | var head ['ENSCPOG00000029512', 'ENSCPOG00000031487', 'ENSCPOG00000040629', 'OR4N2', 'TMEM74']
+/kaggle/src/script.py:99: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key="sample" if A.obs["sample"].nunique()>1 else None)
+/kaggle/src/script.py:100: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:104: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=pd.DataFrame({g:s.groupby(A.obs.cl).mean() for g,s in D.items()})
+cluster marker fractions:
+     SCN10A  SCN9A  NEFH  PRDM12  APOE  FABP7   DCN  PTPRC   MPZ  neuronal    noc
+cl                                                                              
+0     0.03   0.09  0.45    0.18  1.00   0.18  0.02   0.00  0.14     False  False
+1     0.01   0.02  0.09    0.02  1.00   0.14  0.02   0.00  0.20     False  False
+2     0.01   0.08  0.10    0.02  0.98   0.06  0.02   0.00  0.42     False  False
+3     0.04   0.27  0.94    0.22  0.70   0.04  0.02   0.00  0.07      True  False
+4     0.15   0.42  0.73    0.42  1.00   0.19  0.09   0.01  0.27     False  False
+5     0.02   0.07  0.24    0.05  1.00   0.11  0.03   0.00  0.18     False  False
+6     0.02   0.09  0.38    0.16  0.98   0.09  0.03   0.00  0.27     False  False
+7     0.02   0.09  0.23    0.09  1.00   0.23  0.04   0.01  0.31     False  False
+8     0.12   0.22  0.52    0.26  0.85   0.05  0.04   0.00  0.14     False  False
+9     0.32   0.52  0.68    0.51  1.00   0.45  0.25   0.02  0.52     False  False
+10    0.33   0.68  0.60    0.76  0.88   0.05  0.18   0.00  0.11     False  False
+11    0.30   0.72  0.83    0.71  0.87   0.06  0.05   0.00  0.12     False  False
+12    0.00   0.02  0.12    0.03  0.99   0.02  0.02   0.00  1.00     False  False
+13    0.51   0.88  0.84    0.60  0.94   0.12  0.09   0.01  0.25     False  False
+14    0.06   0.18  0.53    0.21  0.99   0.06  0.05   0.00  1.00     False  False
+15    0.08   0.52  0.78    0.31  0.90   0.06  0.02   0.00  0.13     False  False
+16    0.02   0.06  0.26    0.09  0.95   0.03  0.90   0.00  0.16     False  False
+17    0.04   0.10  0.31    0.14  0.86   0.06  0.09   0.01  0.18     False  False
+18    0.98   0.98  0.81    0.92  0.96   0.12  0.39   0.01  0.22      True   True
+19    0.04   0.13  0.57    0.20  1.00   0.29  0.04   0.00  0.21     False  False
+20    0.01   0.02  0.16    0.06  0.84   0.03  0.56   0.01  0.15     False  False
+21    0.98   1.00  0.96    0.99  0.98   0.10  0.06   0.01  0.28      True   True
+22    0.04   0.09  0.30    0.13  0.96   0.05  0.06   0.65  0.23     False  False
+23    0.03   0.08  0.30    0.11  0.88   0.04  0.06   0.00  0.20     False  False
+24    0.29   0.69  0.59    0.66  0.89   0.04  0.03   0.00  0.09     False  False
+25    0.01   0.14  0.30    0.10  1.00   0.26  0.06   0.01  1.00     False  False
+SAVED panel_GSE201546_Jung_guinea_pig_DRG.csv.gz: 47454 cells; compartments {'non-neuronal': 42468, 'other neuron': 3822, 'nociceptor': 1164}; targets missing []; null genes found 29/50; median total 1944
+/kaggle/src/script.py:114: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  with tarfile.open(t) as tf: tf.extractall(d,members=[m for m in tf.getmembers() if "raw_feature" not in m.name and keep(m.name)])
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/kaggle/src/script.py:118: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+/usr/local/lib/python3.13/dist-packages/scanpy/io/_read.py:229: UserWarning: Variable names are not unique. To make them unique, call `.var_names_make_unique`.
+  adata = adata.copy()
+/kaggle/src/script.py:118: UserWarning: Suffix used (-[0-9]+) to deduplicate index values may make index values difficult to interpret. There values with a similar suffixes in the index. Consider using a different delimiter by passing `join={delimiter}`. Example key collisions generated by the make_index_unique algorithm: ['SNORD116-1', 'SNORD116-2', 'SNORD116-3', 'SNORD116-4', 'SNORD116-5']
+  a=sc.read_10x_h5(os.path.join(d,f)); a.var_names_make_unique(); a.obs["sample"]=f[:10]; sc.pp.filter_cells(a,min_genes=300); ads.append(a)
+GSE201586 (145035, 58302)
+GSE201586 panel genes resolved 102 of 102 | targets ['GLP1R', 'GIPR', 'GCGR', 'CALCR', 'RAMP1', 'RAMP2', 'RAMP3'] | var head ['MT-TF', 'MT-RNR1', 'MT-TV', 'MT-RNR2', 'MT-TL1']
+/kaggle/src/script.py:99: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key="sample" if A.obs["sample"].nunique()>1 else None)
+/kaggle/src/script.py:100: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:104: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=pd.DataFrame({g:s.groupby(A.obs.cl).mean() for g,s in D.items()})
+cluster marker fractions:
+     SCN10A  SCN9A  NEFH  PRDM12  CALCA  APOE  FABP7   DCN  PTPRC   MPZ  neuronal    noc
+cl                                                                                     
+0     0.00   0.68  0.08    0.00   0.03  0.61   0.53  0.03   0.01  0.22      True  False
+1     0.01   0.49  0.32    0.01   0.17  0.51   0.29  0.20   0.06  0.40     False  False
+2     0.04   0.51  0.37    0.05   0.33  0.96   0.78  0.16   0.06  0.51     False  False
+3     0.00   0.54  0.15    0.00   0.09  0.88   0.59  0.07   0.01  0.11     False  False
+4     0.01   0.10  0.25    0.01   0.11  0.47   0.18  0.89   0.03  0.13     False  False
+5     0.01   0.55  0.15    0.01   0.10  0.92   0.65  0.06   0.03  0.29     False  False
+6     0.01   0.08  0.19    0.01   0.10  0.30   0.14  0.17   0.03  0.09     False  False
+7     0.01   0.38  0.22    0.01   0.12  0.78   0.50  0.58   0.04  0.28     False  False
+8     0.01   0.25  0.19    0.01   0.13  0.85   0.46  0.11   0.65  0.24     False  False
+9     0.02   0.31  0.22    0.02   0.15  0.77   0.50  0.15   0.05  0.28     False  False
+10    0.01   0.05  0.27    0.00   0.10  0.37   0.15  0.70   0.02  0.08     False  False
+11    0.01   0.05  0.20    0.00   0.09  0.80   0.19  0.08   0.84  0.07     False  False
+12    0.01   0.81  0.20    0.00   0.07  0.67   0.49  0.08   0.01  0.23      True  False
+13    0.01   0.13  0.26    0.01   0.11  0.51   0.18  0.15   0.68  0.09     False  False
+14    0.01   0.17  0.21    0.01   0.12  0.50   0.29  0.09   0.02  0.93     False  False
+15    0.00   0.04  0.03    0.00   0.01  0.31   0.03  0.74   0.01  0.03     False  False
+16    0.03   0.73  0.57    0.02   0.29  0.98   0.88  0.30   0.12  0.39     False  False
+17    0.02   0.53  0.49    0.02   0.25  0.86   0.57  0.52   0.81  0.38     False  False
+18    0.48   0.79  0.67    0.30   0.54  0.79   0.56  0.31   0.18  0.34      True   True
+19    0.32   0.71  0.90    0.28   0.68  0.75   0.54  0.25   0.07  0.24      True  False
+20    0.01   0.14  0.24    0.01   0.10  0.51   0.25  0.28   0.03  0.12     False  False
+21    0.01   0.06  0.05    0.00   0.02  0.22   0.02  0.22   0.02  0.04     False  False
+22    0.00   0.03  0.01    0.00   0.01  0.09   0.04  0.10   0.01  0.01     False  False
+23    0.01   0.08  0.16    0.01   0.09  0.38   0.19  0.08   0.90  0.07     False  False
+24    0.00   0.16  0.15    0.00   0.07  0.27   0.13  0.06   0.01  0.07     False  False
+25    0.00   0.00  0.00    0.00   0.00  1.00   0.00  0.00   0.00  0.00     False  False
+SAVED panel_GSE201586_Jung_human_DRG.csv.gz: 145035 cells; compartments {'non-neuronal': 117397, 'other neuron': 25337, 'nociceptor': 2301}; targets missing []; null genes found 50/50; median total 2052
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 317235 bytes to __results__.html

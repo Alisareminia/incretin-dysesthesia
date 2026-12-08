@@ -1,0 +1,471 @@
+drug,nct,outcome,group,value
+semaglutide,NCT04074161,Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Liraglutide 3.0 mg),Semaglutide 2.4 mg,-16.4
+semaglutide,NCT04074161,Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Liraglutide 3.0 mg),Liraglutide 3.0 mg,-6.4
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Semaglutide 0.1 mg,43.8
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Semaglutide 0.2 mg,62.8
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Semaglutide 0.4 mg,76.8
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Placebo,16.3
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Semaglutide 0.1 mg,51.3
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Semaglutide 0.2 mg,28.2
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Semaglutide 0.4 mg,17.1
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Placebo,78.8
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Semaglutide 0.1 mg,5.0
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Semaglutide 0.2 mg,9.0
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Semaglutide 0.4 mg,6.1
+semaglutide,NCT02970942,Percentage of Participants With Weight Loss of ≥ 5% of Baseline Body Weight at 72 Weeks (Yes/No),Placebo,5.0
+semaglutide,NCT05144984,Percent Change From Baseline in Body Weight,Semaglutide 2.4 mg + NNC0480-0389 2.4 mg,-9.3
+semaglutide,NCT05144984,Percent Change From Baseline in Body Weight,Semaglutide 2.4 mg + NNC0480-0389 7.2 mg,-13
+semaglutide,NCT05144984,Percent Change From Baseline in Body Weight,Semaglutide 2.4 mg + NNC0480-0389 12.0 mg,-11
+semaglutide,NCT05144984,Percent Change From Baseline in Body Weight,Semaglutide 2.4 mg + NNC0480-0389 21.6 mg,-13
+semaglutide,NCT05144984,Percent Change From Baseline in Body Weight,Semaglutide 2.4 mg + Placebo (NNC0480-0389),-10
+semaglutide,NCT05144984,Percent Change From Baseline in Body Weight,NNC0480-0389 21.6 mg + Placebo (Semaglutide),-4.3
+semaglutide,NCT05144984,Percent Change From Baseline in Body Weight,Placebo,-2.7
+semaglutide,NCT03987451,Relative Change From Baseline in Body Weight,Semaglutide 2.4 mg,-8.83
+semaglutide,NCT03987451,Relative Change From Baseline in Body Weight,Placebo,-0.09
+semaglutide,NCT02849080,Change in Body Weight (%),Oral Semaglutide Flex- Main Phase,-2.99
+semaglutide,NCT02849080,Change in Body Weight (%),Sitagliptin 100 mg- Main Phase,-0.76
+semaglutide,NCT04916470,Percentage Change in Body Weight,Semaglutide 2.4 mg,-10.2
+semaglutide,NCT04916470,Percentage Change in Body Weight,Placebo,-3.2
+semaglutide,NCT03021187,Change in Body Weight (Percentage),Oral Semaglutide 3 mg,-1.73
+semaglutide,NCT03021187,Change in Body Weight (Percentage),Oral Semaglutide 7 mg,-3.11
+semaglutide,NCT03021187,Change in Body Weight (Percentage),Oral Semaglutide 14 mg,-4.30
+semaglutide,NCT03021187,Change in Body Weight (Percentage),Placebo,-0.47
+semaglutide,NCT03021187,Change in Body Weight (Percentage),Oral Semaglutide 3 mg,-1.18
+semaglutide,NCT03021187,Change in Body Weight (Percentage),Oral Semaglutide 7 mg,-2.54
+semaglutide,NCT03021187,Change in Body Weight (Percentage),Oral Semaglutide 14 mg,-4.42
+semaglutide,NCT03021187,Change in Body Weight (Percentage),Placebo,0.65
+semaglutide,NCT05649137,Relative Change in Body Weight,Semaglutide 7.2 mg,-13.5
+semaglutide,NCT05649137,Relative Change in Body Weight,Semaglutide 2.4 mg,-10.7
+semaglutide,NCT05649137,Relative Change in Body Weight,Placebo,-4.0
+semaglutide,NCT06041217,Change in Body Weight (%),Semaglutide 2.4 mg,-12.2
+semaglutide,NCT06041217,Change in Body Weight (%),Placebo,-2.2
+semaglutide,NCT03548935,Change in Body Weight (%),Semaglutide 2.4 mg,-15.6
+semaglutide,NCT03548935,Change in Body Weight (%),Placebo,-2.8
+semaglutide,NCT03548935,Change in Body Weight (%),Semaglutide 2.4 mg,-16.9
+semaglutide,NCT03548935,Change in Body Weight (%),Placebo,-3.1
+semaglutide,NCT02906930,Change in Body Weight (%),Oral Semaglutide 3 mg,-1.67
+semaglutide,NCT02906930,Change in Body Weight (%),Oral Semaglutide 7 mg,-2.85
+semaglutide,NCT02906930,Change in Body Weight (%),Oral Semaglutide 14 mg,-4.71
+semaglutide,NCT02906930,Change in Body Weight (%),Placebo,-1.37
+semaglutide,NCT02827708,Change in Body Weight (%),Oral Semaglutide 14 mg,-3.75
+semaglutide,NCT02827708,Change in Body Weight (%),Placebo,-0.92
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",Placebo/30 mg/kg Bimagrumab,40.0
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",10/30 mg/kg Bimagrumab,58.1
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",30 mg/kg Bimagrumab,83.8
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",Placebo + 1.0 mg Semaglutide,73.3
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",Placebo + 2.4 mg Semaglutide,92.2
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",10 mg/kg Bimagrumab + 1.0 mg Semaglutide,97.6
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",10 mg/kg Bimagrumab + 2.4 mg Semaglutide,100.0
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",30 mg/kg Bimagrumab + 1.0 mg Semaglutide,97.7
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",30 mg/kg Bimagrumab + 2.4 mg Semaglutide,97.7
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",Placebo/30 mg/kg Bimagrumab,8.6
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",10/30 mg/kg Bimagrumab,29.0
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",30 mg/kg Bimagrumab,51.4
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",Placebo + 1.0 mg Semaglutide,48.9
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",Placebo + 2.4 mg Semaglutide,80.4
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",10 mg/kg Bimagrumab + 1.0 mg Semaglutide,68.3
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",10 mg/kg Bimagrumab + 2.4 mg Semaglutide,92.5
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",30 mg/kg Bimagrumab + 1.0 mg Semaglutide,81.4
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",30 mg/kg Bimagrumab + 2.4 mg Semaglutide,95.3
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",Placebo/30 mg/kg Bimagrumab,5.7
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",10/30 mg/kg Bimagrumab,16.1
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",30 mg/kg Bimagrumab,32.4
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",Placebo + 1.0 mg Semaglutide,35.6
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",Placebo + 2.4 mg Semaglutide,47.1
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",10 mg/kg Bimagrumab + 1.0 mg Semaglutide,41.5
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",10 mg/kg Bimagrumab + 2.4 mg Semaglutide,55.0
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",30 mg/kg Bimagrumab + 1.0 mg Semaglutide,60.5
+semaglutide,NCT05616013,"Percentage of Participants With Reduction in Body Weight ≥ 5%, ≥ 10% and ≥15% at Week 48",30 mg/kg Bimagrumab + 2.4 mg Semaglutide,79.1
+semaglutide,NCT03574597,Change in Body Weight,Semaglutide,-9.39
+semaglutide,NCT03574597,Change in Body Weight,Placebo,-0.87
+semaglutide,NCT02863419,Change in Body Weight (%),Oral Semaglutide 14 mg,-4.89
+semaglutide,NCT02863419,Change in Body Weight (%),Liraglutide 1.8 mg,-3.33
+semaglutide,NCT02863419,Change in Body Weight (%),Placebo,-0.60
+semaglutide,NCT02863419,Change in Body Weight (%),Oral Semaglutide 14 mg,-4.94
+semaglutide,NCT02863419,Change in Body Weight (%),Liraglutide 1.8 mg,-3.25
+semaglutide,NCT02863419,Change in Body Weight (%),Placebo,-0.99
+semaglutide,NCT03693430,Percentage Change From Baseline (Week 0) to Week 104 in Body Weight,Semaglutide 2.4 mg,-15.9
+semaglutide,NCT03693430,Percentage Change From Baseline (Week 0) to Week 104 in Body Weight,Placebo,-1.9
+semaglutide,NCT03693430,Percentage Change From Baseline (Week 0) to Week 104 in Body Weight,Semaglutide 2.4 mg,-17.3
+semaglutide,NCT03693430,Percentage Change From Baseline (Week 0) to Week 104 in Body Weight,Placebo,-2.0
+semaglutide,NCT05132088,Percent Change From Baseline in Body Weight,Oral Semaglutide 50 mg,-14.9
+semaglutide,NCT05132088,Percent Change From Baseline in Body Weight,Oral Semaglutide Placebo,-1.5
+semaglutide,NCT03061214,Percentage of Participants That Achieved (Yes/no): Body Weight Loss ≥5%,Semaglutide 0.5 mg,36.6
+semaglutide,NCT03061214,Percentage of Participants That Achieved (Yes/no): Body Weight Loss ≥5%,Semaglutide 1.0 mg,52.7
+semaglutide,NCT03061214,Percentage of Participants That Achieved (Yes/no): Body Weight Loss ≥5%,Sitagliptin,5.9
+semaglutide,NCT03061214,Percentage of Participants That Achieved (Yes/no): Body Weight Loss ≥5%,Semaglutide 0.5 mg,63.4
+semaglutide,NCT03061214,Percentage of Participants That Achieved (Yes/no): Body Weight Loss ≥5%,Semaglutide 1.0 mg,47.3
+semaglutide,NCT03061214,Percentage of Participants That Achieved (Yes/no): Body Weight Loss ≥5%,Sitagliptin,94.1
+semaglutide,NCT03136484,Percentage Change in Body Weight (%),Semaglutide + Canagliflozin Placebo,-6.2
+semaglutide,NCT03136484,Percentage Change in Body Weight (%),Canagliflozin + Semaglutide Placebo,-4.7
+semaglutide,NCT04109547,Change From Baseline in Body Weight (Percentage [%]),Oral Semaglutide 3 mg,-1
+semaglutide,NCT04109547,Change From Baseline in Body Weight (Percentage [%]),Oral Semaglutide 7 mg,-3
+semaglutide,NCT04109547,Change From Baseline in Body Weight (Percentage [%]),Oral Semaglutide 14 mg,-4
+semaglutide,NCT04109547,Change From Baseline in Body Weight (Percentage [%]),Placebo,-1
+semaglutide,NCT04596631,Relative Change From Baseline in Body Weight to Week 26 and Week 52,Oral Semaglutide,-1.55
+semaglutide,NCT04596631,Relative Change From Baseline in Body Weight to Week 26 and Week 52,Placebo,0.18
+semaglutide,NCT04596631,Relative Change From Baseline in Body Weight to Week 26 and Week 52,Oral Semaglutide,-0.94
+semaglutide,NCT04596631,Relative Change From Baseline in Body Weight to Week 26 and Week 52,Placebo,1.86
+semaglutide,NCT05040971,Change in Body Weight (Percentage [%]),Semaglutide 2.4 mg,-14.4
+semaglutide,NCT05040971,Change in Body Weight (Percentage [%]),Placebo,-2.7
+semaglutide,NCT05822830,Percent Change From Baseline in Body Weight,15 mg or MTD - Tirzepatide,-20.2
+semaglutide,NCT05822830,Percent Change From Baseline in Body Weight,2.4 mg or MTD - Semaglutide,-13.7
+semaglutide,NCT04998136,Change in Body Weight (%) : In-trial Observation Period,Semaglutide,-16.4
+semaglutide,NCT04998136,Change in Body Weight (%) : In-trial Observation Period,Placebo,-2.6
+semaglutide,NCT03596450,Percentage Change in Body Weight From Baseline to Year 1,Semaglutide,-3.93
+semaglutide,NCT03596450,Percentage Change in Body Weight From Baseline to Year 1,Standard of Care,-2.02
+semaglutide,NCT05646706,Semaglutide 7.2 mg Versus Placebo: Relative Change in Body Weight,Semaglutide 7.2 mg,-19.5
+semaglutide,NCT05646706,Semaglutide 7.2 mg Versus Placebo: Relative Change in Body Weight,Placebo,-3.8
+semaglutide,NCT04153929,Key Secondary Endpoint: The Relative Change in Body Weight From Baseline to 16 Weeks,Placebo,-1.20
+semaglutide,NCT04153929,Key Secondary Endpoint: The Relative Change in Body Weight From Baseline to 16 Weeks,BI 456906 0.3 mg,-1.86
+semaglutide,NCT04153929,Key Secondary Endpoint: The Relative Change in Body Weight From Baseline to 16 Weeks,BI 456906 0.9 mg,-4.43
+semaglutide,NCT04153929,Key Secondary Endpoint: The Relative Change in Body Weight From Baseline to 16 Weeks,BI 456906 1.8 mg,-6.63
+semaglutide,NCT04153929,Key Secondary Endpoint: The Relative Change in Body Weight From Baseline to 16 Weeks,BI 456906 2.7 mg,-6.68
+semaglutide,NCT04153929,Key Secondary Endpoint: The Relative Change in Body Weight From Baseline to 16 Weeks,BI 456906 1.2 Twice Weekly (2.4) mg,-7.16
+semaglutide,NCT04153929,Key Secondary Endpoint: The Relative Change in Body Weight From Baseline to 16 Weeks,BI 456906 1.8 Twice Weekly (3.6) mg,-8.95
+semaglutide,NCT04153929,Key Secondary Endpoint: The Relative Change in Body Weight From Baseline to 16 Weeks,Semaglutide,-5.40
+semaglutide,NCT04944992,Mean Percent Change From Baseline in Body Weight After 24 Weeks,Efinopegdutide,-8.5
+semaglutide,NCT04944992,Mean Percent Change From Baseline in Body Weight After 24 Weeks,Semaglutide,-7.1
+semaglutide,NCT04982575,Percentage Change in Body Weight: Cagrilintide 2.4 mg + Semaglutide 2.4 mg Versus Semaglutide 2.4 mg + Placebo (Cagrilin,Cagrilintide 2.4 mg + Semaglutide 2.4 mg,-14.7
+semaglutide,NCT04982575,Percentage Change in Body Weight: Cagrilintide 2.4 mg + Semaglutide 2.4 mg Versus Semaglutide 2.4 mg + Placebo (Cagrilin,Semaglutide 2.4 mg + Placebo (Cagrilintide),-5.0
+semaglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.05 mg,-5.99
+semaglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.1 mg,-8.62
+semaglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.2 mg,-11.60
+semaglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.3 mg,-11.17
+semaglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.4 mg,-13.84
+semaglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.3 mg (Fast Escalation),-11.38
+semaglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.4 mg (Fast Escalation),-16.29
+semaglutide,NCT02453711,Relative Change in Body Weight (%),Liraglutide 3.0 mg,-7.76
+semaglutide,NCT02453711,Relative Change in Body Weight (%),Placebo Pool,-2.29
+semaglutide,NCT03086330,Change in Body Weight (%),Semaglutide 1.0 mg,-5.4
+semaglutide,NCT03086330,Change in Body Weight (%),Placebo,-1.0
+semaglutide,NCT04017832,Percentage Change From Baseline to Week 26 in Body Weight,Oral Semaglutide 3 mg,-2
+semaglutide,NCT04017832,Percentage Change From Baseline to Week 26 in Body Weight,Oral Semaglutide 7 mg,-4
+semaglutide,NCT04017832,Percentage Change From Baseline to Week 26 in Body Weight,Oral Semaglutide 14 mg,-5
+semaglutide,NCT04017832,Percentage Change From Baseline to Week 26 in Body Weight,Sitagliptin 100 mg,-1
+semaglutide,NCT06045221,Percent Change From Baseline in Body Weight,12 mg Orforglipron,-6.7
+semaglutide,NCT06045221,Percent Change From Baseline in Body Weight,36 mg Orforglipron,-9.2
+semaglutide,NCT06045221,Percent Change From Baseline in Body Weight,7 mg Semaglutide,-3.7
+semaglutide,NCT06045221,Percent Change From Baseline in Body Weight,14 mg Semaglutide,-5.3
+semaglutide,NCT03689374,Change From Baseline to Week 52 in Body Weight (Percentage): Ratio to Baseline,Semaglutide,1.0
+semaglutide,NCT03689374,Change From Baseline to Week 52 in Body Weight (Percentage): Ratio to Baseline,Insulin Aspart,1.0
+semaglutide,NCT03811574,Change in Body Weight (%),Semaglutide 1.7 mg,-9.9
+semaglutide,NCT03811574,Change in Body Weight (%),Semaglutide 2.4 mg,-13.4
+semaglutide,NCT03811574,Change in Body Weight (%),Placebo,-1.9
+semaglutide,NCT05035095,Percentage Change in Body Weight,Oral Semaglutide 50 mg,-15.8
+semaglutide,NCT05035095,Percentage Change in Body Weight,Placebo,-2.2
+semaglutide,NCT04788511,Change in Body Weight,Semaglutide 2.4 mg,-13.9
+semaglutide,NCT04788511,Change in Body Weight,Placebo,-2.5
+semaglutide,NCT05537233,Proportion of Adults With T1D Achieving Composite Outcome (CGM-measured Time in Range (TIR)>70% With Time Below Range (T,Semaglutide,13
+semaglutide,NCT05537233,Proportion of Adults With T1D Achieving Composite Outcome (CGM-measured Time in Range (TIR)>70% With Time Below Range (T,Control,0
+semaglutide,NCT03611582,Change in Body Weight (%),Semaglutide 2.4 mg,-16.5
+semaglutide,NCT03611582,Change in Body Weight (%),Placebo,-5.8
+semaglutide,NCT03611582,Change in Body Weight (%),Semaglutide 2.4 mg,-17.6
+semaglutide,NCT03611582,Change in Body Weight (%),Placebo,-6.1
+semaglutide,NCT04969939,Part 2b: Percentage Change in Body Weight,Part 2b: NNC0165-1875 1.0 mg + Semaglutide 2.4 mg,-5.55
+semaglutide,NCT04969939,Part 2b: Percentage Change in Body Weight,Part 2b: Placebo + Semaglutide 2.4 mg,-3.06
+semaglutide,NCT05579249,Number of Participants Who Achieved Greater Than or Equal to (≥) 10.0 Percent (%) Body Weight Reduction (Yes/no),Semaglutide 2.4 mg,132
+semaglutide,NCT05579249,Number of Participants Who Achieved Greater Than or Equal to (≥) 10.0 Percent (%) Body Weight Reduction (Yes/no),Other Anti-obesity Medications (AOMs),61
+semaglutide,NCT05579249,Number of Participants Who Achieved Greater Than or Equal to (≥) 10.0 Percent (%) Body Weight Reduction (Yes/no),Semaglutide 2.4 mg,75
+semaglutide,NCT05579249,Number of Participants Who Achieved Greater Than or Equal to (≥) 10.0 Percent (%) Body Weight Reduction (Yes/no),Other Anti-obesity Medications (AOMs),116
+semaglutide,NCT04515849,Percent Change in Body Weight of Cotatudide at Different Dose Levels Versus Placebo From Baseline to End of 14 Weeks of ,Cotadutide 100 ug,-2.84
+semaglutide,NCT04515849,Percent Change in Body Weight of Cotatudide at Different Dose Levels Versus Placebo From Baseline to End of 14 Weeks of ,Cotadutide 300 µg,-4.15
+semaglutide,NCT04515849,Percent Change in Body Weight of Cotatudide at Different Dose Levels Versus Placebo From Baseline to End of 14 Weeks of ,Cotadutide 600 µg,-5.40
+semaglutide,NCT04515849,Percent Change in Body Weight of Cotatudide at Different Dose Levels Versus Placebo From Baseline to End of 14 Weeks of ,Placebo ug,-1.61
+semaglutide,NCT02607865,Change in Body Weight (%),Oral Semaglutide 3 mg,-1.23
+semaglutide,NCT02607865,Change in Body Weight (%),Oral Semaglutide 7 mg,-2.36
+semaglutide,NCT02607865,Change in Body Weight (%),Oral Semaglutide 14 mg,-3.44
+semaglutide,NCT02607865,Change in Body Weight (%),Sitagliptin 100 mg,-0.64
+semaglutide,NCT02607865,Change in Body Weight (%),Oral Semaglutide 3 mg,-1.65
+semaglutide,NCT02607865,Change in Body Weight (%),Oral Semaglutide 7 mg,-2.63
+semaglutide,NCT02607865,Change in Body Weight (%),Oral Semaglutide 14 mg,-3.83
+semaglutide,NCT02607865,Change in Body Weight (%),Sitagliptin 100 mg,-0.76
+semaglutide,NCT02607865,Change in Body Weight (%),Oral Semaglutide 3 mg,-1.87
+semaglutide,NCT02607865,Change in Body Weight (%),Oral Semaglutide 7 mg,-2.92
+semaglutide,NCT02607865,Change in Body Weight (%),Oral Semaglutide 14 mg,-3.47
+semaglutide,NCT02607865,Change in Body Weight (%),Sitagliptin 100 mg,-0.99
+semaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 3 mg,-0.28
+semaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 7 mg,-1.49
+semaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 14 mg,-3.21
+semaglutide,NCT03015220,Change in Body Weight (%),Dulaglutide 0.75 mg,0.25
+semaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 3 mg,-0.02
+semaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 7 mg,-1.34
+semaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 14 mg,-2.33
+semaglutide,NCT03015220,Change in Body Weight (%),Dulaglutide 0.75 mg,1.25
+semaglutide,NCT06640972,Body Weight,Investigational Drug,5.710
+semaglutide,NCT06640972,Body Weight,Placebo,8.364
+semaglutide,NCT04102189,Percentage of Participants Achieving Greater Than or Equal to (>=) 5% Reduction of Body Weight (Yes/no),Semaglutide 2.4 mg,72.5
+semaglutide,NCT04102189,Percentage of Participants Achieving Greater Than or Equal to (>=) 5% Reduction of Body Weight (Yes/no),Placebo,17.7
+semaglutide,NCT04102189,Percentage of Participants Achieving Greater Than or Equal to (>=) 5% Reduction of Body Weight (Yes/no),Semaglutide 2.4 mg,27.5
+semaglutide,NCT04102189,Percentage of Participants Achieving Greater Than or Equal to (>=) 5% Reduction of Body Weight (Yes/no),Placebo,82.3
+semaglutide,NCT03191396,Change in Body Weight (%),Semaglutide 1.0 mg,-6.1
+semaglutide,NCT03191396,Change in Body Weight (%),Liraglutide 1.2 mg,-2.0
+semaglutide,NCT05064735,Percentage Change in Body Weight,Semaglutide 2.4 mg,-14.2
+semaglutide,NCT05064735,Percentage Change in Body Weight,Placebo,-2.5
+semaglutide,NCT04251156,Change From Baseline in Body Weight (Percentage [%]),Semaglutide 2.4 mg,-12.5
+semaglutide,NCT04251156,Change From Baseline in Body Weight (Percentage [%]),Placebo,-3.6
+semaglutide,NCT05035082,Participants Achieving Greater Than or Equal to (≥) 5% Reduction in Body Weight (Yes/No),Oral Semaglutide,110
+semaglutide,NCT05035082,Participants Achieving Greater Than or Equal to (≥) 5% Reduction in Body Weight (Yes/No),Other Oral Glucose-lowering Medication,83
+semaglutide,NCT05035082,Participants Achieving Greater Than or Equal to (≥) 5% Reduction in Body Weight (Yes/No),Oral Semaglutide,188
+semaglutide,NCT05035082,Participants Achieving Greater Than or Equal to (≥) 5% Reduction in Body Weight (Yes/No),Other Oral Glucose-lowering Medication,177
+semaglutide,NCT04707469,Percentage Change From Baseline in Body Weight (Week 52),Oral Semaglutide 14 mg,-4.7
+semaglutide,NCT04707469,Percentage Change From Baseline in Body Weight (Week 52),Oral Semaglutide 25 mg,-7.3
+semaglutide,NCT04707469,Percentage Change From Baseline in Body Weight (Week 52),Oral Semaglutide 50 mg,-8.5
+semaglutide,NCT02863328,Change in Body Weight (%),Oral Semaglutide 14 mg,-4.34
+semaglutide,NCT02863328,Change in Body Weight (%),Empagliflozin 25 mg,-4.14
+semaglutide,NCT02863328,Change in Body Weight (%),Oral Semaglutide 14 mg,-4.38
+semaglutide,NCT02863328,Change in Body Weight (%),Empagliflozin 25 mg,-4.09
+semaglutide,NCT03548987,Change From Randomisation to Week 68 in Body Weight (%),Semaglutide 2.4 mg,-8.3
+semaglutide,NCT03548987,Change From Randomisation to Week 68 in Body Weight (%),Placebo,6.5
+semaglutide,NCT03548987,Change From Randomisation to Week 68 in Body Weight (%),Semaglutide 2.4 mg,-8.8
+semaglutide,NCT03548987,Change From Randomisation to Week 68 in Body Weight (%),Placebo,6.1
+semaglutide,NCT03552757,Change in Body Weight (%) - Semaglutide 2.4 mg Versus Placebo,Semaglutide 2.4 mg,-9.9
+semaglutide,NCT03552757,Change in Body Weight (%) - Semaglutide 2.4 mg Versus Placebo,Placebo,-3.3
+semaglutide,NCT03552757,Change in Body Weight (%) - Semaglutide 2.4 mg Versus Placebo,Semaglutide 2.4 mg,-10.7
+semaglutide,NCT03552757,Change in Body Weight (%) - Semaglutide 2.4 mg Versus Placebo,Placebo,-3.1
+semaglutide,NCT05564117,Percentage Change in Body Weight,Oral Semaglutide 25 mg,-14.4
+semaglutide,NCT05564117,Percentage Change in Body Weight,Placebo,-2.5
+semaglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 3 mg,-0.64
+semaglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 7 mg,-1.63
+semaglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 14 mg,-3.54
+semaglutide,NCT03018028,Change in Body Weight (%),Liraglutide 0.9 mg,0.08
+semaglutide,NCT03018028,Change in Body Weight (%),Placebo,-1.58
+semaglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 3 mg,-0.03
+semaglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 7 mg,-1.23
+semaglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 14 mg,-4.42
+semaglutide,NCT03018028,Change in Body Weight (%),Liraglutide 0.9 mg,0.68
+semaglutide,NCT03018028,Change in Body Weight (%),Placebo,-1.42
+tirzepatide,NCT04660643,Percent Change From Randomization in Body Weight at Week 88,Placebo,14.8
+tirzepatide,NCT04660643,Percent Change From Randomization in Body Weight at Week 88,Tirzepatide MTD,-6.7
+tirzepatide,NCT04255433,Percent Change From Baseline to 36 Months in Body Weight,Tirzepatide (MTD),-11.6
+tirzepatide,NCT04255433,Percent Change From Baseline to 36 Months in Body Weight,1.5 mg Dulaglutide,-4.82
+tirzepatide,NCT04844918,Mean Percent Change in Body Weight,10 mg Tirzepatide,-17.8
+tirzepatide,NCT04844918,Mean Percent Change in Body Weight,15 mg Tirzepatide,-22.7
+tirzepatide,NCT04844918,Mean Percent Change in Body Weight,Placebo,-1.7
+tirzepatide,NCT04657016,Percent Change From Baseline in Body Weight,Placebo,3.3
+tirzepatide,NCT04657016,Percent Change From Baseline in Body Weight,Tirzepatide,-21.1
+tirzepatide,NCT05024032,Mean Percent Change From Baseline in Body Weight,10 mg Tirzepatide,-14.4
+tirzepatide,NCT05024032,Mean Percent Change From Baseline in Body Weight,15 mg Tirzepatide,-19.9
+tirzepatide,NCT05024032,Mean Percent Change From Baseline in Body Weight,Placebo,-2.4
+tirzepatide,NCT05822830,Percent Change From Baseline in Body Weight,15 mg or MTD - Tirzepatide,-20.2
+tirzepatide,NCT05822830,Percent Change From Baseline in Body Weight,2.4 mg or MTD - Semaglutide,-13.7
+tirzepatide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,Placebo,0
+tirzepatide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,1 mg Tirzepatide,13.5
+tirzepatide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,5 mg Tirzepatide,47.3
+tirzepatide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,10 mg Tirzepatide,70.6
+tirzepatide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,15 mg Tirzepatide,62.3
+tirzepatide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,1.5 mg Dulaglutide,22.2
+tirzepatide,NCT04847557,Percent Change From Baseline in Body Weight,Tirzepatide - MTD,-13.85
+tirzepatide,NCT04847557,Percent Change From Baseline in Body Weight,Placebo,-2.24
+tirzepatide,NCT06640972,Body Weight,Investigational Drug,5.710
+tirzepatide,NCT06640972,Body Weight,Placebo,8.364
+tirzepatide,NCT04657003,Percent Change From Baseline in Body Weight,Placebo,-3.3
+tirzepatide,NCT04657003,Percent Change From Baseline in Body Weight,10 mg Tirzepatide,-13.4
+tirzepatide,NCT04657003,Percent Change From Baseline in Body Weight,15 mg Tirzepatide,-15.7
+tirzepatide,NCT04184622,Percent Change From Baseline in Body Weight (Primary Treatment Period),Placebo,-2.4
+tirzepatide,NCT04184622,Percent Change From Baseline in Body Weight (Primary Treatment Period),5 mg Tirzepatide,-16.0
+tirzepatide,NCT04184622,Percent Change From Baseline in Body Weight (Primary Treatment Period),10 mg Tirzepatide,-21.4
+tirzepatide,NCT04184622,Percent Change From Baseline in Body Weight (Primary Treatment Period),15 mg Tirzepatide,-22.5
+tirzepatide,NCT05412004,Percent Change From Baseline in Body Weight,Tirzepatide MTD_GPI1,-17.65
+tirzepatide,NCT05412004,Percent Change From Baseline in Body Weight,Placebo_GPI1,-1.56
+tirzepatide,NCT05412004,Percent Change From Baseline in Body Weight,Tirzepatide MTD_GPI2,-19.62
+tirzepatide,NCT05412004,Percent Change From Baseline in Body Weight,Placebo_GPI2,-2.34
+liraglutide,NCT04074161,Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Liraglutide 3.0 mg),Semaglutide 2.4 mg,-16.4
+liraglutide,NCT04074161,Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Liraglutide 3.0 mg),Liraglutide 3.0 mg,-6.4
+liraglutide,NCT03480022,Change in Percent Body Weight,Liraglutide Pen Injector (Saxenda),5.7
+liraglutide,NCT03480022,Change in Percent Body Weight,Placebo Liraglutide Pen Injector,1.4
+liraglutide,NCT02963922,Change in Body Weight (%),Liraglutide 3.0 mg,-6.0
+liraglutide,NCT02963922,Change in Body Weight (%),Placebo,-1.5
+liraglutide,NCT02963922,Change in Body Weight (%),Liraglutide 3.0 mg,-6.5
+liraglutide,NCT02963922,Change in Body Weight (%),Placebo,-1.7
+liraglutide,NCT03158805,Percent Change in Body Weight,Active Drug,-3.3
+liraglutide,NCT03158805,Percent Change in Body Weight,Placebo,0.2
+liraglutide,NCT03048578,Percentage of Participants Losing at Least 5% Enrollment Body Weight Measured Using Cochran-Mantel-Haenszel (CMH) Test,Saxenda,76
+liraglutide,NCT03048578,Percentage of Participants Losing at Least 5% Enrollment Body Weight Measured Using Cochran-Mantel-Haenszel (CMH) Test,Placebo,17
+liraglutide,NCT01272232,Change (%) From Baseline in Body Weight (Fasting),Liraglutide 3.0 mg,-5.9
+liraglutide,NCT01272232,Change (%) From Baseline in Body Weight (Fasting),Liraglutide 1.8 mg,-4.6
+liraglutide,NCT01272232,Change (%) From Baseline in Body Weight (Fasting),Liraglutide Placebo,-2.0
+liraglutide,NCT02527200,Change in Body Weight (Percentage [%]) From Baseline at Week 16,Part A: Liraglutide,-1.7
+liraglutide,NCT02527200,Change in Body Weight (Percentage [%]) From Baseline at Week 16,Part A: Placebo,-0.7
+liraglutide,NCT02527200,Change in Body Weight (Percentage [%]) From Baseline at Week 16,Part B: Liraglutide,-1.1
+liraglutide,NCT02527200,Change in Body Weight (Percentage [%]) From Baseline at Week 16,Part B: Placebo,-2.2
+liraglutide,NCT02527200,Change in Body Weight (Percentage [%]) From Baseline at Week 16,Part A+B: Liraglutide,-1.4
+liraglutide,NCT02527200,Change in Body Weight (Percentage [%]) From Baseline at Week 16,Part A+B: Placebo,-1.2
+liraglutide,NCT03175120,Participants Who Achieved HbA1c < 7.0% and Change From Baseline in Body Weight Below or Equal to Zero,Insulin Degludec/Liraglutide,98
+liraglutide,NCT03175120,Participants Who Achieved HbA1c < 7.0% and Change From Baseline in Body Weight Below or Equal to Zero,Insulin Degludec,7
+liraglutide,NCT03175120,Participants Who Achieved HbA1c < 7.0% and Change From Baseline in Body Weight Below or Equal to Zero,Insulin Degludec/Liraglutide,204
+liraglutide,NCT03175120,Participants Who Achieved HbA1c < 7.0% and Change From Baseline in Body Weight Below or Equal to Zero,Insulin Degludec,144
+liraglutide,NCT01234649,Change in Body Weight From Baseline to End of Study (Expressed as % Compared to Baseline),Metformin XR Plus Liraglutide,-7.2
+liraglutide,NCT01234649,Change in Body Weight From Baseline to End of Study (Expressed as % Compared to Baseline),Metformin XR Plus Placebo,-3.1
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,Placebo,3.0
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,SAR425899 0.12 mg,33.3
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,SAR425899 0.16 mg,45.5
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,SAR425899 0.20 mg,35.9
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,Liraglutide,40.3
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,Placebo,0.0
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,SAR425899 0.12 mg,12.1
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,SAR425899 0.16 mg,13.6
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,SAR425899 0.20 mg,15.6
+liraglutide,NCT02973321,Percentage of Participants Achieving >=5% or >=10% Body Weight Loss at Week 26,Liraglutide,9.0
+liraglutide,NCT02863419,Change in Body Weight (%),Oral Semaglutide 14 mg,-4.89
+liraglutide,NCT02863419,Change in Body Weight (%),Liraglutide 1.8 mg,-3.33
+liraglutide,NCT02863419,Change in Body Weight (%),Placebo,-0.60
+liraglutide,NCT02863419,Change in Body Weight (%),Oral Semaglutide 14 mg,-4.94
+liraglutide,NCT02863419,Change in Body Weight (%),Liraglutide 1.8 mg,-3.25
+liraglutide,NCT02863419,Change in Body Weight (%),Placebo,-0.99
+liraglutide,NCT02607306,Responder (Yes/no): HbA1c Less Than 7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Insulin Degludec/Liraglutide,44
+liraglutide,NCT02607306,Responder (Yes/no): HbA1c Less Than 7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Insulin Degludec,22
+liraglutide,NCT02607306,Responder (Yes/no): HbA1c Less Than 7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Liraglutide,142
+liraglutide,NCT02607306,Responder (Yes/no): HbA1c Less Than 7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Insulin Degludec/Liraglutide,231
+liraglutide,NCT02607306,Responder (Yes/no): HbA1c Less Than 7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Insulin Degludec,249
+liraglutide,NCT02607306,Responder (Yes/no): HbA1c Less Than 7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Liraglutide,131
+liraglutide,NCT02963935,Change in Body Weight (%),Liraglutide 3.0 mg,-7.4
+liraglutide,NCT02963935,Change in Body Weight (%),Placebo,-4.0
+liraglutide,NCT02963935,Change in Body Weight (%),Liraglutide 3.0 mg,-9.1
+liraglutide,NCT02963935,Change in Body Weight (%),Placebo,-4.8
+liraglutide,NCT04199728,Percent Change in Body Weight,Investigational Group,0.33
+liraglutide,NCT04199728,Percent Change in Body Weight,Control Group,1.38
+liraglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.05 mg,-5.99
+liraglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.1 mg,-8.62
+liraglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.2 mg,-11.60
+liraglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.3 mg,-11.17
+liraglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.4 mg,-13.84
+liraglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.3 mg (Fast Escalation),-11.38
+liraglutide,NCT02453711,Relative Change in Body Weight (%),Semaglutide 0.4 mg (Fast Escalation),-16.29
+liraglutide,NCT02453711,Relative Change in Body Weight (%),Liraglutide 3.0 mg,-7.76
+liraglutide,NCT02453711,Relative Change in Body Weight (%),Placebo Pool,-2.29
+liraglutide,NCT00781937,Mean Percentage Change in Fasting Body Weight From Baseline,Lira 3.0 mg,-6.11
+liraglutide,NCT00781937,Mean Percentage Change in Fasting Body Weight From Baseline,Placebo,-0.05
+liraglutide,NCT03799198,Change in Body Weight,Weight Management Program (WMP) + Rx,-7.69
+liraglutide,NCT03799198,Change in Body Weight,Weight Management Program (WMP),-4.19
+liraglutide,NCT03856047,Change in Body Weight (%),Cagrilintide 0.3 mg,-6.1
+liraglutide,NCT03856047,Change in Body Weight (%),Cagrilintide 0.6 mg,-6.9
+liraglutide,NCT03856047,Change in Body Weight (%),Cagrilintide 1.2 mg,-8.5
+liraglutide,NCT03856047,Change in Body Weight (%),Cagrilintide 2.4 mg,-9.5
+liraglutide,NCT03856047,Change in Body Weight (%),Cagrilintide 4.5 mg,-10.8
+liraglutide,NCT03856047,Change in Body Weight (%),Liraglutide 3.0 mg,-8.5
+liraglutide,NCT03856047,Change in Body Weight (%),Pooled Placebo,-3.0
+liraglutide,NCT05579249,Number of Participants Who Achieved Greater Than or Equal to (≥) 10.0 Percent (%) Body Weight Reduction (Yes/no),Semaglutide 2.4 mg,132
+liraglutide,NCT05579249,Number of Participants Who Achieved Greater Than or Equal to (≥) 10.0 Percent (%) Body Weight Reduction (Yes/no),Other Anti-obesity Medications (AOMs),61
+liraglutide,NCT05579249,Number of Participants Who Achieved Greater Than or Equal to (≥) 10.0 Percent (%) Body Weight Reduction (Yes/no),Semaglutide 2.4 mg,75
+liraglutide,NCT05579249,Number of Participants Who Achieved Greater Than or Equal to (≥) 10.0 Percent (%) Body Weight Reduction (Yes/no),Other Anti-obesity Medications (AOMs),116
+liraglutide,NCT03191396,Change in Body Weight (%),Semaglutide 1.0 mg,-6.1
+liraglutide,NCT03191396,Change in Body Weight (%),Liraglutide 1.2 mg,-2.0
+liraglutide,NCT03235050,Percent Change in Body Weight,Placebo,-0.70
+liraglutide,NCT03235050,Percent Change in Body Weight,MEDI0382 100 mcg,-2.70
+liraglutide,NCT03235050,Percent Change in Body Weight,MEDI0382 200 mcg,-3.47
+liraglutide,NCT03235050,Percent Change in Body Weight,MEDI0382 300 mcg,-4.33
+liraglutide,NCT03374956,Change in Total Body Weight,Intervention Group,-7.7
+liraglutide,NCT03374956,Change in Total Body Weight,Control Group,-6.5
+liraglutide,NCT02918279,Change in Body Weight (%),Liraglutide 3.0 mg,-4.3
+liraglutide,NCT02918279,Change in Body Weight (%),Placebo,0.4
+liraglutide,NCT02918279,Change in Body Weight (%),Liraglutide 3.0 mg,-3.2
+liraglutide,NCT02918279,Change in Body Weight (%),Placebo,2.2
+liraglutide,NCT02918279,Change in Body Weight (%),Liraglutide 3.0 mg,5.3
+liraglutide,NCT02918279,Change in Body Weight (%),Placebo,2.3
+liraglutide,NCT03486392,Percent Change From Baseline in Body Weight at Week 26,Double Blind: Placebo,-1.76
+liraglutide,NCT03486392,Percent Change From Baseline in Body Weight at Week 26,Double Blind: JNJ-64565111 5.0 mg,-8.51
+liraglutide,NCT03486392,Percent Change From Baseline in Body Weight at Week 26,Double Blind: JNJ-64565111 7.4 mg,-9.83
+liraglutide,NCT03486392,Percent Change From Baseline in Body Weight at Week 26,Double Blind: JNJ-64565111 10.0 mg,-11.80
+liraglutide,NCT03486392,Percent Change From Baseline in Body Weight at Week 26,Open Label: Liraglutide 3.0 mg,-7.54
+liraglutide,NCT03038620,Relative Percent Reduction in Body Weight,Liraglutide 3.0 mg,6.59
+liraglutide,NCT03038620,Relative Percent Reduction in Body Weight,Placebo,1.19
+liraglutide,NCT03172494,Participants Who Achieved HbA1c <7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Insulin Degludec/Liraglutide,147
+liraglutide,NCT03172494,Participants Who Achieved HbA1c <7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Insulin Degludec,34
+liraglutide,NCT03172494,Participants Who Achieved HbA1c <7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Liraglutide,74
+liraglutide,NCT03172494,Participants Who Achieved HbA1c <7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Insulin Degludec/Liraglutide,214
+liraglutide,NCT03172494,Participants Who Achieved HbA1c <7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Insulin Degludec,145
+liraglutide,NCT03172494,Participants Who Achieved HbA1c <7.0% and Change in Body Weight From Baseline Below or Equal to Zero,Liraglutide,106
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part B-Placebo+Liraglutide,-0.16
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part B-GSK2890457+Liraglutide,0.18
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part C-Placebo+Metformin,0.36
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part C-GSK2890457+Metformin,0.59
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part B-Placebo+Liraglutide,0.47
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part B-GSK2890457+Liraglutide,-0.04
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part C-Placebo+Metformin,0.79
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part C-GSK2890457+Metformin,0.60
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part B-Placebo+Liraglutide,0.25
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part B-GSK2890457+Liraglutide,0.39
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part C-Placebo+Metformin,0.66
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part C-GSK2890457+Metformin,0.30
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part B-Placebo+Liraglutide,-0.80
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part B-GSK2890457+Liraglutide,-0.51
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part C-Placebo+Metformin,-0.53
+liraglutide,NCT01725126,Percent Change From Baseline in In-clinic Body Weight During the Double-blind Treatment Period of Part B and C,Part C-GSK2890457+Metformin,0.50
+liraglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 3 mg,-0.64
+liraglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 7 mg,-1.63
+liraglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 14 mg,-3.54
+liraglutide,NCT03018028,Change in Body Weight (%),Liraglutide 0.9 mg,0.08
+liraglutide,NCT03018028,Change in Body Weight (%),Placebo,-1.58
+liraglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 3 mg,-0.03
+liraglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 7 mg,-1.23
+liraglutide,NCT03018028,Change in Body Weight (%),Oral Semaglutide 14 mg,-4.42
+liraglutide,NCT03018028,Change in Body Weight (%),Liraglutide 0.9 mg,0.68
+liraglutide,NCT03018028,Change in Body Weight (%),Placebo,-1.42
+liraglutide,NCT01272219,Change From Baseline in Fasting Body Weight,Liraglutide 3.0 mg (56-Week),-7.98
+liraglutide,NCT01272219,Change From Baseline in Fasting Body Weight,Liraglutide Placebo (56-Week),-2.62
+dulaglutide,NCT04255433,Percent Change From Baseline to 36 Months in Body Weight,Tirzepatide (MTD),-11.6
+dulaglutide,NCT04255433,Percent Change From Baseline to 36 Months in Body Weight,1.5 mg Dulaglutide,-4.82
+dulaglutide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,Placebo,0
+dulaglutide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,1 mg Tirzepatide,13.5
+dulaglutide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,5 mg Tirzepatide,47.3
+dulaglutide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,10 mg Tirzepatide,70.6
+dulaglutide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,15 mg Tirzepatide,62.3
+dulaglutide,NCT03131687,Percentage of Participants With 5% or Greater Body Weight Loss From Baseline,1.5 mg Dulaglutide,22.2
+dulaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 3 mg,-0.28
+dulaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 7 mg,-1.49
+dulaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 14 mg,-3.21
+dulaglutide,NCT03015220,Change in Body Weight (%),Dulaglutide 0.75 mg,0.25
+dulaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 3 mg,-0.02
+dulaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 7 mg,-1.34
+dulaglutide,NCT03015220,Change in Body Weight (%),Oral Semaglutide 14 mg,-2.33
+dulaglutide,NCT03015220,Change in Body Weight (%),Dulaglutide 0.75 mg,1.25
+retatrutide,NCT04881760,Mean Percent Change From Baseline in Body Weight,Placebo,-1.55
+retatrutide,NCT04881760,Mean Percent Change From Baseline in Body Weight,1 mg LY3437943,-7.18
+retatrutide,NCT04881760,Mean Percent Change From Baseline in Body Weight,4 mg LY3437943 (2 mg),-12.00
+retatrutide,NCT04881760,Mean Percent Change From Baseline in Body Weight,4 mg LY3437943,-13.80
+retatrutide,NCT04881760,Mean Percent Change From Baseline in Body Weight,8 mg LY3437943 (2 mg),-16.64
+retatrutide,NCT04881760,Mean Percent Change From Baseline in Body Weight,8 mg LY3437943 (4 mg),-18.26
+retatrutide,NCT04881760,Mean Percent Change From Baseline in Body Weight,12 mg LY3437943 (2 mg),-17.39
+retatrutide,NCT05936151,Percent Change From Baseline in Body Weight at Week 24,Placebo,-0.05
+retatrutide,NCT05936151,Percent Change From Baseline in Body Weight at Week 24,Retatrutide,-13.83
+orforglipron,NCT05931380,Percent Change From Baseline in Body Weight at Week 72,Placebo QD,-0.63
+orforglipron,NCT05931380,Percent Change From Baseline in Body Weight at Week 72,6 mg Orforglipron QD,-5.90
+orforglipron,NCT05931380,Percent Change From Baseline in Body Weight at Week 72,12 mg Orforglipron QD,-8.69
+orforglipron,NCT05931380,Percent Change From Baseline in Body Weight at Week 72,36 mg Orforglipron QD,-7.93
+orforglipron,NCT06192108,Percent Change From Baseline in Body Weight,Orforglipron 3 mg,-3.5
+orforglipron,NCT06192108,Percent Change From Baseline in Body Weight,Orforglipron 12 mg,-6.3
+orforglipron,NCT06192108,Percent Change From Baseline in Body Weight,Orforglipron 36 mg,-7.3
+orforglipron,NCT06192108,Percent Change From Baseline in Body Weight,Dapagliflozin 10 mg,-3.0
+orforglipron,NCT06045221,Percent Change From Baseline in Body Weight,12 mg Orforglipron,-6.7
+orforglipron,NCT06045221,Percent Change From Baseline in Body Weight,36 mg Orforglipron,-9.2
+orforglipron,NCT06045221,Percent Change From Baseline in Body Weight,7 mg Semaglutide,-3.7
+orforglipron,NCT06045221,Percent Change From Baseline in Body Weight,14 mg Semaglutide,-5.3
+orforglipron,NCT05971940,Percent Change From Baseline in Body Weight,Placebo,-1.6
+orforglipron,NCT05971940,Percent Change From Baseline in Body Weight,3 mg Orforglipron,-4.7
+orforglipron,NCT05971940,Percent Change From Baseline in Body Weight,12 mg Orforglipron,-6.1
+orforglipron,NCT05971940,Percent Change From Baseline in Body Weight,36 mg Orforglipron,-7.9
+orforglipron,NCT05051579,Percent Change From Baseline in Body Weight in LY3502970 and Placebo,12 mg LY3502970,-8.6
+orforglipron,NCT05051579,Percent Change From Baseline in Body Weight in LY3502970 and Placebo,24 mg LY3502970,-11.2
+orforglipron,NCT05051579,Percent Change From Baseline in Body Weight in LY3502970 and Placebo,36 mg LY3502970,-12.3
+orforglipron,NCT05051579,Percent Change From Baseline in Body Weight in LY3502970 and Placebo,45 mg LY3502970,-12.6
+orforglipron,NCT05051579,Percent Change From Baseline in Body Weight in LY3502970 and Placebo,Placebo,-2.0
+orforglipron,NCT05872620,Percent Change From Baseline in Body Weight,Placebo,-2.21
+orforglipron,NCT05872620,Percent Change From Baseline in Body Weight,6 mg Orforglipron QD,-5.50
+orforglipron,NCT05872620,Percent Change From Baseline in Body Weight,12 mg Orforglipron QD,-7.78
+orforglipron,NCT05872620,Percent Change From Baseline in Body Weight,36 mg Orforglipron QD,-10.54
+orforglipron,NCT06109311,Percent Change From Baseline in Body Weight,Placebo,0.6
+orforglipron,NCT06109311,Percent Change From Baseline in Body Weight,3 mg Orforglipron QD,-2.7
+orforglipron,NCT06109311,Percent Change From Baseline in Body Weight,12 mg Orforglipron QD,-5.8
+orforglipron,NCT06109311,Percent Change From Baseline in Body Weight,36 mg Orforglipron QD,-6.1
+cagrilintide,NCT04982575,Percentage Change in Body Weight: Cagrilintide 2.4 mg + Semaglutide 2.4 mg Versus Semaglutide 2.4 mg + Placebo (Cagrilin,Cagrilintide 2.4 mg + Semaglutide 2.4 mg,-14.7
+cagrilintide,NCT04982575,Percentage Change in Body Weight: Cagrilintide 2.4 mg + Semaglutide 2.4 mg Versus Semaglutide 2.4 mg + Placebo (Cagrilin,Semaglutide 2.4 mg + Placebo (Cagrilintide),-5.0
+survodutide,NCT04667377,Percentage Change in Body Weight From Baseline to Week 46,0.6 mg BI 456906 - Planned Maintenance Treatment (Maintenance Dose Assigned at Randomisation),-6.19
+survodutide,NCT04667377,Percentage Change in Body Weight From Baseline to Week 46,2.4 mg BI 456906 - Planned Maintenance Treatment,-12.51
+survodutide,NCT04667377,Percentage Change in Body Weight From Baseline to Week 46,3.6 mg BI 456906 - Planned Maintenance Treatment,-13.22
+survodutide,NCT04667377,Percentage Change in Body Weight From Baseline to Week 46,4.8 mg BI 456906 - Planned Maintenance Treatment,-14.94
+survodutide,NCT04667377,Percentage Change in Body Weight From Baseline to Week 46,Placebo,-2.82
+mazdutide,NCT06124807,Percent Change From Baseline in Body Weight at Week 32,Placebo,-0.85
+mazdutide,NCT06124807,Percent Change From Baseline in Body Weight at Week 32,3/6 mg Mazdutide,-7.33
+mazdutide,NCT06124807,Percent Change From Baseline in Body Weight at Week 32,10 mg Mazdutide,-15.6
+mazdutide,NCT06124807,Percent Change From Baseline in Body Weight at Week 32,16 mg Mazdutide,-18.1

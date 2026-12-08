@@ -1,0 +1,1012 @@
+[{"stream_name":"stdout","time":8.553317869,"data":"== GSE168737 mouse hindbrain: 16912 cells; null genes used 45 (dropped as expressed: ['APOA1'])\n"}
+,{"stream_name":"stdout","time":12.623703826,"data":"== GSE313095 mouse islet: 8848 cells; null genes used 44 (dropped as expressed: ['INS', 'GCG'])\n"}
+,{"stream_name":"stdout","time":14.480773071,"data":"== GSE197289 human TG: 38028 cells; null genes used 37 (dropped as expressed: ['CYP2E1', 'NPPB'])\n"}
+,{"stream_name":"stdout","time":22.695368542,"data":"== GSE197289 mouse TG: 40199 cells; null genes used 42 (dropped as expressed: ['ACTA1', 'PRL', 'GH1'])\n"}
+,{"stream_name":"stdout","time":31.073501326,"data":"== GSE130973 human skin: 16062 cells; null genes used 49 (dropped as expressed: ['SFTPC'])\n"}
+,{"stream_name":"stdout","time":33.445222147,"data":"== GSE190442 human spinal cord: 55289 cells; null genes used 49 (dropped as expressed: ['CYP2E1'])\n"}
+,{"stream_name":"stdout","time":44.256685152,"data":"== GSE201546 Jung guinea pig DRG: 46272 cells; null genes used 29 (dropped as expressed: [])\n"}
+,{"stream_name":"stdout","time":50.163532846,"data":"== GSE201585 Jung macaque DRG: 118869 cells; null genes used 39 (dropped as expressed: [])\n"}
+,{"stream_name":"stdout","time":67.772147887,"data":"== GSE201586 Jung human DRG: 144074 cells; null genes used 50 (dropped as expressed: [])\n"}
+,{"stream_name":"stdout","time":99.2400194,"data":"== GSE201653 Jung mouse DRG: 39931 cells; null genes used 46 (dropped as expressed: [])\n"}
+,{"stream_name":"stdout","time":105.76610615,"data":"== GSE168243 human DRG: 1837 cells; null genes used 49 (dropped as expressed: ['NPPB'])\n"}
+,{"stream_name":"stdout","time":107.245830129,"data":"== GSE185173 mouse nodose: 5507 cells; null genes used 45 (dropped as expressed: ['ACTA1'])\n"}
+,{"stream_name":"stdout","time":108.841352304,"data":"== GSE202491 human islet: 27111 cells; null genes used 43 (dropped as expressed: ['INS', 'GCG', 'PRSS1', 'CPA1', 'CELA3A', 'CTRB1', 'PNLIP'])\n"}
+,{"stream_name":"stdout","time":112.057427308,"data":"== GSE249746 human DRG single-soma: 1136 cells; null genes used 45 (dropped as expressed: ['CYP2E1', 'SFTPC', 'NPPB', 'MYLPF', 'NPHS1'])\n"}
+,{"stream_name":"stdout","time":112.922272915,"data":"== GSE310000 human DRG: 11669 cells; null genes used 49 (dropped as expressed: ['CYP2E1'])\n"}
+,{"stream_name":"stdout","time":116.439449175,"data":"                               dataset                   group   gene       n    det  adj_pct  p95_pct   call\n"}
+,{"stream_name":"stdout","time":116.439479315,"data":"0            GSE168737 mouse hindbrain               all cells  GLP1R   16912    195    0.851    1.028  False\n"}
+,{"stream_name":"stdout","time":116.439483305,"data":"1            GSE168737 mouse hindbrain               all cells   GIPR   16912    459    2.711    1.028   True\n"}
+,{"stream_name":"stdout","time":116.439487075,"data":"2            GSE168737 mouse hindbrain               all cells   GCGR   16912      5    0.014    1.028  False\n"}
+,{"stream_name":"stdout","time":116.439491645,"data":"3            GSE168737 mouse hindbrain               all cells  CALCR   16912    209    0.916    1.028  False\n"}
+,{"stream_name":"stdout","time":116.439496175,"data":"4            GSE168737 mouse hindbrain               all cells  RAMP1   16912    602    3.551    1.028   True\n"}
+,{"stream_name":"stdout","time":116.439501215,"data":"5            GSE168737 mouse hindbrain               all cells  RAMP2   16912    287    1.575    1.028   True\n"}
+,{"stream_name":"stdout","time":116.439506105,"data":"6            GSE168737 mouse hindbrain               all cells  RAMP3   16912    165    0.897    1.028  False\n"}
+,{"stream_name":"stdout","time":116.439510955,"data":"2001             GSE313095 mouse islet               all cells  GLP1R    8848   4078   44.500    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439529875,"data":"2002             GSE313095 mouse islet               all cells   GIPR    8848   3792   41.136    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439533905,"data":"2003             GSE313095 mouse islet               all cells   GCGR    8848    792    7.613    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439536945,"data":"2004             GSE313095 mouse islet               all cells  CALCR    8848     20    0.211    0.861  False\n"}
+,{"stream_name":"stdout","time":116.439539935,"data":"2005             GSE313095 mouse islet               all cells  RAMP1    8848    238    1.946    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439542945,"data":"2006             GSE313095 mouse islet               all cells  RAMP2    8848    350    2.782    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439545935,"data":"2007             GSE313095 mouse islet               all cells  RAMP3    8848    184    1.413    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439548935,"data":"3036                GSE197289 human TG              nociceptor  GLP1R    1328      1    0.000    1.015  False\n"}
+,{"stream_name":"stdout","time":116.439551905,"data":"3037                GSE197289 human TG              nociceptor   GIPR    1328      9    0.207    1.015  False\n"}
+,{"stream_name":"stdout","time":116.439555435,"data":"3038                GSE197289 human TG              nociceptor   GCGR    1328     23    0.792    1.015  False\n"}
+,{"stream_name":"stdout","time":116.439559925,"data":"3039                GSE197289 human TG              nociceptor  CALCR    1328      6    0.254    1.015  False\n"}
+,{"stream_name":"stdout","time":116.439563395,"data":"3040                GSE197289 human TG              nociceptor  RAMP1    1328     22    0.835    1.015  False\n"}
+,{"stream_name":"stdout","time":116.439565615,"data":"3041                GSE197289 human TG              nociceptor  RAMP2    1328     45    2.987    1.015   True\n"}
+,{"stream_name":"stdout","time":116.439567825,"data":"3042                GSE197289 human TG              nociceptor  RAMP3    1328    149    8.486    1.015   True\n"}
+,{"stream_name":"stdout","time":116.439569785,"data":"3097                GSE197289 human TG            other neuron  GLP1R    2401      1    0.022    0.817  False\n"}
+,{"stream_name":"stdout","time":116.439571785,"data":"3098                GSE197289 human TG            other neuron   GIPR    2401     12    0.331    0.817  False\n"}
+,{"stream_name":"stdout","time":116.439573725,"data":"3099                GSE197289 human TG            other neuron   GCGR    2401      7    0.226    0.817  False\n"}
+,{"stream_name":"stdout","time":116.439575785,"data":"3100                GSE197289 human TG            other neuron  CALCR    2401      4    0.097    0.817  False\n"}
+,{"stream_name":"stdout","time":116.439577705,"data":"3101                GSE197289 human TG            other neuron  RAMP1    2401    134    3.421    0.817   True\n"}
+,{"stream_name":"stdout","time":116.439579635,"data":"3102                GSE197289 human TG            other neuron  RAMP2    2401     47    1.532    0.817   True\n"}
+,{"stream_name":"stdout","time":116.439581575,"data":"3103                GSE197289 human TG            other neuron  RAMP3    2401    402    9.454    0.817   True\n"}
+,{"stream_name":"stdout","time":116.439583495,"data":"3158                GSE197289 human TG            TRPM8 neuron  GLP1R     144      0    0.000    0.910  False\n"}
+,{"stream_name":"stdout","time":116.439585435,"data":"3159                GSE197289 human TG            TRPM8 neuron   GIPR     144      0    0.000    0.910  False\n"}
+,{"stream_name":"stdout","time":116.439587485,"data":"3160                GSE197289 human TG            TRPM8 neuron   GCGR     144      0    0.000    0.910  False\n"}
+,{"stream_name":"stdout","time":116.439592815,"data":"3161                GSE197289 human TG            TRPM8 neuron  CALCR     144      3    1.320    0.910  False\n"}
+,{"stream_name":"stdout","time":116.439595585,"data":"3162                GSE197289 human TG            TRPM8 neuron  RAMP1     144      4    2.714    0.910  False\n"}
+,{"stream_name":"stdout","time":116.439599025,"data":"3163                GSE197289 human TG            TRPM8 neuron  RAMP2     144      4    2.775    0.910  False\n"}
+,{"stream_name":"stdout","time":116.439602205,"data":"3164                GSE197289 human TG            TRPM8 neuron  RAMP3     144      6    2.516    0.910  False\n"}
+,{"stream_name":"stdout","time":116.439605555,"data":"3219                GSE197289 human TG            non-neuronal  GLP1R   34155    152    0.280    0.861  False\n"}
+,{"stream_name":"stdout","time":116.439609345,"data":"3220                GSE197289 human TG            non-neuronal   GIPR   34155    194    0.395    0.861  False\n"}
+,{"stream_name":"stdout","time":116.439612655,"data":"3221                GSE197289 human TG            non-neuronal   GCGR   34155    764    1.522    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439616415,"data":"3222                GSE197289 human TG            non-neuronal  CALCR   34155    117    0.287    0.861  False\n"}
+,{"stream_name":"stdout","time":116.439620155,"data":"3223                GSE197289 human TG            non-neuronal  RAMP1   34155   1338    3.352    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439623465,"data":"3224                GSE197289 human TG            non-neuronal  RAMP2   34155   2471    5.071    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439626925,"data":"3225                GSE197289 human TG            non-neuronal  RAMP3   34155    708    1.549    0.861   True\n"}
+,{"stream_name":"stdout","time":116.439630205,"data":"4256                GSE197289 mouse TG            other neuron  GLP1R    7848      6    0.038    0.647  False\n"}
+,{"stream_name":"stdout","time":116.439633275,"data":"4257                GSE197289 mouse TG            other neuron   GIPR    7848      2    0.014    0.647  False\n"}
+,{"stream_name":"stdout","time":116.439636325,"data":"4258                GSE197289 mouse TG            other neuron   GCGR    7848     12    0.070    0.647  False\n"}
+,{"stream_name":"stdout","time":116.439639305,"data":"4259                GSE197289 mouse TG            other neuron  CALCR    7848     17    0.143    0.647  False\n"}
+,{"stream_name":"stdout","time":116.439642255,"data":"4260                GSE197289 mouse TG            other neuron  RAMP1    7848     40    0.346    0.647  False\n"}
+,{"stream_name":"stdout","time":116.439645375,"data":"4261                GSE197289 mouse TG            other neuron  RAMP2    7848    214    1.475    0.647   True\n"}
+,{"stream_name":"stdout","time":116.439649115,"data":"4262                GSE197289 mouse TG            other neuron  RAMP3    7848    127    0.910    0.647   True\n"}
+,{"stream_name":"stdout","time":116.439652255,"data":"4324                GSE197289 mouse TG            TRPM8 neuron  GLP1R    1729      2    0.105    0.973  False\n"}
+,{"stream_name":"stdout","time":116.439655195,"data":"4325                GSE197289 mouse TG            TRPM8 neuron   GIPR    1729      0    0.000    0.973  False\n"}
+,{"stream_name":"stdout","time":116.439658115,"data":"4326                GSE197289 mouse TG            TRPM8 neuron   GCGR    1729      7    0.398    0.973  False\n"}
+,{"stream_name":"stdout","time":116.439661075,"data":"4327                GSE197289 mouse TG            TRPM8 neuron  CALCR    1729      4    0.021    0.973  False\n"}
+,{"stream_name":"stdout","time":116.439664245,"data":"4328                GSE197289 mouse TG            TRPM8 neuron  RAMP1    1729     20    0.939    0.973  False\n"}
+,{"stream_name":"stdout","time":116.439678355,"data":"4329                GSE197289 mouse TG            TRPM8 neuron  RAMP2    1729     57    2.681    0.973   True\n"}
+,{"stream_name":"stdout","time":116.439681845,"data":"4330                GSE197289 mouse TG            TRPM8 neuron  RAMP3    1729     31    1.685    0.973   True\n"}
+,{"stream_name":"stdout","time":116.439685025,"data":"4392                GSE197289 mouse TG              nociceptor  GLP1R    3201      2    0.032    1.505  False\n"}
+,{"stream_name":"stdout","time":116.439688215,"data":"4393                GSE197289 mouse TG              nociceptor   GIPR    3201      1    0.029    1.505  False\n"}
+,{"stream_name":"stdout","time":116.439691075,"data":"4394                GSE197289 mouse TG              nociceptor   GCGR    3201     11    0.322    1.505  False\n"}
+,{"stream_name":"stdout","time":116.439694195,"data":"4395                GSE197289 mouse TG              nociceptor  CALCR    3201     13    0.334    1.505  False\n"}
+,{"stream_name":"stdout","time":116.439697325,"data":"4396                GSE197289 mouse TG              nociceptor  RAMP1    3201     13    0.345    1.505  False\n"}
+,{"stream_name":"stdout","time":116.439700495,"data":"4397                GSE197289 mouse TG              nociceptor  RAMP2    3201     66    1.963    1.505   True\n"}
+,{"stream_name":"stdout","time":116.439703735,"data":"4398                GSE197289 mouse TG              nociceptor  RAMP3    3201     37    1.060    1.505  False\n"}
+,{"stream_name":"stdout","time":116.439706815,"data":"4460                GSE197289 mouse TG            non-neuronal  GLP1R   27421      7    0.024    0.300  False\n"}
+,{"stream_name":"stdout","time":116.439710175,"data":"4461                GSE197289 mouse TG            non-neuronal   GIPR   27421    144    0.214    0.300  False\n"}
+,{"stream_name":"stdout","time":116.439713485,"data":"4462                GSE197289 mouse TG            non-neuronal   GCGR   27421      8    0.023    0.300  False\n"}
+,{"stream_name":"stdout","time":116.439717025,"data":"4463                GSE197289 mouse TG            non-neuronal  CALCR   27421      5    0.017    0.300  False\n"}
+,{"stream_name":"stdout","time":116.439720535,"data":"4464                GSE197289 mouse TG            non-neuronal  RAMP1   27421    565    1.854    0.300   True\n"}
+,{"stream_name":"stdout","time":116.439723715,"data":"4465                GSE197289 mouse TG            non-neuronal  RAMP2   27421   5576   19.565    0.300   True\n"}
+,{"stream_name":"stdout","time":116.439726705,"data":"4466                GSE197289 mouse TG            non-neuronal  RAMP3   27421    124    0.451    0.300   True\n"}
+,{"stream_name":"stdout","time":116.439729735,"data":"5616              GSE130973 human skin            keratinocyte  GLP1R    8335      0    0.000    0.425  False\n"}
+,{"stream_name":"stdout","time":116.439732665,"data":"5617              GSE130973 human skin            keratinocyte   GIPR    8335     49    0.547    0.425   True\n"}
+,{"stream_name":"stdout","time":116.439735655,"data":"5618              GSE130973 human skin            keratinocyte   GCGR    8335     10    0.073    0.425  False\n"}
+,{"stream_name":"stdout","time":116.439738995,"data":"5619              GSE130973 human skin            keratinocyte  CALCR    8335      3    0.036    0.425  False\n"}
+,{"stream_name":"stdout","time":116.439742095,"data":"5620              GSE130973 human skin            keratinocyte  RAMP1    8335    425    4.324    0.425   True\n"}
+,{"stream_name":"stdout","time":116.439745095,"data":"5621              GSE130973 human skin            keratinocyte  RAMP2    8335   1851   19.399    0.425   True\n"}
+,{"stream_name":"stdout","time":116.439752035,"data":"5622              GSE130973 human skin            keratinocyte  RAMP3    8335   1142   11.157    0.425   True\n"}
+,{"stream_name":"stdout","time":116.439755245,"data":"5689              GSE130973 human skin  smooth muscle/pericyte  GLP1R    1105      0    0.000    0.406  False\n"}
+,{"stream_name":"stdout","time":116.439758215,"data":"5690              GSE130973 human skin  smooth muscle/pericyte   GIPR    1105      2    0.174    0.406  False\n"}
+,{"stream_name":"stdout","time":116.439761225,"data":"5691              GSE130973 human skin  smooth muscle/pericyte   GCGR    1105      0    0.000    0.406  False\n"}
+,{"stream_name":"stdout","time":116.439764295,"data":"5692              GSE130973 human skin  smooth muscle/pericyte  CALCR    1105      0    0.000    0.406  False\n"}
+,{"stream_name":"stdout","time":116.439767275,"data":"5693              GSE130973 human skin  smooth muscle/pericyte  RAMP1    1105    267   23.059    0.406   True\n"}
+,{"stream_name":"stdout","time":116.439778875,"data":"5694              GSE130973 human skin  smooth muscle/pericyte  RAMP2    1105    131    5.392    0.406   True\n"}
+,{"stream_name":"stdout","time":116.439782315,"data":"5695              GSE130973 human skin  smooth muscle/pericyte  RAMP3    1105     50    1.551    0.406   True\n"}
+,{"stream_name":"stdout","time":116.439786005,"data":"5762              GSE130973 human skin              fibroblast  GLP1R    6264      0    0.000    0.169  False\n"}
+,{"stream_name":"stdout","time":116.439789665,"data":"5763              GSE130973 human skin              fibroblast   GIPR    6264      6    0.069    0.169  False\n"}
+,{"stream_name":"stdout","time":116.439793215,"data":"5764              GSE130973 human skin              fibroblast   GCGR    6264      2    0.032    0.169  False\n"}
+,{"stream_name":"stdout","time":116.439796645,"data":"5765              GSE130973 human skin              fibroblast  CALCR    6264      0    0.000    0.169  False\n"}
+,{"stream_name":"stdout","time":116.439800205,"data":"5766              GSE130973 human skin              fibroblast  RAMP1    6264    173    2.200    0.169   True\n"}
+,{"stream_name":"stdout","time":116.439803695,"data":"5767              GSE130973 human skin              fibroblast  RAMP2    6264    914   12.505    0.169   True\n"}
+,{"stream_name":"stdout","time":116.439807125,"data":"5768              GSE130973 human skin              fibroblast  RAMP3    6264    210    2.342    0.169   True\n"}
+,{"stream_name":"stdout","time":116.439810515,"data":"5835              GSE130973 human skin              melanocyte  GLP1R      82      0    0.000    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439817095,"data":"5836              GSE130973 human skin              melanocyte   GIPR      82      0    0.000    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439820245,"data":"5837              GSE130973 human skin              melanocyte   GCGR      82      0    0.000    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439823285,"data":"5838              GSE130973 human skin              melanocyte  CALCR      82      0    0.000    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439826255,"data":"5839              GSE130973 human skin              melanocyte  RAMP1      82     24   28.570    0.000   True\n"}
+,{"stream_name":"stdout","time":116.439829285,"data":"5840              GSE130973 human skin              melanocyte  RAMP2      82      5    5.646    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439832245,"data":"5841              GSE130973 human skin              melanocyte  RAMP3      82      3    3.666    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439835285,"data":"5908              GSE130973 human skin              unassigned  GLP1R     276      0    0.000    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439842695,"data":"5909              GSE130973 human skin              unassigned   GIPR     276      0    0.000    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439845975,"data":"5910              GSE130973 human skin              unassigned   GCGR     276      0    0.000    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439848935,"data":"5911              GSE130973 human skin              unassigned  CALCR     276      0    0.000    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439851935,"data":"5912              GSE130973 human skin              unassigned  RAMP1     276      1    0.022    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439854935,"data":"5913              GSE130973 human skin              unassigned  RAMP2     276      3    0.851    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439858055,"data":"5914              GSE130973 human skin              unassigned  RAMP3     276      2    0.508    0.000  False\n"}
+,{"stream_name":"stdout","time":116.439860975,"data":"7514       GSE190442 human spinal cord            other neuron  GLP1R    2051     29    0.175    0.473  False\n"}
+,{"stream_name":"stdout","time":116.439863965,"data":"7515       GSE190442 human spinal cord            other neuron   GIPR    2051     55    0.539    0.473   True\n"}
+,{"stream_name":"stdout","time":116.439867295,"data":"7516       GSE190442 human spinal cord            other neuron   GCGR    2051      9    0.051    0.473  False\n"}
+,{"stream_name":"stdout","time":116.439870465,"data":"7517       GSE190442 human spinal cord            other neuron  CALCR    2051     33    0.269    0.473  False\n"}
+,{"stream_name":"stdout","time":116.439873615,"data":"7518       GSE190442 human spinal cord            other neuron  RAMP1    2051    689   29.665    0.473   True\n"}
+,{"stream_name":"stdout","time":116.439876875,"data":"7519       GSE190442 human spinal cord            other neuron  RAMP2    2051     19    0.464    0.473  False\n"}
+,{"stream_name":"stdout","time":116.439878845,"data":"7520       GSE190442 human spinal cord            other neuron  RAMP3    2051     39    1.098    0.473   True\n"}
+,{"stream_name":"stdout","time":116.439882055,"data":"7587       GSE190442 human spinal cord      dorsal-horn neuron  GLP1R    1102     26    2.396    2.799  False\n"}
+,{"stream_name":"stdout","time":116.439885565,"data":"7588       GSE190442 human spinal cord      dorsal-horn neuron   GIPR    1102     70    6.430    2.799   True\n"}
+,{"stream_name":"stdout","time":116.439888855,"data":"7589       GSE190442 human spinal cord      dorsal-horn neuron   GCGR    1102      4    0.345    2.799  False\n"}
+,{"stream_name":"stdout","time":116.439892255,"data":"7590       GSE190442 human spinal cord      dorsal-horn neuron  CALCR    1102     12    1.101    2.799  False\n"}
+,{"stream_name":"stdout","time":116.439895565,"data":"7591       GSE190442 human spinal cord      dorsal-horn neuron  RAMP1    1102    127   11.544    2.799   True\n"}
+,{"stream_name":"stdout","time":116.439898875,"data":"7592       GSE190442 human spinal cord      dorsal-horn neuron  RAMP2    1102     41    3.448    2.799   True\n"}
+,{"stream_name":"stdout","time":116.439902175,"data":"7593       GSE190442 human spinal cord      dorsal-horn neuron  RAMP3    1102     84    7.544    2.799   True\n"}
+,{"stream_name":"stdout","time":116.439905635,"data":"7660       GSE190442 human spinal cord            non-neuronal  GLP1R   52136    100    0.168    1.316  False\n"}
+,{"stream_name":"stdout","time":116.439908875,"data":"7661       GSE190442 human spinal cord            non-neuronal   GIPR   52136   2004    3.630    1.316   True\n"}
+,{"stream_name":"stdout","time":116.439911825,"data":"7662       GSE190442 human spinal cord            non-neuronal   GCGR   52136     28    0.047    1.316  False\n"}
+,{"stream_name":"stdout","time":116.439919245,"data":"7663       GSE190442 human spinal cord            non-neuronal  CALCR   52136    452    0.866    1.316  False\n"}
+,{"stream_name":"stdout","time":116.439922335,"data":"7664       GSE190442 human spinal cord            non-neuronal  RAMP1   52136   7761   13.331    1.316   True\n"}
+,{"stream_name":"stdout","time":116.439925305,"data":"7665       GSE190442 human spinal cord            non-neuronal  RAMP2   52136    428    0.669    1.316  False\n"}
+,{"stream_name":"stdout","time":116.439928285,"data":"7666       GSE190442 human spinal cord            non-neuronal  RAMP3   52136   2301    3.317    1.316   True\n"}
+,{"stream_name":"stdout","time":116.439931305,"data":"11164    GSE201546 Jung guinea pig DRG            non-neuronal  GLP1R   41156      0    0.000    0.385  False\n"}
+,{"stream_name":"stdout","time":116.439934305,"data":"11165    GSE201546 Jung guinea pig DRG            non-neuronal   GIPR   41156     30    0.027    0.385  False\n"}
+,{"stream_name":"stdout","time":116.439937325,"data":"11166    GSE201546 Jung guinea pig DRG            non-neuronal   GCGR   41156      9    0.014    0.385  False\n"}
+,{"stream_name":"stdout","time":116.439941245,"data":"11167    GSE201546 Jung guinea pig DRG            non-neuronal  CALCR   41156      3    0.005    0.385  False\n"}
+,{"stream_name":"stdout","time":116.439944255,"data":"11168    GSE201546 Jung guinea pig DRG            non-neuronal  RAMP1   41156  16204   35.551    0.385   True\n"}
+,{"stream_name":"stdout","time":116.439947205,"data":"11169    GSE201546 Jung guinea pig DRG            non-neuronal  RAMP2   41156  17143   38.192    0.385   True\n"}
+,{"stream_name":"stdout","time":116.439950215,"data":"11170    GSE201546 Jung guinea pig DRG            non-neuronal  RAMP3   41156  11379   21.734    0.385   True\n"}
+,{"stream_name":"stdout","time":116.439953215,"data":"11213    GSE201546 Jung guinea pig DRG            other neuron  GLP1R    2872      0    0.000    0.451  False\n"}
+,{"stream_name":"stdout","time":116.439956235,"data":"11214    GSE201546 Jung guinea pig DRG            other neuron   GIPR    2872      0    0.000    0.451  False\n"}
+,{"stream_name":"stdout","time":116.439959535,"data":"11215    GSE201546 Jung guinea pig DRG            other neuron   GCGR    2872      0    0.000    0.451  False\n"}
+,{"stream_name":"stdout","time":116.439962525,"data":"11216    GSE201546 Jung guinea pig DRG            other neuron  CALCR    2872      0    0.000    0.451  False\n"}
+,{"stream_name":"stdout","time":116.439965735,"data":"11217    GSE201546 Jung guinea pig DRG            other neuron  RAMP1    2872   2802   99.165    0.451   True\n"}
+,{"stream_name":"stdout","time":116.439968235,"data":"11218    GSE201546 Jung guinea pig DRG            other neuron  RAMP2    2872    406    8.665    0.451   True\n"}
+,{"stream_name":"stdout","time":116.439970185,"data":"11219    GSE201546 Jung guinea pig DRG            other neuron  RAMP3    2872   1902   64.256    0.451   True\n"}
+,{"stream_name":"stdout","time":116.440004875,"data":"11262    GSE201546 Jung guinea pig DRG              nociceptor  GLP1R    2244      0    0.000    0.492  False\n"}
+,{"stream_name":"stdout","time":116.440009455,"data":"11263    GSE201546 Jung guinea pig DRG              nociceptor   GIPR    2244      2    0.042    0.492  False\n"}
+,{"stream_name":"stdout","time":116.440012685,"data":"11264    GSE201546 Jung guinea pig DRG              nociceptor   GCGR    2244      0    0.000    0.492  False\n"}
+,{"stream_name":"stdout","time":116.440015735,"data":"11265    GSE201546 Jung guinea pig DRG              nociceptor  CALCR    2244      0    0.000    0.492  False\n"}
+,{"stream_name":"stdout","time":116.440018695,"data":"11266    GSE201546 Jung guinea pig DRG              nociceptor  RAMP1    2244   2199   99.083    0.492   True\n"}
+,{"stream_name":"stdout","time":116.440026115,"data":"11267    GSE201546 Jung guinea pig DRG              nociceptor  RAMP2    2244    775   26.674    0.492   True\n"}
+,{"stream_name":"stdout","time":116.440029225,"data":"11268    GSE201546 Jung guinea pig DRG              nociceptor  RAMP3    2244   1918   90.670    0.492   True\n"}
+,{"stream_name":"stdout","time":116.440032735,"data":"12340       GSE201585 Jung macaque DRG            non-neuronal  GLP1R  116344     13    0.007    0.586  False\n"}
+,{"stream_name":"stdout","time":116.440035845,"data":"12341       GSE201585 Jung macaque DRG            non-neuronal   GIPR  116344     71    0.053    0.586  False\n"}
+,{"stream_name":"stdout","time":116.440038805,"data":"12342       GSE201585 Jung macaque DRG            non-neuronal   GCGR  116344    255    0.120    0.586  False\n"}
+,{"stream_name":"stdout","time":116.440041765,"data":"12343       GSE201585 Jung macaque DRG            non-neuronal  CALCR  116344    333    0.242    0.586  False\n"}
+,{"stream_name":"stdout","time":116.440044805,"data":"12344       GSE201585 Jung macaque DRG            non-neuronal  RAMP1  116344   5324    3.800    0.586   True\n"}
+,{"stream_name":"stdout","time":116.440047895,"data":"12345       GSE201585 Jung macaque DRG            non-neuronal  RAMP2  116344   7734    5.393    0.586   True\n"}
+,{"stream_name":"stdout","time":116.440050885,"data":"12346       GSE201585 Jung macaque DRG            non-neuronal  RAMP3  116344  24884   15.324    0.586   True\n"}
+,{"stream_name":"stdout","time":116.440053835,"data":"12400       GSE201585 Jung macaque DRG            other neuron  GLP1R    2525      3    0.120    0.531  False\n"}
+,{"stream_name":"stdout","time":116.440056825,"data":"12401       GSE201585 Jung macaque DRG            other neuron   GIPR    2525      4    0.107    0.531  False\n"}
+,{"stream_name":"stdout","time":116.440059955,"data":"12402       GSE201585 Jung macaque DRG            other neuron   GCGR    2525     44    1.247    0.531   True\n"}
+,{"stream_name":"stdout","time":116.440063445,"data":"12403       GSE201585 Jung macaque DRG            other neuron  CALCR    2525      6    0.223    0.531  False\n"}
+,{"stream_name":"stdout","time":116.440066315,"data":"12404       GSE201585 Jung macaque DRG            other neuron  RAMP1    2525    175    5.869    0.531   True\n"}
+,{"stream_name":"stdout","time":116.440069635,"data":"12405       GSE201585 Jung macaque DRG            other neuron  RAMP2    2525    131    3.826    0.531   True\n"}
+,{"stream_name":"stdout","time":116.440072225,"data":"12406       GSE201585 Jung macaque DRG            other neuron  RAMP3    2525   1035   38.527    0.531   True\n"}
+,{"stream_name":"stdout","time":116.440075725,"data":"14200         GSE201586 Jung human DRG            other neuron  GLP1R   33828     21    0.062    0.680  False\n"}
+,{"stream_name":"stdout","time":116.440079095,"data":"14201         GSE201586 Jung human DRG            other neuron   GIPR   33828     29    0.082    0.680  False\n"}
+,{"stream_name":"stdout","time":116.440082785,"data":"14202         GSE201586 Jung human DRG            other neuron   GCGR   33828     24    0.068    0.680  False\n"}
+,{"stream_name":"stdout","time":116.440086115,"data":"14203         GSE201586 Jung human DRG            other neuron  CALCR   33828     34    0.100    0.680  False\n"}
+,{"stream_name":"stdout","time":116.440089725,"data":"14204         GSE201586 Jung human DRG            other neuron  RAMP1   33828    166    0.476    0.680  False\n"}
+,{"stream_name":"stdout","time":116.440093715,"data":"14205         GSE201586 Jung human DRG            other neuron  RAMP2   33828    136    0.400    0.680  False\n"}
+,{"stream_name":"stdout","time":116.440101325,"data":"14206         GSE201586 Jung human DRG            other neuron  RAMP3   33828     87    0.250    0.680  False\n"}
+,{"stream_name":"stdout","time":116.440104725,"data":"14273         GSE201586 Jung human DRG            non-neuronal  GLP1R  106018    149    0.101    0.534  False\n"}
+,{"stream_name":"stdout","time":116.440107665,"data":"14274         GSE201586 Jung human DRG            non-neuronal   GIPR  106018    119    0.088    0.534  False\n"}
+,{"stream_name":"stdout","time":116.440110705,"data":"14275         GSE201586 Jung human DRG            non-neuronal   GCGR  106018   1278    0.983    0.534   True\n"}
+,{"stream_name":"stdout","time":116.440113695,"data":"14276         GSE201586 Jung human DRG            non-neuronal  CALCR  106018    336    0.228    0.534  False\n"}
+,{"stream_name":"stdout","time":116.440116645,"data":"14277         GSE201586 Jung human DRG            non-neuronal  RAMP1  106018   2763    1.763    0.534   True\n"}
+,{"stream_name":"stdout","time":116.440119665,"data":"14278         GSE201586 Jung human DRG            non-neuronal  RAMP2  106018   5472    4.071    0.534   True\n"}
+,{"stream_name":"stdout","time":116.440122695,"data":"14279         GSE201586 Jung human DRG            non-neuronal  RAMP3  106018   4744    3.979    0.534   True\n"}
+,{"stream_name":"stdout","time":116.440125675,"data":"14346         GSE201586 Jung human DRG              nociceptor  GLP1R    4228      7    0.033    1.128  False\n"}
+,{"stream_name":"stdout","time":116.440128705,"data":"14347         GSE201586 Jung human DRG              nociceptor   GIPR    4228     32    0.194    1.128  False\n"}
+,{"stream_name":"stdout","time":116.440131685,"data":"14348         GSE201586 Jung human DRG              nociceptor   GCGR    4228     70    1.057    1.128  False\n"}
+,{"stream_name":"stdout","time":116.440134685,"data":"14349         GSE201586 Jung human DRG              nociceptor  CALCR    4228     17    0.230    1.128  False\n"}
+,{"stream_name":"stdout","time":116.440137685,"data":"14350         GSE201586 Jung human DRG              nociceptor  RAMP1    4228    172    2.522    1.128   True\n"}
+,{"stream_name":"stdout","time":116.440140675,"data":"14351         GSE201586 Jung human DRG              nociceptor  RAMP2    4228    150    2.745    1.128   True\n"}
+,{"stream_name":"stdout","time":116.440143665,"data":"14352         GSE201586 Jung human DRG              nociceptor  RAMP3    4228    576   10.804    1.128   True\n"}
+,{"stream_name":"stdout","time":116.440155755,"data":"16244         GSE201653 Jung mouse DRG            other neuron  GLP1R    2358      0    0.000    0.146  False\n"}
+,{"stream_name":"stdout","time":116.440158725,"data":"16245         GSE201653 Jung mouse DRG            other neuron   GIPR    2358      0    0.000    0.146  False\n"}
+,{"stream_name":"stdout","time":116.440162035,"data":"16246         GSE201653 Jung mouse DRG            other neuron   GCGR    2358      0    0.000    0.146  False\n"}
+,{"stream_name":"stdout","time":116.440164385,"data":"16247         GSE201653 Jung mouse DRG            other neuron  CALCR    2358      0    0.000    0.146  False\n"}
+,{"stream_name":"stdout","time":116.440167345,"data":"16248         GSE201653 Jung mouse DRG            other neuron  RAMP1    2358      5    0.125    0.146  False\n"}
+,{"stream_name":"stdout","time":116.440170835,"data":"16249         GSE201653 Jung mouse DRG            other neuron  RAMP2    2358    142    3.741    0.146   True\n"}
+,{"stream_name":"stdout","time":116.440174115,"data":"16250         GSE201653 Jung mouse DRG            other neuron  RAMP3    2358      7    0.292    0.146  False\n"}
+,{"stream_name":"stdout","time":116.440177615,"data":"16313         GSE201653 Jung mouse DRG              nociceptor  GLP1R    7160      1    0.000    0.490  False\n"}
+,{"stream_name":"stdout","time":116.440186705,"data":"16314         GSE201653 Jung mouse DRG              nociceptor   GIPR    7160      2    0.002    0.490  False\n"}
+,{"stream_name":"stdout","time":116.440190285,"data":"16315         GSE201653 Jung mouse DRG              nociceptor   GCGR    7160      0    0.000    0.490  False\n"}
+,{"stream_name":"stdout","time":116.440193925,"data":"16316         GSE201653 Jung mouse DRG              nociceptor  CALCR    7160      2    0.015    0.490  False\n"}
+,{"stream_name":"stdout","time":116.440196995,"data":"16317         GSE201653 Jung mouse DRG              nociceptor  RAMP1    7160     49    0.340    0.490  False\n"}
+,{"stream_name":"stdout","time":116.440199995,"data":"16318         GSE201653 Jung mouse DRG              nociceptor  RAMP2    7160    816    7.747    0.490   True\n"}
+,{"stream_name":"stdout","time":116.440202965,"data":"16319         GSE201653 Jung mouse DRG              nociceptor  RAMP3    7160     86    0.762    0.490   True\n"}
+,{"stream_name":"stdout","time":116.440205915,"data":"16382         GSE201653 Jung mouse DRG            non-neuronal  GLP1R   30413      0    0.000    0.512  False\n"}
+,{"stream_name":"stdout","time":116.440208835,"data":"16383         GSE201653 Jung mouse DRG            non-neuronal   GIPR   30413      5    0.016    0.512  False\n"}
+,{"stream_name":"stdout","time":116.440211775,"data":"16384         GSE201653 Jung mouse DRG            non-neuronal   GCGR   30413      1    0.001    0.512  False\n"}
+,{"stream_name":"stdout","time":116.440214745,"data":"16385         GSE201653 Jung mouse DRG            non-neuronal  CALCR   30413      7    0.023    0.512  False\n"}
+,{"stream_name":"stdout","time":116.440217705,"data":"16386         GSE201653 Jung mouse DRG            non-neuronal  RAMP1   30413    237    0.681    0.512   True\n"}
+,{"stream_name":"stdout","time":116.440220655,"data":"16387         GSE201653 Jung mouse DRG            non-neuronal  RAMP2   30413   6574   20.178    0.512   True\n"}
+,{"stream_name":"stdout","time":116.440223595,"data":"16388         GSE201653 Jung mouse DRG            non-neuronal  RAMP3   30413     98    0.287    0.512  False\n"}
+,{"stream_name":"stdout","time":116.440227155,"data":"17900              GSE168243 human DRG            non-neuronal  GLP1R     181      0    0.000    1.802  False\n"}
+,{"stream_name":"stdout","time":116.440230145,"data":"17901              GSE168243 human DRG            non-neuronal   GIPR     181      4    1.290    1.802  False\n"}
+,{"stream_name":"stdout","time":116.440233125,"data":"17902              GSE168243 human DRG            non-neuronal   GCGR     181     27    7.631    1.802   True\n"}
+,{"stream_name":"stdout","time":116.440236145,"data":"17903              GSE168243 human DRG            non-neuronal  CALCR     181      0    0.000    1.802  False\n"}
+,{"stream_name":"stdout","time":116.440239065,"data":"17904              GSE168243 human DRG            non-neuronal  RAMP1     181     10    2.126    1.802   True\n"}
+,{"stream_name":"stdout","time":116.440242035,"data":"17905              GSE168243 human DRG            non-neuronal  RAMP2     181      4    0.443    1.802  False\n"}
+,{"stream_name":"stdout","time":116.440245085,"data":"17906              GSE168243 human DRG            non-neuronal  RAMP3     181     31   13.117    1.802   True\n"}
+,{"stream_name":"stdout","time":116.440248305,"data":"17973              GSE168243 human DRG              nociceptor  GLP1R     912      1    0.110    1.616  False\n"}
+,{"stream_name":"stdout","time":116.440251375,"data":"17974              GSE168243 human DRG              nociceptor   GIPR     912     22    2.338    1.616   True\n"}
+,{"stream_name":"stdout","time":116.440254285,"data":"17975              GSE168243 human DRG              nociceptor   GCGR     912     34    3.196    1.616   True\n"}
+,{"stream_name":"stdout","time":116.440262505,"data":"17976              GSE168243 human DRG              nociceptor  CALCR     912      2    0.219    1.616  False\n"}
+,{"stream_name":"stdout","time":116.440266085,"data":"17977              GSE168243 human DRG              nociceptor  RAMP1     912     22    2.155    1.616   True\n"}
+,{"stream_name":"stdout","time":116.440269785,"data":"17978              GSE168243 human DRG              nociceptor  RAMP2     912      1    0.081    1.616  False\n"}
+,{"stream_name":"stdout","time":116.440273235,"data":"17979              GSE168243 human DRG              nociceptor  RAMP3     912    158   15.208    1.616   True\n"}
+,{"stream_name":"stdout","time":116.440276625,"data":"18046              GSE168243 human DRG            other neuron  GLP1R     744      0    0.000    0.954  False\n"}
+,{"stream_name":"stdout","time":116.440280045,"data":"18047              GSE168243 human DRG            other neuron   GIPR     744      4    0.414    0.954  False\n"}
+,{"stream_name":"stdout","time":116.440283425,"data":"18048              GSE168243 human DRG            other neuron   GCGR     744     10    1.120    0.954   True\n"}
+,{"stream_name":"stdout","time":116.440287015,"data":"18049              GSE168243 human DRG            other neuron  CALCR     744      2    0.227    0.954  False\n"}
+,{"stream_name":"stdout","time":116.440289925,"data":"18050              GSE168243 human DRG            other neuron  RAMP1     744     29    2.247    0.954   True\n"}
+,{"stream_name":"stdout","time":116.440293505,"data":"18051              GSE168243 human DRG            other neuron  RAMP2     744      4    0.456    0.954  False\n"}
+,{"stream_name":"stdout","time":116.440296575,"data":"18052              GSE168243 human DRG            other neuron  RAMP3     744    126   13.620    0.954   True\n"}
+,{"stream_name":"stdout","time":116.440299495,"data":"19068           GSE185173 mouse nodose            non-neuronal  GLP1R     880      0    0.000    1.070  False\n"}
+,{"stream_name":"stdout","time":116.440302435,"data":"19069           GSE185173 mouse nodose            non-neuronal   GIPR     880      0    0.000    1.070  False\n"}
+,{"stream_name":"stdout","time":116.440305365,"data":"19070           GSE185173 mouse nodose            non-neuronal   GCGR     880      0    0.000    1.070  False\n"}
+,{"stream_name":"stdout","time":116.440308295,"data":"19071           GSE185173 mouse nodose            non-neuronal  CALCR     880      0    0.000    1.070  False\n"}
+,{"stream_name":"stdout","time":116.440311245,"data":"19072           GSE185173 mouse nodose            non-neuronal  RAMP1     880     10    0.930    1.070  False\n"}
+,{"stream_name":"stdout","time":116.440314165,"data":"19073           GSE185173 mouse nodose            non-neuronal  RAMP2     880    356   39.021    1.070   True\n"}
+,{"stream_name":"stdout","time":116.440317085,"data":"19074           GSE185173 mouse nodose            non-neuronal  RAMP3     880     25    2.792    1.070   True\n"}
+,{"stream_name":"stdout","time":116.440320085,"data":"19137           GSE185173 mouse nodose    vagal sensory neuron  GLP1R    4543      0    0.000    0.977  False\n"}
+,{"stream_name":"stdout","time":116.440322995,"data":"19138           GSE185173 mouse nodose    vagal sensory neuron   GIPR    4543      2    0.040    0.977  False\n"}
+,{"stream_name":"stdout","time":116.440325945,"data":"19139           GSE185173 mouse nodose    vagal sensory neuron   GCGR    4543      3    0.066    0.977  False\n"}
+,{"stream_name":"stdout","time":116.440328875,"data":"19140           GSE185173 mouse nodose    vagal sensory neuron  CALCR    4543      0    0.000    0.977  False\n"}
+,{"stream_name":"stdout","time":116.440331885,"data":"19141           GSE185173 mouse nodose    vagal sensory neuron  RAMP1    4543    338    7.439    0.977   True\n"}
+,{"stream_name":"stdout","time":116.440338815,"data":"19142           GSE185173 mouse nodose    vagal sensory neuron  RAMP2    4543    278    6.120    0.977   True\n"}
+,{"stream_name":"stdout","time":116.440342215,"data":"19143           GSE185173 mouse nodose    vagal sensory neuron  RAMP3    4543     11    0.182    0.977  False\n"}
+,{"stream_name":"stdout","time":116.440345265,"data":"19206           GSE185173 mouse nodose      sympathetic neuron  GLP1R      84      0    0.000    1.051  False\n"}
+,{"stream_name":"stdout","time":116.440348665,"data":"19207           GSE185173 mouse nodose      sympathetic neuron   GIPR      84      0    0.000    1.051  False\n"}
+,{"stream_name":"stdout","time":116.440350715,"data":"19208           GSE185173 mouse nodose      sympathetic neuron   GCGR      84      3    3.277    1.051  False\n"}
+,{"stream_name":"stdout","time":116.440354545,"data":"19209           GSE185173 mouse nodose      sympathetic neuron  CALCR      84      0    0.000    1.051  False\n"}
+,{"stream_name":"stdout","time":116.440357965,"data":"19210           GSE185173 mouse nodose      sympathetic neuron  RAMP1      84     42   50.498    1.051   True\n"}
+,{"stream_name":"stdout","time":116.440361525,"data":"19211           GSE185173 mouse nodose      sympathetic neuron  RAMP2      84      2    1.481    1.051  False\n"}
+,{"stream_name":"stdout","time":116.440365155,"data":"19212           GSE185173 mouse nodose      sympathetic neuron  RAMP3      84      0    0.000    1.051  False\n"}
+,{"stream_name":"stdout","time":116.440368505,"data":"20862            GSE202491 human islet                    beta  GLP1R   10585    922    8.364    2.977   True\n"}
+,{"stream_name":"stdout","time":116.440371875,"data":"20863            GSE202491 human islet                    beta   GIPR   10585   1249   10.788    2.977   True\n"}
+,{"stream_name":"stdout","time":116.440375385,"data":"20864            GSE202491 human islet                    beta   GCGR   10585   1731   16.393    2.977   True\n"}
+,{"stream_name":"stdout","time":116.440378755,"data":"20865            GSE202491 human islet                    beta  CALCR   10585      0    0.000    2.977  False\n"}
+,{"stream_name":"stdout","time":116.440381865,"data":"20866            GSE202491 human islet                    beta  RAMP1   10585    352    3.283    2.977   True\n"}
+,{"stream_name":"stdout","time":116.440384875,"data":"20867            GSE202491 human islet                    beta  RAMP2   10585    458    4.280    2.977   True\n"}
+,{"stream_name":"stdout","time":116.440387945,"data":"20868            GSE202491 human islet                    beta  RAMP3   10585      1    0.004    2.977  False\n"}
+,{"stream_name":"stdout","time":116.440390985,"data":"20935            GSE202491 human islet                   alpha  GLP1R   14217    103    0.328    2.107  False\n"}
+,{"stream_name":"stdout","time":116.440393965,"data":"20936            GSE202491 human islet                   alpha   GIPR   14217   1217    8.391    2.107   True\n"}
+,{"stream_name":"stdout","time":116.440396985,"data":"20937            GSE202491 human islet                   alpha   GCGR   14217    276    0.900    2.107  False\n"}
+,{"stream_name":"stdout","time":116.440399995,"data":"20938            GSE202491 human islet                   alpha  CALCR   14217      2    0.001    2.107  False\n"}
+,{"stream_name":"stdout","time":116.440402945,"data":"20939            GSE202491 human islet                   alpha  RAMP1   14217    456    2.147    2.107   True\n"}
+,{"stream_name":"stdout","time":116.440405915,"data":"20940            GSE202491 human islet                   alpha  RAMP2   14217   3201   21.736    2.107   True\n"}
+,{"stream_name":"stdout","time":116.440416495,"data":"20941            GSE202491 human islet                   alpha  RAMP3   14217      0    0.000    2.107  False\n"}
+,{"stream_name":"stdout","time":116.440420045,"data":"21008            GSE202491 human islet                   delta  GLP1R    1614     71    3.986    1.361   True\n"}
+,{"stream_name":"stdout","time":116.440423105,"data":"21009            GSE202491 human islet                   delta   GIPR    1614    179   10.976    1.361   True\n"}
+,{"stream_name":"stdout","time":116.440426145,"data":"21010            GSE202491 human islet                   delta   GCGR    1614    161    9.442    1.361   True\n"}
+,{"stream_name":"stdout","time":116.440429185,"data":"21011            GSE202491 human islet                   delta  CALCR    1614     10    0.303    1.361  False\n"}
+,{"stream_name":"stdout","time":116.440432675,"data":"21012            GSE202491 human islet                   delta  RAMP1    1614     92    5.565    1.361   True\n"}
+,{"stream_name":"stdout","time":116.440435625,"data":"21013            GSE202491 human islet                   delta  RAMP2    1614     92    4.879    1.361   True\n"}
+,{"stream_name":"stdout","time":116.440438755,"data":"21014            GSE202491 human islet                   delta  RAMP3    1614      1    0.034    1.361  False\n"}
+,{"stream_name":"stdout","time":116.440440745,"data":"21081            GSE202491 human islet                   gamma  GLP1R     695     15    1.362    1.982  False\n"}
+,{"stream_name":"stdout","time":116.440443135,"data":"21082            GSE202491 human islet                   gamma   GIPR     695     68    9.610    1.982   True\n"}
+,{"stream_name":"stdout","time":116.440446505,"data":"21083            GSE202491 human islet                   gamma   GCGR     695     44    2.277    1.982   True\n"}
+,{"stream_name":"stdout","time":116.440449795,"data":"21084            GSE202491 human islet                   gamma  CALCR     695      0    0.000    1.982  False\n"}
+,{"stream_name":"stdout","time":116.440453255,"data":"21085            GSE202491 human islet                   gamma  RAMP1     695     38    3.426    1.982   True\n"}
+,{"stream_name":"stdout","time":116.440456665,"data":"21086            GSE202491 human islet                   gamma  RAMP2     695     62    8.486    1.982   True\n"}
+,{"stream_name":"stdout","time":116.440460145,"data":"21087            GSE202491 human islet                   gamma  RAMP3     695      0    0.000    1.982  False\n"}
+,{"stream_name":"stdout","time":116.440463615,"data":"21446  GSE249746 human DRG single-soma              nociceptor  GLP1R     713     22    2.619    6.822  False\n"}
+,{"stream_name":"stdout","time":116.440473795,"data":"21447  GSE249746 human DRG single-soma              nociceptor   GIPR     713     49    5.800    6.822  False\n"}
+,{"stream_name":"stdout","time":116.440476865,"data":"21448  GSE249746 human DRG single-soma              nociceptor   GCGR     713     26    2.421    6.822  False\n"}
+,{"stream_name":"stdout","time":116.440479825,"data":"21449  GSE249746 human DRG single-soma              nociceptor  CALCR     713      9    1.203    6.822  False\n"}
+,{"stream_name":"stdout","time":116.440482815,"data":"21450  GSE249746 human DRG single-soma              nociceptor  RAMP1     713     62    8.023    6.822   True\n"}
+,{"stream_name":"stdout","time":116.440486485,"data":"21451  GSE249746 human DRG single-soma              nociceptor  RAMP2     713     27    2.665    6.822  False\n"}
+,{"stream_name":"stdout","time":116.440489535,"data":"21452  GSE249746 human DRG single-soma              nociceptor  RAMP3     713    224   31.329    6.822   True\n"}
+,{"stream_name":"stdout","time":116.440492615,"data":"21519  GSE249746 human DRG single-soma            other neuron  GLP1R     423     17    3.746    4.978  False\n"}
+,{"stream_name":"stdout","time":116.440499855,"data":"21520  GSE249746 human DRG single-soma            other neuron   GIPR     423     29    6.197    4.978   True\n"}
+,{"stream_name":"stdout","time":116.440502995,"data":"21521  GSE249746 human DRG single-soma            other neuron   GCGR     423      9    1.940    4.978  False\n"}
+,{"stream_name":"stdout","time":116.440505935,"data":"21522  GSE249746 human DRG single-soma            other neuron  CALCR     423      4    0.783    4.978  False\n"}
+,{"stream_name":"stdout","time":116.440509015,"data":"21523  GSE249746 human DRG single-soma            other neuron  RAMP1     423    202   46.210    4.978   True\n"}
+,{"stream_name":"stdout","time":116.440511925,"data":"21524  GSE249746 human DRG single-soma            other neuron  RAMP2     423     21    4.371    4.978  False\n"}
+,{"stream_name":"stdout","time":116.440514855,"data":"21525  GSE249746 human DRG single-soma            other neuron  RAMP3     423    231   53.609    4.978   True\n"}
+,{"stream_name":"stdout","time":116.440517805,"data":"21592              GSE310000 human DRG            other neuron  GLP1R    7437      3    0.017    0.412  False\n"}
+,{"stream_name":"stdout","time":116.440520825,"data":"21593              GSE310000 human DRG            other neuron   GIPR    7437      8    0.067    0.412  False\n"}
+,{"stream_name":"stdout","time":116.440524045,"data":"21594              GSE310000 human DRG            other neuron   GCGR    7437     42    0.494    0.412   True\n"}
+,{"stream_name":"stdout","time":116.440527295,"data":"21595              GSE310000 human DRG            other neuron  CALCR    7437     16    0.195    0.412  False\n"}
+,{"stream_name":"stdout","time":116.440530205,"data":"21596              GSE310000 human DRG            other neuron  RAMP1    7437     62    0.608    0.412   True\n"}
+,{"stream_name":"stdout","time":116.440533315,"data":"21597              GSE310000 human DRG            other neuron  RAMP2    7437     17    0.201    0.412  False\n"}
+,{"stream_name":"stdout","time":116.440535705,"data":"21598              GSE310000 human DRG            other neuron  RAMP3    7437    524    5.606    0.412   True\n"}
+,{"stream_name":"stdout","time":116.440538785,"data":"21665              GSE310000 human DRG              nociceptor  GLP1R    1382      6    0.229    0.986  False\n"}
+,{"stream_name":"stdout","time":116.440541965,"data":"21666              GSE310000 human DRG              nociceptor   GIPR    1382     14    0.617    0.986  False\n"}
+,{"stream_name":"stdout","time":116.440545945,"data":"21667              GSE310000 human DRG              nociceptor   GCGR    1382     65    1.951    0.986   True\n"}
+,{"stream_name":"stdout","time":116.440549365,"data":"21668              GSE310000 human DRG              nociceptor  CALCR    1382      4    0.156    0.986  False\n"}
+,{"stream_name":"stdout","time":116.440552815,"data":"21669              GSE310000 human DRG              nociceptor  RAMP1    1382     18    0.631    0.986  False\n"}
+,{"stream_name":"stdout","time":116.440556225,"data":"21670              GSE310000 human DRG              nociceptor  RAMP2    1382      3    0.016    0.986  False\n"}
+,{"stream_name":"stdout","time":116.440559725,"data":"21671              GSE310000 human DRG              nociceptor  RAMP3    1382    159    7.094    0.986   True\n"}
+,{"stream_name":"stdout","time":116.440563005,"data":"21738              GSE310000 human DRG            non-neuronal  GLP1R    2850      6    0.177    0.536  False\n"}
+,{"stream_name":"stdout","time":116.440566665,"data":"21739              GSE310000 human DRG            non-neuronal   GIPR    2850     10    0.342    0.536  False\n"}
+,{"stream_name":"stdout","time":116.440569675,"data":"21740              GSE310000 human DRG            non-neuronal   GCGR    2850     25    0.589    0.536   True\n"}
+,{"stream_name":"stdout","time":116.440576505,"data":"21741              GSE310000 human DRG            non-neuronal  CALCR    2850     14    0.407    0.536  False\n"}
+,{"stream_name":"stdout","time":116.440579595,"data":"21742              GSE310000 human DRG            non-neuronal  RAMP1    2850     14    0.428    0.536  False\n"}
+,{"stream_name":"stdout","time":116.440582675,"data":"21743              GSE310000 human DRG            non-neuronal  RAMP2    2850      5    0.136    0.536  False\n"}
+,{"stream_name":"stdout","time":116.440585685,"data":"21744              GSE310000 human DRG            non-neuronal  RAMP3    2850    435   13.731    0.536   True\n"}
+,{"stream_name":"stdout","time":116.443788106,"data":"                             dataset   gene     cls      OR  null_or_p95  null_or_n  det_noc  enriched\n"}
+,{"stream_name":"stdout","time":116.443829366,"data":"0                 GSE197289 human TG  GLP1R  target     NaN        7.029         24        1     False\n"}
+,{"stream_name":"stdout","time":116.443834156,"data":"1                 GSE197289 human TG   GIPR  target   1.192        7.029         24        9     False\n"}
+,{"stream_name":"stdout","time":116.443837196,"data":"2                 GSE197289 human TG   GCGR  target   5.027        7.029         24       23     False\n"}
+,{"stream_name":"stdout","time":116.443840796,"data":"3                 GSE197289 human TG  CALCR  target   2.275        7.029         24        6     False\n"}
+,{"stream_name":"stdout","time":116.443843436,"data":"4                 GSE197289 human TG  RAMP1  target   0.244        7.029         24       22     False\n"}
+,{"stream_name":"stdout","time":116.443846156,"data":"5                 GSE197289 human TG  RAMP2  target   1.628        7.029         24       45     False\n"}
+,{"stream_name":"stdout","time":116.443848356,"data":"6                 GSE197289 human TG  RAMP3  target   0.493        7.029         24      149     False\n"}
+,{"stream_name":"stdout","time":116.443850346,"data":"61                GSE197289 mouse TG  GLP1R  target   0.668        5.107         32        2     False\n"}
+,{"stream_name":"stdout","time":116.443852326,"data":"62                GSE197289 mouse TG   GIPR  target     NaN        5.107         32        1     False\n"}
+,{"stream_name":"stdout","time":116.443854256,"data":"63                GSE197289 mouse TG   GCGR  target   1.642        5.107         32       11     False\n"}
+,{"stream_name":"stdout","time":116.443856176,"data":"64                GSE197289 mouse TG  CALCR  target   1.405        5.107         32       13     False\n"}
+,{"stream_name":"stdout","time":116.443858096,"data":"65                GSE197289 mouse TG  RAMP1  target   0.614        5.107         32       13     False\n"}
+,{"stream_name":"stdout","time":116.443860016,"data":"66                GSE197289 mouse TG  RAMP2  target   0.545        5.107         32       66     False\n"}
+,{"stream_name":"stdout","time":116.443861926,"data":"67                GSE197289 mouse TG  RAMP3  target   0.524        5.107         32       37     False\n"}
+,{"stream_name":"stdout","time":116.443863826,"data":"129    GSE201546 Jung guinea pig DRG  GLP1R  target     NaN        1.452          8        0     False\n"}
+,{"stream_name":"stdout","time":116.443865746,"data":"130    GSE201546 Jung guinea pig DRG   GIPR  target     NaN        1.452          8        2     False\n"}
+,{"stream_name":"stdout","time":116.443867646,"data":"131    GSE201546 Jung guinea pig DRG   GCGR  target     NaN        1.452          8        0     False\n"}
+,{"stream_name":"stdout","time":116.443869536,"data":"132    GSE201546 Jung guinea pig DRG  CALCR  target     NaN        1.452          8        0     False\n"}
+,{"stream_name":"stdout","time":116.443887206,"data":"133    GSE201546 Jung guinea pig DRG  RAMP1  target   0.966        1.452          8     2199     False\n"}
+,{"stream_name":"stdout","time":116.443889346,"data":"134    GSE201546 Jung guinea pig DRG  RAMP2  target   2.968        1.452          8      775      True\n"}
+,{"stream_name":"stdout","time":116.443891296,"data":"135    GSE201546 Jung guinea pig DRG  RAMP3  target   2.703        1.452          8     1918      True\n"}
+,{"stream_name":"stdout","time":116.443893196,"data":"178         GSE201586 Jung human DRG  GLP1R  target   1.471        9.274         34        7     False\n"}
+,{"stream_name":"stdout","time":116.443895116,"data":"179         GSE201586 Jung human DRG   GIPR  target   2.971        9.274         34       32     False\n"}
+,{"stream_name":"stdout","time":116.443897036,"data":"180         GSE201586 Jung human DRG   GCGR  target  14.057        9.274         34       70      True\n"}
+,{"stream_name":"stdout","time":116.443898956,"data":"181         GSE201586 Jung human DRG  CALCR  target   2.968        9.274         34       17     False\n"}
+,{"stream_name":"stdout","time":116.443905316,"data":"182         GSE201586 Jung human DRG  RAMP1  target   5.207        9.274         34      172     False\n"}
+,{"stream_name":"stdout","time":116.443907276,"data":"183         GSE201586 Jung human DRG  RAMP2  target   6.819        9.274         34      150     False\n"}
+,{"stream_name":"stdout","time":116.443909186,"data":"184         GSE201586 Jung human DRG  RAMP3  target  43.566        9.274         34      576      True\n"}
+,{"stream_name":"stdout","time":116.443911116,"data":"251         GSE201653 Jung mouse DRG  GLP1R  target     NaN        2.181         18        1     False\n"}
+,{"stream_name":"stdout","time":116.443913116,"data":"252         GSE201653 Jung mouse DRG   GIPR  target     NaN        2.181         18        2     False\n"}
+,{"stream_name":"stdout","time":116.443915526,"data":"253         GSE201653 Jung mouse DRG   GCGR  target     NaN        2.181         18        0     False\n"}
+,{"stream_name":"stdout","time":116.443917436,"data":"254         GSE201653 Jung mouse DRG  CALCR  target     NaN        2.181         18        2     False\n"}
+,{"stream_name":"stdout","time":116.443919346,"data":"255         GSE201653 Jung mouse DRG  RAMP1  target   0.337        2.181         18       49     False\n"}
+,{"stream_name":"stdout","time":116.443921296,"data":"256         GSE201653 Jung mouse DRG  RAMP2  target   0.312        2.181         18      816     False\n"}
+,{"stream_name":"stdout","time":116.443923216,"data":"257         GSE201653 Jung mouse DRG  RAMP3  target   0.767        2.181         18       86     False\n"}
+,{"stream_name":"stdout","time":116.443925156,"data":"320              GSE168243 human DRG  GLP1R  target     NaN        8.593         15        1     False\n"}
+,{"stream_name":"stdout","time":116.443927056,"data":"321              GSE168243 human DRG   GIPR  target   3.318        8.593         15       22     False\n"}
+,{"stream_name":"stdout","time":116.443928986,"data":"322              GSE168243 human DRG   GCGR  target   1.967        8.593         15       34     False\n"}
+,{"stream_name":"stdout","time":116.443931476,"data":"323              GSE168243 human DRG  CALCR  target     NaN        8.593         15        2     False\n"}
+,{"stream_name":"stdout","time":116.443933426,"data":"324              GSE168243 human DRG  RAMP1  target   0.392        8.593         15       22     False\n"}
+,{"stream_name":"stdout","time":116.443935336,"data":"325              GSE168243 human DRG  RAMP2  target   0.327        8.593         15        1     False\n"}
+,{"stream_name":"stdout","time":116.443937236,"data":"326              GSE168243 human DRG  RAMP3  target   0.655        8.593         15      158     False\n"}
+,{"stream_name":"stdout","time":116.443942746,"data":"393  GSE249746 human DRG single-soma  GLP1R  target   0.826        1.941         41       22     False\n"}
+,{"stream_name":"stdout","time":116.443944776,"data":"394  GSE249746 human DRG single-soma   GIPR  target   1.110        1.941         41       49     False\n"}
+,{"stream_name":"stdout","time":116.443946696,"data":"395  GSE249746 human DRG single-soma   GCGR  target   2.009        1.941         41       26      True\n"}
+,{"stream_name":"stdout","time":116.443948616,"data":"396  GSE249746 human DRG single-soma  CALCR  target   1.348        1.941         41        9     False\n"}
+,{"stream_name":"stdout","time":116.443950536,"data":"397  GSE249746 human DRG single-soma  RAMP1  target   0.106        1.941         41       62     False\n"}
+,{"stream_name":"stdout","time":116.443952466,"data":"398  GSE249746 human DRG single-soma  RAMP2  target   0.860        1.941         41       27     False\n"}
+,{"stream_name":"stdout","time":116.443954386,"data":"399  GSE249746 human DRG single-soma  RAMP3  target   0.394        1.941         41      224     False\n"}
+,{"stream_name":"stdout","time":116.443956336,"data":"466              GSE310000 human DRG  GLP1R  target   2.228        5.710         22        6     False\n"}
+,{"stream_name":"stdout","time":116.443958256,"data":"467              GSE310000 human DRG   GIPR  target   3.068        5.710         22       14     False\n"}
+,{"stream_name":"stdout","time":116.443960206,"data":"468              GSE310000 human DRG   GCGR  target   2.793        5.710         22       65     False\n"}
+,{"stream_name":"stdout","time":116.443962136,"data":"469              GSE310000 human DRG  CALCR  target   0.731        5.710         22        4     False\n"}
+,{"stream_name":"stdout","time":116.443964076,"data":"470              GSE310000 human DRG  RAMP1  target   0.455        5.710         22       18     False\n"}
+,{"stream_name":"stdout","time":116.443966006,"data":"471              GSE310000 human DRG  RAMP2  target   0.399        5.710         22        3     False\n"}
+,{"stream_name":"stdout","time":116.443967946,"data":"472              GSE310000 human DRG  RAMP3  target   0.582        5.710         22      159     False\n"}
+,{"stream_name":"stdout","time":116.445525006,"data":"                            dataset                   group       n  calcr  calcr_ramp  frac_calcr_ramp\n"}
+,{"stream_name":"stdout","time":116.445549186,"data":"0         GSE168737 mouse hindbrain               all cells   16912    209          36         0.002129\n"}
+,{"stream_name":"stdout","time":116.445553346,"data":"1             GSE313095 mouse islet               all cells    8848     20           3         0.000339\n"}
+,{"stream_name":"stdout","time":116.445556786,"data":"2                GSE197289 human TG              nociceptor    1328      6           2         0.001506\n"}
+,{"stream_name":"stdout","time":116.445560046,"data":"3                GSE197289 human TG            other neuron    2401      4           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445564136,"data":"4                GSE197289 human TG            TRPM8 neuron     144      3           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445567856,"data":"5                GSE197289 human TG            non-neuronal   34155    117          22         0.000644\n"}
+,{"stream_name":"stdout","time":116.445571196,"data":"6                GSE197289 mouse TG            other neuron    7848     17           3         0.000382\n"}
+,{"stream_name":"stdout","time":116.445574466,"data":"7                GSE197289 mouse TG            TRPM8 neuron    1729      4           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445577816,"data":"8                GSE197289 mouse TG              nociceptor    3201     13           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445591906,"data":"9                GSE197289 mouse TG            non-neuronal   27421      5           3         0.000109\n"}
+,{"stream_name":"stdout","time":116.445595336,"data":"10             GSE130973 human skin            keratinocyte    8335      3           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445597296,"data":"11             GSE130973 human skin  smooth muscle/pericyte    1105      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445599336,"data":"12             GSE130973 human skin              fibroblast    6264      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445601356,"data":"13             GSE130973 human skin              melanocyte      82      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445603416,"data":"14             GSE130973 human skin              unassigned     276      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445605356,"data":"15      GSE190442 human spinal cord            other neuron    2051     33           8         0.003901\n"}
+,{"stream_name":"stdout","time":116.445607346,"data":"16      GSE190442 human spinal cord      dorsal-horn neuron    1102     12           2         0.001815\n"}
+,{"stream_name":"stdout","time":116.445609296,"data":"17      GSE190442 human spinal cord            non-neuronal   52136    452          67         0.001285\n"}
+,{"stream_name":"stdout","time":116.445612056,"data":"18    GSE201546 Jung guinea pig DRG            non-neuronal   41156      3           2         0.000049\n"}
+,{"stream_name":"stdout","time":116.445614046,"data":"19    GSE201546 Jung guinea pig DRG            other neuron    2872      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445615986,"data":"20    GSE201546 Jung guinea pig DRG              nociceptor    2244      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445617926,"data":"21       GSE201585 Jung macaque DRG            non-neuronal  116344    333         126         0.001083\n"}
+,{"stream_name":"stdout","time":116.445619846,"data":"22       GSE201585 Jung macaque DRG            other neuron    2525      6           4         0.001584\n"}
+,{"stream_name":"stdout","time":116.445621806,"data":"23         GSE201586 Jung human DRG            other neuron   33828     34           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445623736,"data":"24         GSE201586 Jung human DRG            non-neuronal  106018    336          36         0.000340\n"}
+,{"stream_name":"stdout","time":116.445625686,"data":"25         GSE201586 Jung human DRG              nociceptor    4228     17           4         0.000946\n"}
+,{"stream_name":"stdout","time":116.445627636,"data":"26         GSE201653 Jung mouse DRG            other neuron    2358      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445629576,"data":"27         GSE201653 Jung mouse DRG              nociceptor    7160      2           1         0.000140\n"}
+,{"stream_name":"stdout","time":116.445631486,"data":"28         GSE201653 Jung mouse DRG            non-neuronal   30413      7           2         0.000066\n"}
+,{"stream_name":"stdout","time":116.445633426,"data":"29              GSE168243 human DRG            non-neuronal     181      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445635366,"data":"30              GSE168243 human DRG              nociceptor     912      2           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445637556,"data":"31              GSE168243 human DRG            other neuron     744      2           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445643246,"data":"32           GSE185173 mouse nodose            non-neuronal     880      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445645256,"data":"33           GSE185173 mouse nodose    vagal sensory neuron    4543      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445647186,"data":"34           GSE185173 mouse nodose      sympathetic neuron      84      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445649126,"data":"35            GSE202491 human islet                    beta   10585      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445651066,"data":"36            GSE202491 human islet                   alpha   14217      2           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445653006,"data":"37            GSE202491 human islet                   delta    1614     10           1         0.000620\n"}
+,{"stream_name":"stdout","time":116.445655726,"data":"38            GSE202491 human islet                   gamma     695      0           0         0.000000\n"}
+,{"stream_name":"stdout","time":116.445657976,"data":"39  GSE249746 human DRG single-soma              nociceptor     713      9           3         0.004208\n"}
+,{"stream_name":"stdout","time":116.445659916,"data":"40  GSE249746 human DRG single-soma            other neuron     423      4           4         0.009456\n"}
+,{"stream_name":"stdout","time":116.445661846,"data":"41              GSE310000 human DRG            other neuron    7437     16           1         0.000134\n"}
+,{"stream_name":"stdout","time":116.445663776,"data":"42              GSE310000 human DRG              nociceptor    1382      4           2         0.001447\n"}
+,{"stream_name":"stdout","time":116.445667026,"data":"43              GSE310000 human DRG            non-neuronal    2850     14           5         0.001754\n"}
+,{"stream_name":"stdout","time":116.445670236,"data":"subtype-level calls (targets):\n"}
+,{"stream_name":"stdout","time":116.465552481,"data":"                             dataset                    group   gene      n   det       adj       null_p95\n"}
+,{"stream_name":"stdout","time":116.465587161,"data":"69         GSE168737 mouse hindbrain                      cl0  GLP1R   2475    56  0.021886   1.912944e-02\n"}
+,{"stream_name":"stdout","time":116.465590541,"data":"70         GSE168737 mouse hindbrain                      cl0   GIPR   2475    55  0.019753   1.912944e-02\n"}
+,{"stream_name":"stdout","time":116.46559305,"data":"72         GSE168737 mouse hindbrain                      cl0  CALCR   2475    82  0.031063   1.912944e-02\n"}
+,{"stream_name":"stdout","time":116.465595311,"data":"73         GSE168737 mouse hindbrain                      cl0  RAMP1   2475    56  0.020969   1.912944e-02\n"}
+,{"stream_name":"stdout","time":116.465597331,"data":"74         GSE168737 mouse hindbrain                      cl0  RAMP2   2475    66  0.025452   1.912944e-02\n"}
+,{"stream_name":"stdout","time":116.465599321,"data":"139        GSE168737 mouse hindbrain                      cl1   GIPR   1596    44  0.027245   5.345691e-03\n"}
+,{"stream_name":"stdout","time":116.465601271,"data":"142        GSE168737 mouse hindbrain                      cl1  RAMP1   1596    11  0.006892   5.345691e-03\n"}
+,{"stream_name":"stdout","time":116.465603211,"data":"208        GSE168737 mouse hindbrain                      cl2   GIPR   1592    38  0.023750   2.757850e-03\n"}
+,{"stream_name":"stdout","time":116.465605161,"data":"277        GSE168737 mouse hindbrain                      cl3   GIPR   1279   103  0.066276   5.906080e-03\n"}
+,{"stream_name":"stdout","time":116.46560708,"data":"345        GSE168737 mouse hindbrain                      cl4  GLP1R   1263    26  0.020578   1.815804e-02\n"}
+,{"stream_name":"stdout","time":116.4656215,"data":"349        GSE168737 mouse hindbrain                      cl4  RAMP1   1263    45  0.031122   1.815804e-02\n"}
+,{"stream_name":"stdout","time":116.465623611,"data":"350        GSE168737 mouse hindbrain                      cl4  RAMP2   1263    30  0.022167   1.815804e-02\n"}
+,{"stream_name":"stdout","time":116.46562554,"data":"415        GSE168737 mouse hindbrain                      cl5   GIPR    828    31  0.037089   4.563665e-03\n"}
+,{"stream_name":"stdout","time":116.465627471,"data":"484        GSE168737 mouse hindbrain                      cl6   GIPR    751    13  0.017185   1.589602e-02\n"}
+,{"stream_name":"stdout","time":116.465629391,"data":"553        GSE168737 mouse hindbrain                      cl7   GIPR    738    38  0.050850   1.318528e-02\n"}
+,{"stream_name":"stdout","time":116.465631331,"data":"557        GSE168737 mouse hindbrain                      cl7  RAMP2    738    23  0.031114   1.318528e-02\n"}
+,{"stream_name":"stdout","time":116.465633271,"data":"694        GSE168737 mouse hindbrain                      cl9  RAMP1    602   171  0.280573   1.097940e-02\n"}
+,{"stream_name":"stdout","time":116.46563584,"data":"762        GSE168737 mouse hindbrain                     cl10  CALCR    567    23  0.023775   1.779459e-02\n"}
+,{"stream_name":"stdout","time":116.465639191,"data":"764        GSE168737 mouse hindbrain                     cl10  RAMP2    567    13  0.021575   1.779459e-02\n"}
+,{"stream_name":"stdout","time":116.465641851,"data":"832        GSE168737 mouse hindbrain                     cl11  RAMP1    537   143  0.266391   1.040024e-02\n"}
+,{"stream_name":"stdout","time":116.46564516,"data":"833        GSE168737 mouse hindbrain                     cl11  RAMP2    537    25  0.046278   1.040024e-02\n"}
+,{"stream_name":"stdout","time":116.46564714,"data":"898        GSE168737 mouse hindbrain                     cl12   GIPR    511    13  0.018107   1.532120e-02\n"}
+,{"stream_name":"stdout","time":116.465649151,"data":"901        GSE168737 mouse hindbrain                     cl12  RAMP1    511    28  0.046680   1.532120e-02\n"}
+,{"stream_name":"stdout","time":116.465651091,"data":"902        GSE168737 mouse hindbrain                     cl12  RAMP2    511    16  0.030933   1.532120e-02\n"}
+,{"stream_name":"stdout","time":116.46565302,"data":"903        GSE168737 mouse hindbrain                     cl12  RAMP3    511    14  0.027175   1.532120e-02\n"}
+,{"stream_name":"stdout","time":116.46565496,"data":"966        GSE168737 mouse hindbrain                     cl13  GLP1R    423    13  0.030719   1.766796e-02\n"}
+,{"stream_name":"stdout","time":116.465656891,"data":"967        GSE168737 mouse hindbrain                     cl13   GIPR    423    12  0.025879   1.766796e-02\n"}
+,{"stream_name":"stdout","time":116.4656588,"data":"971        GSE168737 mouse hindbrain                     cl13  RAMP2    423    13  0.029349   1.766796e-02\n"}
+,{"stream_name":"stdout","time":116.46566072,"data":"972        GSE168737 mouse hindbrain                     cl13  RAMP3    423    12  0.026371   1.766796e-02\n"}
+,{"stream_name":"stdout","time":116.465663051,"data":"1243       GSE168737 mouse hindbrain                     cl17   GIPR    298    14  0.043000   3.799448e-02\n"}
+,{"stream_name":"stdout","time":116.46566498,"data":"1311       GSE168737 mouse hindbrain                     cl18  GLP1R    253    18  0.071516   1.519053e-02\n"}
+,{"stream_name":"stdout","time":116.4656669,"data":"1312       GSE168737 mouse hindbrain                     cl18   GIPR    253    12  0.047508   1.519053e-02\n"}
+,{"stream_name":"stdout","time":116.46566888,"data":"1383       GSE168737 mouse hindbrain                     cl19  CALCR    252    51  0.202824   1.556542e-02\n"}
+,{"stream_name":"stdout","time":116.4656743,"data":"1384       GSE168737 mouse hindbrain                     cl19  RAMP1    252    10  0.038748   1.556542e-02\n"}
+,{"stream_name":"stdout","time":116.465676331,"data":"1386       GSE168737 mouse hindbrain                     cl19  RAMP3    252    38  0.151094   1.556542e-02\n"}
+,{"stream_name":"stdout","time":116.46567826,"data":"1454       GSE168737 mouse hindbrain                     cl20  RAMP2    217    13  0.059585   2.420638e-03\n"}
+,{"stream_name":"stdout","time":116.465680171,"data":"1660       GSE168737 mouse hindbrain                     cl23  RAMP1    139    17  0.110495   2.726056e-02\n"}
+,{"stream_name":"stdout","time":116.465682451,"data":"1729       GSE168737 mouse hindbrain                     cl24  RAMP1    127    19  0.116480   8.102950e-03\n"}
+,{"stream_name":"stdout","time":116.465684431,"data":"1794       GSE168737 mouse hindbrain                     cl25  GLP1R    127    23  0.181517   7.793755e-03\n"}
+,{"stream_name":"stdout","time":116.46568634,"data":"1800       GSE168737 mouse hindbrain                     cl25  RAMP3    127    10  0.078867   7.793755e-03\n"}
+,{"stream_name":"stdout","time":116.46568836,"data":"1864       GSE168737 mouse hindbrain                     cl26   GIPR    122    13  0.089434   2.323340e-02\n"}
+,{"stream_name":"stdout","time":116.465690271,"data":"2070           GSE313095 mouse islet                      cl0  GLP1R   2190  1163  0.540881   9.552174e-03\n"}
+,{"stream_name":"stdout","time":116.465692191,"data":"2071           GSE313095 mouse islet                      cl0   GIPR   2190  1049  0.485662   9.552174e-03\n"}
+,{"stream_name":"stdout","time":116.46569412,"data":"2072           GSE313095 mouse islet                      cl0   GCGR   2190   228  0.102522   9.552174e-03\n"}
+,{"stream_name":"stdout","time":116.46569612,"data":"2074           GSE313095 mouse islet                      cl0  RAMP1   2190    22  0.009872   9.552174e-03\n"}
+,{"stream_name":"stdout","time":116.465698311,"data":"2139           GSE313095 mouse islet                      cl1  GLP1R   1611  1031  0.629523   8.682552e-03\n"}
+,{"stream_name":"stdout","time":116.465700331,"data":"2140           GSE313095 mouse islet                      cl1   GIPR   1611   861  0.515982   8.682552e-03\n"}
+,{"stream_name":"stdout","time":116.465702251,"data":"2141           GSE313095 mouse islet                      cl1   GCGR   1611   200  0.105846   8.682552e-03\n"}
+,{"stream_name":"stdout","time":116.465704171,"data":"2143           GSE313095 mouse islet                      cl1  RAMP1   1611    34  0.018099   8.682552e-03\n"}
+,{"stream_name":"stdout","time":116.46570608,"data":"2144           GSE313095 mouse islet                      cl1  RAMP2   1611    21  0.012533   8.682552e-03\n"}
+,{"stream_name":"stdout","time":116.46570808,"data":"2208           GSE313095 mouse islet                      cl2  GLP1R   1417   758  0.545136   8.792883e-03\n"}
+,{"stream_name":"stdout","time":116.465709991,"data":"2209           GSE313095 mouse islet                      cl2   GIPR   1417   645  0.460738   8.792883e-03\n"}
+,{"stream_name":"stdout","time":116.4657119,"data":"2210           GSE313095 mouse islet                      cl2   GCGR   1417   123  0.081081   8.792883e-03\n"}
+,{"stream_name":"stdout","time":116.465713851,"data":"2212           GSE313095 mouse islet                      cl2  RAMP1   1417    28  0.017314   8.792883e-03\n"}
+,{"stream_name":"stdout","time":116.46571576,"data":"2277           GSE313095 mouse islet                      cl3  GLP1R    872   373  0.411974   7.947432e-03\n"}
+,{"stream_name":"stdout","time":116.465717691,"data":"2278           GSE313095 mouse islet                      cl3   GIPR    872   410  0.460531   7.947432e-03\n"}
+,{"stream_name":"stdout","time":116.4657229,"data":"2279           GSE313095 mouse islet                      cl3   GCGR    872    74  0.067456   7.947432e-03\n"}
+,{"stream_name":"stdout","time":116.465724931,"data":"2281           GSE313095 mouse islet                      cl3  RAMP1    872    34  0.035072   7.947432e-03\n"}
+,{"stream_name":"stdout","time":116.465726851,"data":"2346           GSE313095 mouse islet                      cl4  GLP1R    784    12  0.015376   1.284322e-02\n"}
+,{"stream_name":"stdout","time":116.46572876,"data":"2347           GSE313095 mouse islet                      cl4   GIPR    784    81  0.100959   1.284322e-02\n"}
+,{"stream_name":"stdout","time":116.465730691,"data":"2415           GSE313095 mouse islet                      cl5  GLP1R    444   252  0.571144   1.498320e-02\n"}
+,{"stream_name":"stdout","time":116.465732601,"data":"2416           GSE313095 mouse islet                      cl5   GIPR    444   269  0.617440   1.498320e-02\n"}
+,{"stream_name":"stdout","time":116.465734501,"data":"2417           GSE313095 mouse islet                      cl5   GCGR    444    65  0.117470   1.498320e-02\n"}
+,{"stream_name":"stdout","time":116.465737021,"data":"2419           GSE313095 mouse islet                      cl5  RAMP1    444    44  0.050898   1.498320e-02\n"}
+,{"stream_name":"stdout","time":116.465738901,"data":"2420           GSE313095 mouse islet                      cl5  RAMP2    444   198  0.442290   1.498320e-02\n"}
+,{"stream_name":"stdout","time":116.465740821,"data":"2421           GSE313095 mouse islet                      cl5  RAMP3    444   123  0.268620   1.498320e-02\n"}
+,{"stream_name":"stdout","time":116.465742711,"data":"2484           GSE313095 mouse islet                      cl6  GLP1R    421   103  0.172217   2.408618e-03\n"}
+,{"stream_name":"stdout","time":116.465744641,"data":"2485           GSE313095 mouse islet                      cl6   GIPR    421   106  0.169370   2.408618e-03\n"}
+,{"stream_name":"stdout","time":116.465746541,"data":"2486           GSE313095 mouse islet                      cl6   GCGR    421    24  0.024656   2.408618e-03\n"}
+,{"stream_name":"stdout","time":116.465748471,"data":"2488           GSE313095 mouse islet                      cl6  RAMP1    421    32  0.068458   2.408618e-03\n"}
+,{"stream_name":"stdout","time":116.465750391,"data":"2553           GSE313095 mouse islet                      cl7  GLP1R    258   153  0.615379   6.776086e-03\n"}
+,{"stream_name":"stdout","time":116.465752281,"data":"2554           GSE313095 mouse islet                      cl7   GIPR    258   129  0.504621   6.776086e-03\n"}
+,{"stream_name":"stdout","time":116.465754191,"data":"2555           GSE313095 mouse islet                      cl7   GCGR    258    32  0.100816   6.776086e-03\n"}
+,{"stream_name":"stdout","time":116.465756111,"data":"2622           GSE313095 mouse islet                      cl8  GLP1R    251   134  0.540227   1.126286e-02\n"}
+,{"stream_name":"stdout","time":116.465758011,"data":"2623           GSE313095 mouse islet                      cl8   GIPR    251   138  0.554875   1.126286e-02\n"}
+,{"stream_name":"stdout","time":116.465760151,"data":"2624           GSE313095 mouse islet                      cl8   GCGR    251    19  0.067850   1.126286e-02\n"}
+,{"stream_name":"stdout","time":116.465762111,"data":"2696           GSE313095 mouse islet                      cl9  RAMP2    166    82  0.477159  9.449097e-139\n"}
+,{"stream_name":"stdout","time":116.465764031,"data":"2697           GSE313095 mouse islet                      cl9  RAMP3    166    53  0.307999  9.449097e-139\n"}
+,{"stream_name":"stdout","time":116.465765941,"data":"2760           GSE313095 mouse islet                     cl10  GLP1R    141    24  0.026888   0.000000e+00\n"}
+,{"stream_name":"stdout","time":116.465770301,"data":"2761           GSE313095 mouse islet                     cl10   GIPR    141    35  0.205743   0.000000e+00\n"}
+,{"stream_name":"stdout","time":116.465772261,"data":"2829           GSE313095 mouse islet                     cl11  GLP1R    115    24  0.023732   7.755312e-03\n"}
+,{"stream_name":"stdout","time":116.46577415,"data":"2830           GSE313095 mouse islet                     cl11   GIPR    115    24  0.010663   7.755312e-03\n"}
+,{"stream_name":"stdout","time":116.465776061,"data":"2898           GSE313095 mouse islet                     cl12  GLP1R     97    44  0.430674   1.020197e-02\n"}
+,{"stream_name":"stdout","time":116.46577795,"data":"2899           GSE313095 mouse islet                     cl12   GIPR     97    42  0.416469   1.020197e-02\n"}
+,{"stream_name":"stdout","time":116.46577987,"data":"2900           GSE313095 mouse islet                     cl12   GCGR     97    14  0.134014   1.020197e-02\n"}
+,{"stream_name":"stdout","time":116.46578177,"data":"3284              GSE197289 human TG                  Satglia  RAMP1  10293   255  0.023432   6.065934e-03\n"}
+,{"stream_name":"stdout","time":116.46578369,"data":"3285              GSE197289 human TG                  Satglia  RAMP2  10293   209  0.019226   6.065934e-03\n"}
+,{"stream_name":"stdout","time":116.465785601,"data":"3286              GSE197289 human TG                  Satglia  RAMP3  10293    76  0.006476   6.065934e-03\n"}
+,{"stream_name":"stdout","time":116.46578751,"data":"3341              GSE197289 human TG           Fibroblast_Mgp  GLP1R   5605    99  0.009808   9.631595e-03\n"}
+,{"stream_name":"stdout","time":116.46578941,"data":"3345              GSE197289 human TG           Fibroblast_Mgp  RAMP1   5605   127  0.017153   9.631595e-03\n"}
+,{"stream_name":"stdout","time":116.46579131,"data":"3346              GSE197289 human TG           Fibroblast_Mgp  RAMP2   5605   365  0.044070   9.631595e-03\n"}
+,{"stream_name":"stdout","time":116.465793221,"data":"3347              GSE197289 human TG           Fibroblast_Mgp  RAMP3   5605    82  0.010403   9.631595e-03\n"}
+,{"stream_name":"stdout","time":116.465795121,"data":"3403              GSE197289 human TG           Fibroblast_Dcn   GIPR   5429    91  0.009666   8.669993e-03\n"}
+,{"stream_name":"stdout","time":116.46579703,"data":"3404              GSE197289 human TG           Fibroblast_Dcn   GCGR   5429   263  0.029284   8.669993e-03\n"}
+,{"stream_name":"stdout","time":116.46579913,"data":"3406              GSE197289 human TG           Fibroblast_Dcn  RAMP1   5429   130  0.018410   8.669993e-03\n"}
+,{"stream_name":"stdout","time":116.465801101,"data":"3407              GSE197289 human TG           Fibroblast_Dcn  RAMP2   5429   600  0.070932   8.669993e-03\n"}
+,{"stream_name":"stdout","time":116.46580305,"data":"3465              GSE197289 human TG          Fibroblast_Apod   GCGR   5358   367  0.046855   8.532665e-03\n"}
+,{"stream_name":"stdout","time":116.46580495,"data":"3467              GSE197289 human TG          Fibroblast_Apod  RAMP1   5358   135  0.014986   8.532665e-03\n"}
+,{"stream_name":"stdout","time":116.465806861,"data":"3468              GSE197289 human TG          Fibroblast_Apod  RAMP2   5358   804  0.099344   8.532665e-03\n"}
+,{"stream_name":"stdout","time":116.465808781,"data":"3528              GSE197289 human TG                Schwann_M  RAMP1   2636   452  0.152154   1.261634e-02\n"}
+,{"stream_name":"stdout","time":116.465810701,"data":"3529              GSE197289 human TG                Schwann_M  RAMP2   2636    65  0.019184   1.261634e-02\n"}
+,{"stream_name":"stdout","time":116.46581259,"data":"3530              GSE197289 human TG                Schwann_M  RAMP3   2636    36  0.013136   1.261634e-02\n"}
+,{"stream_name":"stdout","time":116.46581451,"data":"3589              GSE197289 human TG                 Vascular  RAMP1   2328   180  0.059819   1.144027e-02\n"}
+,{"stream_name":"stdout","time":116.465818981,"data":"3590              GSE197289 human TG                 Vascular  RAMP2   2328   376  0.118954   1.144027e-02\n"}
+,{"stream_name":"stdout","time":116.465820941,"data":"3591              GSE197289 human TG                 Vascular  RAMP3   2328   407  0.143529   1.144027e-02\n"}
+,{"stream_name":"stdout","time":116.465822841,"data":"3649              GSE197289 human TG                   Immune  CALCR   1804    20  0.011796   5.000691e-03\n"}
+,{"stream_name":"stdout","time":116.46582475,"data":"3650              GSE197289 human TG                   Immune  RAMP1   1804    29  0.011711   5.000691e-03\n"}
+,{"stream_name":"stdout","time":116.465826661,"data":"3651              GSE197289 human TG                   Immune  RAMP2   1804    40  0.019915   5.000691e-03\n"}
+,{"stream_name":"stdout","time":116.465829001,"data":"3711              GSE197289 human TG                      NF2  RAMP1   1089    72  0.033961   8.308707e-03\n"}
+,{"stream_name":"stdout","time":116.465830941,"data":"3712              GSE197289 human TG                      NF2  RAMP2   1089    22  0.016842   8.308707e-03\n"}
+,{"stream_name":"stdout","time":116.46583285,"data":"3713              GSE197289 human TG                      NF2  RAMP3   1089   252  0.160399   8.308707e-03\n"}
+,{"stream_name":"stdout","time":116.46583475,"data":"3773              GSE197289 human TG                      PEP  RAMP2   1017    34  0.028151   1.286452e-02\n"}
+,{"stream_name":"stdout","time":116.465836681,"data":"3774              GSE197289 human TG                      PEP  RAMP3   1017    19  0.016131   1.286452e-02\n"}
+,{"stream_name":"stdout","time":116.46583881,"data":"3833              GSE197289 human TG                Schwann_N  RAMP1    702    30  0.030950   8.658713e-03\n"}
+,{"stream_name":"stdout","time":116.46584077,"data":"3834              GSE197289 human TG                Schwann_N  RAMP2    702    12  0.017533   8.658713e-03\n"}
+,{"stream_name":"stdout","time":116.46584267,"data":"3895              GSE197289 human TG                      NF1  RAMP2    672    13  0.014886   9.497535e-03\n"}
+,{"stream_name":"stdout","time":116.46584461,"data":"3955              GSE197289 human TG                      NF3  RAMP1    552    47  0.071656   7.107482e-03\n"}
+,{"stream_name":"stdout","time":116.465846521,"data":"3956              GSE197289 human TG                      NF3  RAMP2    552    11  0.014338   7.107482e-03\n"}
+,{"stream_name":"stdout","time":116.46584843,"data":"3957              GSE197289 human TG                      NF3  RAMP3    552   139  0.116012   7.107482e-03\n"}
+,{"stream_name":"stdout","time":116.46585035,"data":"4018              GSE197289 human TG                       NP  RAMP3    174    84  0.404361   5.915419e-03\n"}
+,{"stream_name":"stdout","time":116.46585225,"data":"4140              GSE197289 human TG                      SST  RAMP3    137    46  0.264661   1.325205e-02\n"}
+,{"stream_name":"stdout","time":116.46585417,"data":"4532              GSE197289 mouse TG                  Satglia  RAMP1   8664   141  0.017060   2.677559e-03\n"}
+,{"stream_name":"stdout","time":116.465856081,"data":"4533              GSE197289 mouse TG                  Satglia  RAMP2   8664  2274  0.280415   2.677559e-03\n"}
+,{"stream_name":"stdout","time":116.465858001,"data":"4597              GSE197289 mouse TG                Schwann_M   GIPR   7735    99  0.002748   2.055698e-03\n"}
+,{"stream_name":"stdout","time":116.465859921,"data":"4600              GSE197289 mouse TG                Schwann_M  RAMP1   7735    54  0.006734   2.055698e-03\n"}
+,{"stream_name":"stdout","time":116.46586183,"data":"4601              GSE197289 mouse TG                Schwann_M  RAMP2   7735   324  0.039212   2.055698e-03\n"}
+,{"stream_name":"stdout","time":116.465872861,"data":"4602              GSE197289 mouse TG                Schwann_M  RAMP3   7735    44  0.005306   2.055698e-03\n"}
+,{"stream_name":"stdout","time":116.465874861,"data":"4665              GSE197289 mouse TG           Fibroblast_Dcn   GIPR   5731    34  0.004857   2.716813e-03\n"}
+,{"stream_name":"stdout","time":116.465876761,"data":"4668              GSE197289 mouse TG           Fibroblast_Dcn  RAMP1   5731    97  0.016392   2.716813e-03\n"}
+,{"stream_name":"stdout","time":116.465878681,"data":"4669              GSE197289 mouse TG           Fibroblast_Dcn  RAMP2   5731  1806  0.318183   2.716813e-03\n"}
+,{"stream_name":"stdout","time":116.465880591,"data":"4670              GSE197289 mouse TG           Fibroblast_Dcn  RAMP3   5731    34  0.005900   2.716813e-03\n"}
+,{"stream_name":"stdout","time":116.465882521,"data":"4737              GSE197289 mouse TG                      NF1  RAMP2   3672   122  0.011725   9.538638e-03\n"}
+,{"stream_name":"stdout","time":116.465884651,"data":"4805              GSE197289 mouse TG                      NF2  RAMP2   2650    54  0.015338   3.700057e-03\n"}
+,{"stream_name":"stdout","time":116.465886611,"data":"4806              GSE197289 mouse TG                      NF2  RAMP3   2650    65  0.010762   3.700057e-03\n"}
+,{"stream_name":"stdout","time":116.465888551,"data":"4872              GSE197289 mouse TG           Fibroblast_Mgp  RAMP1   2313   250  0.109230   2.438838e-03\n"}
+,{"stream_name":"stdout","time":116.465890481,"data":"4873              GSE197289 mouse TG           Fibroblast_Mgp  RAMP2   2313   651  0.296013   2.438838e-03\n"}
+,{"stream_name":"stdout","time":116.465892401,"data":"4941              GSE197289 mouse TG                    TRPM8  RAMP2   1729    57  0.026811   9.725968e-03\n"}
+,{"stream_name":"stdout","time":116.465894331,"data":"4942              GSE197289 mouse TG                    TRPM8  RAMP3   1729    31  0.016847   9.725968e-03\n"}
+,{"stream_name":"stdout","time":116.465896261,"data":"5009              GSE197289 mouse TG                       NP  RAMP2   1678    39  0.021428   1.398827e-02\n"}
+,{"stream_name":"stdout","time":116.465898171,"data":"5077              GSE197289 mouse TG                Schwann_N  RAMP2   1567   138  0.086906   1.575309e-03\n"}
+,{"stream_name":"stdout","time":116.465900081,"data":"5144              GSE197289 mouse TG                 Vascular  RAMP1   1261    13  0.009874   6.397475e-03\n"}
+,{"stream_name":"stdout","time":116.465901991,"data":"5145              GSE197289 mouse TG                 Vascular  RAMP2   1261   375  0.300263   6.397475e-03\n"}
+,{"stream_name":"stdout","time":116.465903931,"data":"5146              GSE197289 mouse TG                 Vascular  RAMP3   1261    29  0.021568   6.397475e-03\n"}
+,{"stream_name":"stdout","time":116.465905861,"data":"5213              GSE197289 mouse TG                      PEP  RAMP2   1246    15  0.012213   8.448521e-03\n"}
+,{"stream_name":"stdout","time":116.465907771,"data":"5214              GSE197289 mouse TG                      PEP  RAMP3   1246    27  0.018924   8.448521e-03\n"}
+,{"stream_name":"stdout","time":116.465909671,"data":"5349              GSE197289 mouse TG                      NF3  RAMP2    468    13  0.019857   1.076958e-02\n"}
+,{"stream_name":"stdout","time":116.465911601,"data":"5416              GSE197289 mouse TG                  Injured  RAMP1    338    23  0.047224   7.491118e-03\n"}
+,{"stream_name":"stdout","time":116.465913511,"data":"5417              GSE197289 mouse TG                  Injured  RAMP2    338    16  0.038230   7.491118e-03\n"}
+,{"stream_name":"stdout","time":116.465915441,"data":"5485              GSE197289 mouse TG                      SST  RAMP2    277    12  0.043267   7.220709e-03\n"}
+,{"stream_name":"stdout","time":116.465920121,"data":"5985            GSE130973 human skin                      cl0  RAMP1   1801    38  0.017980   2.146032e-03\n"}
+,{"stream_name":"stdout","time":116.465922081,"data":"5986            GSE130973 human skin                      cl0  RAMP2   1801    85  0.037657   2.146032e-03\n"}
+,{"stream_name":"stdout","time":116.465923991,"data":"5987            GSE130973 human skin                      cl0  RAMP3   1801    43  0.020158   2.146032e-03\n"}
+,{"stream_name":"stdout","time":116.46592612,"data":"6055            GSE130973 human skin                      cl1   GIPR   1711    26  0.012836   3.263754e-03\n"}
+,{"stream_name":"stdout","time":116.46592804,"data":"6058            GSE130973 human skin                      cl1  RAMP1   1711   121  0.056598   3.263754e-03\n"}
+,{"stream_name":"stdout","time":116.46592996,"data":"6059            GSE130973 human skin                      cl1  RAMP2   1711    28  0.013868   3.263754e-03\n"}
+,{"stream_name":"stdout","time":116.46593188,"data":"6060            GSE130973 human skin                      cl1  RAMP3   1711    16  0.007811   3.263754e-03\n"}
+,{"stream_name":"stdout","time":116.4659338,"data":"6131            GSE130973 human skin                      cl2  RAMP1   1647    19  0.009462   1.109023e-03\n"}
+,{"stream_name":"stdout","time":116.465935711,"data":"6132            GSE130973 human skin                      cl2  RAMP2   1647   301  0.159609   1.109023e-03\n"}
+,{"stream_name":"stdout","time":116.465937631,"data":"6133            GSE130973 human skin                      cl2  RAMP3   1647    20  0.009712   1.109023e-03\n"}
+,{"stream_name":"stdout","time":116.465939531,"data":"6204            GSE130973 human skin                      cl3  RAMP1   1246    77  0.057076   2.297415e-03\n"}
+,{"stream_name":"stdout","time":116.46594144,"data":"6205            GSE130973 human skin                      cl3  RAMP2   1246   332  0.247510   2.297415e-03\n"}
+,{"stream_name":"stdout","time":116.465943351,"data":"6206            GSE130973 human skin                      cl3  RAMP3   1246   129  0.091214   2.297415e-03\n"}
+,{"stream_name":"stdout","time":116.46594526,"data":"6277            GSE130973 human skin                      cl4  RAMP1   1168    29  0.024804   3.510606e-03\n"}
+,{"stream_name":"stdout","time":116.465947191,"data":"6278            GSE130973 human skin                      cl4  RAMP2   1168    19  0.015549   3.510606e-03\n"}
+,{"stream_name":"stdout","time":116.465949111,"data":"6350            GSE130973 human skin                      cl5  RAMP1   1037    32  0.016693   2.165460e-03\n"}
+,{"stream_name":"stdout","time":116.465951051,"data":"6351            GSE130973 human skin                      cl5  RAMP2   1037    46  0.026482   2.165460e-03\n"}
+,{"stream_name":"stdout","time":116.465952991,"data":"6352            GSE130973 human skin                      cl5  RAMP3   1037    12  0.006654   2.165460e-03\n"}
+,{"stream_name":"stdout","time":116.465954911,"data":"6423            GSE130973 human skin                      cl6  RAMP1   1036    14  0.010387   2.063482e-03\n"}
+,{"stream_name":"stdout","time":116.46595682,"data":"6424            GSE130973 human skin                      cl6  RAMP2   1036    41  0.023422   2.063482e-03\n"}
+,{"stream_name":"stdout","time":116.465958711,"data":"6425            GSE130973 human skin                      cl6  RAMP3   1036    28  0.018002   2.063482e-03\n"}
+,{"stream_name":"stdout","time":116.46596364,"data":"6496            GSE130973 human skin                      cl7  RAMP1    981   238  0.230801   3.376958e-03\n"}
+,{"stream_name":"stdout","time":116.46596585099999,"data":"6497            GSE130973 human skin                      cl7  RAMP2    981    39  0.037434   3.376958e-03\n"}
+,{"stream_name":"stdout","time":116.465970411,"data":"6569            GSE130973 human skin                      cl8  RAMP1    852    10  0.010596   8.011880e-03\n"}
+,{"stream_name":"stdout","time":116.466003,"data":"6570            GSE130973 human skin                      cl8  RAMP2    852   598  0.772908   8.011880e-03\n"}
+,{"stream_name":"stdout","time":116.466007471,"data":"6571            GSE130973 human skin                      cl8  RAMP3    852   387  0.450329   8.011880e-03\n"}
+,{"stream_name":"stdout","time":116.466010751,"data":"6642            GSE130973 human skin                      cl9  RAMP1    797    16  0.016820   1.249733e-03\n"}
+,{"stream_name":"stdout","time":116.466014011,"data":"6643            GSE130973 human skin                      cl9  RAMP2    797    80  0.087899   1.249733e-03\n"}
+,{"stream_name":"stdout","time":116.466017841,"data":"6715            GSE130973 human skin                     cl10  RAMP1    747    64  0.056608   4.582306e-03\n"}
+,{"stream_name":"stdout","time":116.466020891,"data":"6716            GSE130973 human skin                     cl10  RAMP2    747   241  0.271498   4.582306e-03\n"}
+,{"stream_name":"stdout","time":116.466024141,"data":"6717            GSE130973 human skin                     cl10  RAMP3    747   135  0.141210   4.582306e-03\n"}
+,{"stream_name":"stdout","time":116.466026571,"data":"6788            GSE130973 human skin                     cl11  RAMP1    654    14  0.016670   1.442744e-03\n"}
+,{"stream_name":"stdout","time":116.466028611,"data":"6789            GSE130973 human skin                     cl11  RAMP2    654   108  0.151199   1.442744e-03\n"}
+,{"stream_name":"stdout","time":116.466030651,"data":"6790            GSE130973 human skin                     cl11  RAMP3    654    10  0.012885   1.442744e-03\n"}
+,{"stream_name":"stdout","time":116.466032671,"data":"6861            GSE130973 human skin                     cl12  RAMP1    600    20  0.022841   5.725753e-03\n"}
+,{"stream_name":"stdout","time":116.466034681,"data":"6862            GSE130973 human skin                     cl12  RAMP2    600   457  0.742340   5.725753e-03\n"}
+,{"stream_name":"stdout","time":116.466036601,"data":"6863            GSE130973 human skin                     cl12  RAMP3    600   363  0.557044   5.725753e-03\n"}
+,{"stream_name":"stdout","time":116.466038501,"data":"6934            GSE130973 human skin                     cl13  RAMP1    514    70  0.129047   4.618671e-03\n"}
+,{"stream_name":"stdout","time":116.466040431,"data":"6935            GSE130973 human skin                     cl13  RAMP2    514   141  0.261388   4.618671e-03\n"}
+,{"stream_name":"stdout","time":116.466043881,"data":"6936            GSE130973 human skin                     cl13  RAMP3    514    66  0.119147   4.618671e-03\n"}
+,{"stream_name":"stdout","time":116.466045901,"data":"7008            GSE130973 human skin                     cl14  RAMP2    285   233  0.836062   3.756169e-03\n"}
+,{"stream_name":"stdout","time":116.466048371,"data":"7009            GSE130973 human skin                     cl14  RAMP3    285    99  0.295903   3.756169e-03\n"}
+,{"stream_name":"stdout","time":116.466050311,"data":"7153            GSE130973 human skin                     cl16  RAMP1    208    55  0.259771   3.486141e-03\n"}
+,{"stream_name":"stdout","time":116.466052221,"data":"7154            GSE130973 human skin                     cl16  RAMP2    208    23  0.085018   3.486141e-03\n"}
+,{"stream_name":"stdout","time":116.466054161,"data":"7155            GSE130973 human skin                     cl16  RAMP3    208    21  0.091304   3.486141e-03\n"}
+,{"stream_name":"stdout","time":116.466056081,"data":"7227            GSE130973 human skin                     cl17  RAMP2    177    24  0.115306   5.188387e-03\n"}
+,{"stream_name":"stdout","time":116.466062271,"data":"7228            GSE130973 human skin                     cl17  RAMP3    177    13  0.038988   5.188387e-03\n"}
+,{"stream_name":"stdout","time":116.466064231,"data":"7299            GSE130973 human skin                     cl18  RAMP1    124    29  0.231701   1.406948e-02\n"}
+,{"stream_name":"stdout","time":116.466066151,"data":"7300            GSE130973 human skin                     cl18  RAMP2    124    92  0.777828   1.406948e-02\n"}
+,{"stream_name":"stdout","time":116.466068151,"data":"7301            GSE130973 human skin                     cl18  RAMP3    124    42  0.328340   1.406948e-02\n"}
+,{"stream_name":"stdout","time":116.466070061,"data":"7445            GSE130973 human skin                     cl20  RAMP1     82    24  0.285703   0.000000e+00\n"}
+,{"stream_name":"stdout","time":116.466071981,"data":"7734     GSE190442 human spinal cord                  Oligo-4   GIPR   9908   925  0.090549   1.304916e-02\n"}
+,{"stream_name":"stdout","time":116.466073901,"data":"7737     GSE190442 human spinal cord                  Oligo-4  RAMP1   9908   686  0.065889   1.304916e-02\n"}
+,{"stream_name":"stdout","time":116.466075801,"data":"7739     GSE190442 human spinal cord                  Oligo-4  RAMP3   9908   189  0.015022   1.304916e-02\n"}
+,{"stream_name":"stdout","time":116.466077741,"data":"7807     GSE190442 human spinal cord                  Oligo-5   GIPR   7236   268  0.033577   6.206813e-03\n"}
+,{"stream_name":"stdout","time":116.466079631,"data":"7810     GSE190442 human spinal cord                  Oligo-5  RAMP1   7236   406  0.054893   6.206813e-03\n"}
+,{"stream_name":"stdout","time":116.466081561,"data":"7880     GSE190442 human spinal cord                  Oligo-2   GIPR   6595   470  0.070002   1.170175e-02\n"}
+,{"stream_name":"stdout","time":116.466083481,"data":"7883     GSE190442 human spinal cord                  Oligo-2  RAMP1   6595   586  0.086893   1.170175e-02\n"}
+,{"stream_name":"stdout","time":116.46608593,"data":"7885     GSE190442 human spinal cord                  Oligo-2  RAMP3   6595   541  0.070754   1.170175e-02\n"}
+,{"stream_name":"stdout","time":116.466087841,"data":"7953     GSE190442 human spinal cord                  Oligo-1   GIPR   5342   172  0.032071   1.515906e-02\n"}
+,{"stream_name":"stdout","time":116.46609009,"data":"7956     GSE190442 human spinal cord                  Oligo-1  RAMP1   5342   553  0.101878   1.515906e-02\n"}
+,{"stream_name":"stdout","time":116.46609203,"data":"7958     GSE190442 human spinal cord                  Oligo-1  RAMP3   5342  1017  0.179310   1.515906e-02\n"}
+,{"stream_name":"stdout","time":116.466093961,"data":"8028     GSE190442 human spinal cord              Microglia-3  CALCR   4465   121  0.024359   7.186740e-03\n"}
+,{"stream_name":"stdout","time":116.466095901,"data":"8029     GSE190442 human spinal cord              Microglia-3  RAMP1   4465   199  0.042959   7.186740e-03\n"}
+,{"stream_name":"stdout","time":116.46609781,"data":"8102     GSE190442 human spinal cord            WM Astrocytes  RAMP1   3651  1835  0.516623   1.051443e-02\n"}
+,{"stream_name":"stdout","time":116.46609973,"data":"8103     GSE190442 human spinal cord            WM Astrocytes  RAMP2   3651    43  0.010616   1.051443e-02\n"}
+,{"stream_name":"stdout","time":116.466101641,"data":"8104     GSE190442 human spinal cord            WM Astrocytes  RAMP3   3651   161  0.043361   1.051443e-02\n"}
+,{"stream_name":"stdout","time":116.466103541,"data":"8175     GSE190442 human spinal cord          GM Astrocytes-2  RAMP1   2663  1184  0.447502   9.760318e-03\n"}
+,{"stream_name":"stdout","time":116.46610543,"data":"8248     GSE190442 human spinal cord                      OPC  RAMP1   2411  1364  0.577109   1.026558e-02\n"}
+,{"stream_name":"stdout","time":116.46611003,"data":"8249     GSE190442 human spinal cord                      OPC  RAMP2   2411    36  0.011561   1.026558e-02\n"}
+,{"stream_name":"stdout","time":116.46611199,"data":"8320     GSE190442 human spinal cord              Microglia-1  CALCR   1883    56  0.029681   5.239944e-03\n"}
+,{"stream_name":"stdout","time":116.46611389,"data":"8321     GSE190442 human spinal cord              Microglia-1  RAMP1   1883   120  0.060796   5.239944e-03\n"}
+,{"stream_name":"stdout","time":116.466115841,"data":"8394     GSE190442 human spinal cord              Motoneurons  RAMP1   1331   441  0.299042   4.405909e-03\n"}
+,{"stream_name":"stdout","time":116.466117761,"data":"8396     GSE190442 human spinal cord              Motoneurons  RAMP3   1331    16  0.010434   4.405909e-03\n"}
+,{"stream_name":"stdout","time":116.46611969,"data":"8464     GSE190442 human spinal cord                  Oligo-3   GIPR    939    38  0.038368   8.360893e-03\n"}
+,{"stream_name":"stdout","time":116.466121601,"data":"8467     GSE190442 human spinal cord                  Oligo-3  RAMP1    939    53  0.053663   8.360893e-03\n"}
+,{"stream_name":"stdout","time":116.466123541,"data":"8469     GSE190442 human spinal cord                  Oligo-3  RAMP3    939    30  0.018159   8.360893e-03\n"}
+,{"stream_name":"stdout","time":116.46612545,"data":"8539     GSE190442 human spinal cord  Proliferating Microglia  CALCR    877    24  0.027086   8.715697e-03\n"}
+,{"stream_name":"stdout","time":116.46612739,"data":"8540     GSE190442 human spinal cord  Proliferating Microglia  RAMP1    877    50  0.053806   8.715697e-03\n"}
+,{"stream_name":"stdout","time":116.466129881,"data":"8612     GSE190442 human spinal cord              Microglia-4  CALCR    875    46  0.047323   8.561555e-03\n"}
+,{"stream_name":"stdout","time":116.46613181,"data":"8613     GSE190442 human spinal cord              Microglia-4  RAMP1    875    44  0.050255   8.561555e-03\n"}
+,{"stream_name":"stdout","time":116.46613371,"data":"8683     GSE190442 human spinal cord                  Oligo-6   GIPR    861    25  0.028511   6.989120e-03\n"}
+,{"stream_name":"stdout","time":116.46613563,"data":"8686     GSE190442 human spinal cord                  Oligo-6  RAMP1    861    56  0.062272   6.989120e-03\n"}
+,{"stream_name":"stdout","time":116.46613753,"data":"8758     GSE190442 human spinal cord   Perivascular Microglia  CALCR    695    14  0.019515   4.436081e-03\n"}
+,{"stream_name":"stdout","time":116.466139461,"data":"8759     GSE190442 human spinal cord   Perivascular Microglia  RAMP1    695    24  0.031243   4.436081e-03\n"}
+,{"stream_name":"stdout","time":116.466158451,"data":"8831     GSE190442 human spinal cord              Macrophages  CALCR    560    22  0.035924   6.742555e-03\n"}
+,{"stream_name":"stdout","time":116.466160581,"data":"8832     GSE190442 human spinal cord              Macrophages  RAMP1    560    22  0.038034   6.742555e-03\n"}
+,{"stream_name":"stdout","time":116.466162481,"data":"8904     GSE190442 human spinal cord              Microglia-2  CALCR    508    11  0.021668   1.275298e-02\n"}
+,{"stream_name":"stdout","time":116.466164431,"data":"8905     GSE190442 human spinal cord              Microglia-2  RAMP1    508   102  0.195103   1.275298e-02\n"}
+,{"stream_name":"stdout","time":116.466166451,"data":"8978     GSE190442 human spinal cord               Meninges-4  RAMP1    499    75  0.137479   1.166474e-02\n"}
+,{"stream_name":"stdout","time":116.466168431,"data":"8979     GSE190442 human spinal cord               Meninges-4  RAMP2    499    10  0.019058   1.166474e-02\n"}
+,{"stream_name":"stdout","time":116.466170351,"data":"9051     GSE190442 human spinal cord      Ven/Cap Endothelial  RAMP1    381    23  0.052674   1.182810e-02\n"}
+,{"stream_name":"stdout","time":116.466175141,"data":"9052     GSE190442 human spinal cord      Ven/Cap Endothelial  RAMP2    381   131  0.334930   1.182810e-02\n"}
+,{"stream_name":"stdout","time":116.466177851,"data":"9053     GSE190442 human spinal cord      Ven/Cap Endothelial  RAMP3    381   175  0.460126   1.182810e-02\n"}
+,{"stream_name":"stdout","time":116.466179771,"data":"9124     GSE190442 human spinal cord          GM Astrocytes-1  RAMP1    368   232  0.655809   8.866879e-03\n"}
+,{"stream_name":"stdout","time":116.466181711,"data":"9270     GSE190442 human spinal cord              Lymphocytes  RAMP1    214    10  0.030345   5.602707e-03\n"}
+,{"stream_name":"stdout","time":116.466183661,"data":"9343     GSE190442 human spinal cord               Meninges-3  RAMP1    214    15  0.070137   9.004640e-03\n"}
+,{"stream_name":"stdout","time":116.466185571,"data":"9487     GSE190442 human spinal cord               Meninges-2   GCGR    159    12  0.072702   9.440531e-03\n"}
+,{"stream_name":"stdout","time":116.466187701,"data":"9562     GSE190442 human spinal cord             Pericytes/SM  RAMP1    145    27  0.175788   1.535910e-02\n"}
+,{"stream_name":"stdout","time":116.466189631,"data":"9635     GSE190442 human spinal cord          Ependymal Cells  RAMP1    123    41  0.326193   2.087847e-02\n"}
+,{"stream_name":"stdout","time":116.466191561,"data":"9709     GSE190442 human spinal cord     Arterial Endothelial  RAMP2     94    44  0.472879   1.820980e-02\n"}
+,{"stream_name":"stdout","time":116.466193471,"data":"9710     GSE190442 human spinal cord     Arterial Endothelial  RAMP3     94    24  0.204079   1.820980e-02\n"}
+,{"stream_name":"stdout","time":116.466195501,"data":"9854     GSE190442 human spinal cord                  Inh-V-1  RAMP1     90    25  0.274901   3.519281e-02\n"}
+,{"stream_name":"stdout","time":116.466197491,"data":"10000    GSE190442 human spinal cord              Ex-Dorsal-4  RAMP1     71    20  0.286335   3.672054e-02\n"}
+,{"stream_name":"stdout","time":116.466199481,"data":"10073    GSE190442 human spinal cord                  Inh-V-3  RAMP1     70    59  0.905467   5.159284e-02\n"}
+,{"stream_name":"stdout","time":116.466201391,"data":"10221    GSE190442 human spinal cord             Inh-Dorsal-8  RAMP3     67    17  0.240517   3.163646e-02\n"}
+,{"stream_name":"stdout","time":116.466203341,"data":"10508    GSE190442 human spinal cord                  Inh-V-2   GIPR     64    11  0.172151   6.312879e-02\n"}
+,{"stream_name":"stdout","time":116.466205251,"data":"10511    GSE190442 human spinal cord                  Inh-V-2  RAMP1     64    35  0.570829   6.312879e-02\n"}
+,{"stream_name":"stdout","time":116.466207181,"data":"10727    GSE190442 human spinal cord             Inh-Dorsal-7   GIPR     59    15  0.259373   2.905819e-02\n"}
+,{"stream_name":"stdout","time":116.466209101,"data":"10803    GSE190442 human spinal cord             Inh-Dorsal-1  RAMP1     59    23  0.397071   6.232881e-02\n"}
+,{"stream_name":"stdout","time":116.466211031,"data":"10876    GSE190442 human spinal cord                   Ex-M-4  RAMP1     58    35  0.713609   4.112276e-02\n"}
+,{"stream_name":"stdout","time":116.466212941,"data":"10949    GSE190442 human spinal cord                Schwann-2  RAMP1     57    18  0.235734   1.838754e-02\n"}
+,{"stream_name":"stdout","time":116.466214891,"data":"11095    GSE190442 human spinal cord                  Inh-M-1  RAMP1     55    12  0.212898   4.522503e-02\n"}
+,{"stream_name":"stdout","time":116.466216811,"data":"11315  GSE201546 Jung guinea pig DRG                      cl0  RAMP1   5341   375  0.062571   5.024541e-04\n"}
+,{"stream_name":"stdout","time":116.466218731,"data":"11316  GSE201546 Jung guinea pig DRG                      cl0  RAMP2   5341  2184  0.397438   5.024541e-04\n"}
+,{"stream_name":"stdout","time":116.466220681,"data":"11317  GSE201546 Jung guinea pig DRG                      cl0  RAMP3   5341   190  0.031525   5.024541e-04\n"}
+,{"stream_name":"stdout","time":116.466225261,"data":"11364  GSE201546 Jung guinea pig DRG                      cl1  RAMP1   4950   358  0.071319   1.404397e-03\n"}
+,{"stream_name":"stdout","time":116.466227511,"data":"11365  GSE201546 Jung guinea pig DRG                      cl1  RAMP2   4950  1789  0.361050   1.404397e-03\n"}
+,{"stream_name":"stdout","time":116.466229421,"data":"11366  GSE201546 Jung guinea pig DRG                      cl1  RAMP3   4950   163  0.032685   1.404397e-03\n"}
+,{"stream_name":"stdout","time":116.466231321,"data":"11413  GSE201546 Jung guinea pig DRG                      cl2  RAMP1   4872  2421  0.482446   1.795870e-03\n"}
+,{"stream_name":"stdout","time":116.466233221,"data":"11414  GSE201546 Jung guinea pig DRG                      cl2  RAMP2   4872  2039  0.404976   1.795870e-03\n"}
+,{"stream_name":"stdout","time":116.466235131,"data":"11415  GSE201546 Jung guinea pig DRG                      cl2  RAMP3   4872  1266  0.240048   1.795870e-03\n"}
+,{"stream_name":"stdout","time":116.466237001,"data":"11462  GSE201546 Jung guinea pig DRG                      cl3  RAMP1   3392  1292  0.325053   3.157639e-03\n"}
+,{"stream_name":"stdout","time":116.466238921,"data":"11463  GSE201546 Jung guinea pig DRG                      cl3  RAMP2   3392  2137  0.611118   3.157639e-03\n"}
+,{"stream_name":"stdout","time":116.46624084,"data":"11464  GSE201546 Jung guinea pig DRG                      cl3  RAMP3   3392   800  0.186645   3.157639e-03\n"}
+,{"stream_name":"stdout","time":116.466242751,"data":"11511  GSE201546 Jung guinea pig DRG                      cl4  RAMP1   3304  2862  0.876526   9.018168e-03\n"}
+,{"stream_name":"stdout","time":116.46624466,"data":"11512  GSE201546 Jung guinea pig DRG                      cl4  RAMP2   3304  2066  0.612704   9.018168e-03\n"}
+,{"stream_name":"stdout","time":116.4662466,"data":"11513  GSE201546 Jung guinea pig DRG                      cl4  RAMP3   3304  2283  0.707562   9.018168e-03\n"}
+,{"stream_name":"stdout","time":116.466248531,"data":"11560  GSE201546 Jung guinea pig DRG                      cl5  RAMP1   3081  1926  0.604261   2.366660e-03\n"}
+,{"stream_name":"stdout","time":116.466250471,"data":"11561  GSE201546 Jung guinea pig DRG                      cl5  RAMP2   3081   711  0.193241   2.366660e-03\n"}
+,{"stream_name":"stdout","time":116.466252411,"data":"11562  GSE201546 Jung guinea pig DRG                      cl5  RAMP3   3081  1136  0.316811   2.366660e-03\n"}
+,{"stream_name":"stdout","time":116.466254331,"data":"11609  GSE201546 Jung guinea pig DRG                      cl6  RAMP1   2872  2802  0.991651   4.513225e-03\n"}
+,{"stream_name":"stdout","time":116.46625626,"data":"11610  GSE201546 Jung guinea pig DRG                      cl6  RAMP2   2872   406  0.086646   4.513225e-03\n"}
+,{"stream_name":"stdout","time":116.4662582,"data":"11611  GSE201546 Jung guinea pig DRG                      cl6  RAMP3   2872  1902  0.642555   4.513225e-03\n"}
+,{"stream_name":"stdout","time":116.46626012,"data":"11658  GSE201546 Jung guinea pig DRG                      cl7  RAMP1   2845   457  0.144341   1.990238e-03\n"}
+,{"stream_name":"stdout","time":116.46626204,"data":"11659  GSE201546 Jung guinea pig DRG                      cl7  RAMP2   2845   871  0.290130   1.990238e-03\n"}
+,{"stream_name":"stdout","time":116.46626396,"data":"11660  GSE201546 Jung guinea pig DRG                      cl7  RAMP3   2845   191  0.053455   1.990238e-03\n"}
+,{"stream_name":"stdout","time":116.46626666,"data":"11707  GSE201546 Jung guinea pig DRG                      cl8  RAMP1   2380  1950  0.938757   1.844144e-02\n"}
+,{"stream_name":"stdout","time":116.46626892,"data":"11708  GSE201546 Jung guinea pig DRG                      cl8  RAMP2   2380  1248  0.554607   1.844144e-02\n"}
+,{"stream_name":"stdout","time":116.46627326,"data":"11709  GSE201546 Jung guinea pig DRG                      cl8  RAMP3   2380  1619  0.776823   1.844144e-02\n"}
+,{"stream_name":"stdout","time":116.466275251,"data":"11756  GSE201546 Jung guinea pig DRG                      cl9  RAMP1   2247   880  0.385323   1.911720e-03\n"}
+,{"stream_name":"stdout","time":116.466277151,"data":"11757  GSE201546 Jung guinea pig DRG                      cl9  RAMP2   2247   705  0.304228   1.911720e-03\n"}
+,{"stream_name":"stdout","time":116.466279081,"data":"11758  GSE201546 Jung guinea pig DRG                      cl9  RAMP3   2247   459  0.198188   1.911720e-03\n"}
+,{"stream_name":"stdout","time":116.466280981,"data":"11805  GSE201546 Jung guinea pig DRG                     cl10  RAMP1   2244  2199  0.990827   4.924603e-03\n"}
+,{"stream_name":"stdout","time":116.466282901,"data":"11806  GSE201546 Jung guinea pig DRG                     cl10  RAMP2   2244   775  0.266738   4.924603e-03\n"}
+,{"stream_name":"stdout","time":116.466284801,"data":"11807  GSE201546 Jung guinea pig DRG                     cl10  RAMP3   2244  1918  0.906704   4.924603e-03\n"}
+,{"stream_name":"stdout","time":116.466286721,"data":"11854  GSE201546 Jung guinea pig DRG                     cl11  RAMP1   1722   953  0.534667   7.647342e-03\n"}
+,{"stream_name":"stdout","time":116.466288631,"data":"11855  GSE201546 Jung guinea pig DRG                     cl11  RAMP2   1722   888  0.487643   7.647342e-03\n"}
+,{"stream_name":"stdout","time":116.466290561,"data":"11856  GSE201546 Jung guinea pig DRG                     cl11  RAMP3   1722  1188  0.714333   7.647342e-03\n"}
+,{"stream_name":"stdout","time":116.466292461,"data":"11903  GSE201546 Jung guinea pig DRG                     cl12  RAMP1   1683   180  0.088242   6.156885e-03\n"}
+,{"stream_name":"stdout","time":116.466294381,"data":"11904  GSE201546 Jung guinea pig DRG                     cl12  RAMP2   1683   373  0.187971   6.156885e-03\n"}
+,{"stream_name":"stdout","time":116.466296291,"data":"11905  GSE201546 Jung guinea pig DRG                     cl12  RAMP3   1683    91  0.044827   6.156885e-03\n"}
+,{"stream_name":"stdout","time":116.466298211,"data":"11952  GSE201546 Jung guinea pig DRG                     cl13  RAMP1   1071   623  0.559893   4.023080e-03\n"}
+,{"stream_name":"stdout","time":116.466300121,"data":"11953  GSE201546 Jung guinea pig DRG                     cl13  RAMP2   1071   263  0.190236   4.023080e-03\n"}
+,{"stream_name":"stdout","time":116.466302041,"data":"11954  GSE201546 Jung guinea pig DRG                     cl13  RAMP3   1071   384  0.294085   4.023080e-03\n"}
+,{"stream_name":"stdout","time":116.466303971,"data":"12001  GSE201546 Jung guinea pig DRG                     cl14  RAMP1   1000   941  0.979325   8.741190e-03\n"}
+,{"stream_name":"stdout","time":116.466306161,"data":"12002  GSE201546 Jung guinea pig DRG                     cl14  RAMP2   1000   303  0.227836   8.741190e-03\n"}
+,{"stream_name":"stdout","time":116.466308111,"data":"12003  GSE201546 Jung guinea pig DRG                     cl14  RAMP3   1000   619  0.619920   8.741190e-03\n"}
+,{"stream_name":"stdout","time":116.466310021,"data":"12050  GSE201546 Jung guinea pig DRG                     cl15  RAMP1    966   251  0.238425   1.124225e-02\n"}
+,{"stream_name":"stdout","time":116.466311951,"data":"12051  GSE201546 Jung guinea pig DRG                     cl15  RAMP2    966   469  0.476396   1.124225e-02\n"}
+,{"stream_name":"stdout","time":116.466313871,"data":"12052  GSE201546 Jung guinea pig DRG                     cl15  RAMP3    966   139  0.126925   1.124225e-02\n"}
+,{"stream_name":"stdout","time":116.466315801,"data":"12099  GSE201546 Jung guinea pig DRG                     cl16  RAMP1    849   258  0.280303   2.863839e-03\n"}
+,{"stream_name":"stdout","time":116.466320731,"data":"12100  GSE201546 Jung guinea pig DRG                     cl16  RAMP2    849   734  0.871399   2.863839e-03\n"}
+,{"stream_name":"stdout","time":116.466322711,"data":"12101  GSE201546 Jung guinea pig DRG                     cl16  RAMP3    849   451  0.513197   2.863839e-03\n"}
+,{"stream_name":"stdout","time":116.466324611,"data":"12148  GSE201546 Jung guinea pig DRG                     cl18  RAMP1    631    93  0.147670   2.271085e-03\n"}
+,{"stream_name":"stdout","time":116.46632653099999,"data":"12149  GSE201546 Jung guinea pig DRG                     cl18  RAMP2    631   141  0.208962   2.271085e-03\n"}
+,{"stream_name":"stdout","time":116.466328461,"data":"12150  GSE201546 Jung guinea pig DRG                     cl18  RAMP3    631    66  0.104548   2.271085e-03\n"}
+,{"stream_name":"stdout","time":116.466330351,"data":"12197  GSE201546 Jung guinea pig DRG                     cl20  RAMP1    296    84  0.278682   9.284371e-03\n"}
+,{"stream_name":"stdout","time":116.466332261,"data":"12198  GSE201546 Jung guinea pig DRG                     cl20  RAMP2    296    30  0.089563   9.284371e-03\n"}
+,{"stream_name":"stdout","time":116.466334181,"data":"12199  GSE201546 Jung guinea pig DRG                     cl20  RAMP3    296    45  0.145187   9.284371e-03\n"}
+,{"stream_name":"stdout","time":116.466336091,"data":"12246  GSE201546 Jung guinea pig DRG                     cl21  RAMP1    265   104  0.378571   8.335281e-05\n"}
+,{"stream_name":"stdout","time":116.466338021,"data":"12247  GSE201546 Jung guinea pig DRG                     cl21  RAMP2    265    59  0.205793   8.335281e-05\n"}
+,{"stream_name":"stdout","time":116.466339911,"data":"12248  GSE201546 Jung guinea pig DRG                     cl21  RAMP3    265    38  0.124650   8.335281e-05\n"}
+,{"stream_name":"stdout","time":116.466341831,"data":"12295  GSE201546 Jung guinea pig DRG                     cl22  RAMP1    261   196  0.741106   9.602483e-03\n"}
+,{"stream_name":"stdout","time":116.466343731,"data":"12296  GSE201546 Jung guinea pig DRG                     cl22  RAMP2    261   133  0.456638   9.602483e-03\n"}
+,{"stream_name":"stdout","time":116.466345871,"data":"12297  GSE201546 Jung guinea pig DRG                     cl22  RAMP3    261   251  0.985769   9.602483e-03\n"}
+,{"stream_name":"stdout","time":116.466347831,"data":"12464     GSE201585 Jung macaque DRG                      cl0  RAMP1  11028   252  0.020777   3.176952e-03\n"}
+,{"stream_name":"stdout","time":116.466349721,"data":"12465     GSE201585 Jung macaque DRG                      cl0  RAMP2  11028   354  0.028607   3.176952e-03\n"}
+,{"stream_name":"stdout","time":116.466351611,"data":"12466     GSE201585 Jung macaque DRG                      cl0  RAMP3  11028  1340  0.105323   3.176952e-03\n"}
+,{"stream_name":"stdout","time":116.466353501,"data":"12524     GSE201585 Jung macaque DRG                      cl1  RAMP1   9943   177  0.015998   7.659046e-03\n"}
+,{"stream_name":"stdout","time":116.466355421,"data":"12525     GSE201585 Jung macaque DRG                      cl1  RAMP2   9943   282  0.026295   7.659046e-03\n"}
+,{"stream_name":"stdout","time":116.46635736100001,"data":"12526     GSE201585 Jung macaque DRG                      cl1  RAMP3   9943  1110  0.101456   7.659046e-03\n"}
+,{"stream_name":"stdout","time":116.466360941,"data":"12584     GSE201585 Jung macaque DRG                      cl2  RAMP1   7307   383  0.034506   5.651784e-03\n"}
+,{"stream_name":"stdout","time":116.466362991,"data":"12585     GSE201585 Jung macaque DRG                      cl2  RAMP2   7307   485  0.043597   5.651784e-03\n"}
+,{"stream_name":"stdout","time":116.466364921,"data":"12586     GSE201585 Jung macaque DRG                      cl2  RAMP3   7307  3448  0.450242   5.651784e-03\n"}
+,{"stream_name":"stdout","time":116.466369651,"data":"12644     GSE201585 Jung macaque DRG                      cl3  RAMP1   6691   292  0.038772   2.634113e-03\n"}
+,{"stream_name":"stdout","time":116.466371681,"data":"12645     GSE201585 Jung macaque DRG                      cl3  RAMP2   6691   647  0.074875   2.634113e-03\n"}
+,{"stream_name":"stdout","time":116.466373561,"data":"12646     GSE201585 Jung macaque DRG                      cl3  RAMP3   6691   516  0.059466   2.634113e-03\n"}
+,{"stream_name":"stdout","time":116.466375441,"data":"12704     GSE201585 Jung macaque DRG                      cl4  RAMP1   6226   126  0.018428   2.660749e-03\n"}
+,{"stream_name":"stdout","time":116.466377331,"data":"12705     GSE201585 Jung macaque DRG                      cl4  RAMP2   6226   197  0.025202   2.660749e-03\n"}
+,{"stream_name":"stdout","time":116.466379241,"data":"12706     GSE201585 Jung macaque DRG                      cl4  RAMP3   6226  1420  0.176734   2.660749e-03\n"}
+,{"stream_name":"stdout","time":116.466381141,"data":"12764     GSE201585 Jung macaque DRG                      cl5  RAMP1   6185   558  0.068125   8.754084e-03\n"}
+,{"stream_name":"stdout","time":116.466383061,"data":"12765     GSE201585 Jung macaque DRG                      cl5  RAMP2   6185   982  0.117390   8.754084e-03\n"}
+,{"stream_name":"stdout","time":116.466384961,"data":"12766     GSE201585 Jung macaque DRG                      cl5  RAMP3   6185  1633  0.196417   8.754084e-03\n"}
+,{"stream_name":"stdout","time":116.466387201,"data":"12824     GSE201585 Jung macaque DRG                      cl6  RAMP1   6122    78  0.012112   9.801635e-03\n"}
+,{"stream_name":"stdout","time":116.466389121,"data":"12825     GSE201585 Jung macaque DRG                      cl6  RAMP2   6122   242  0.038262   9.801635e-03\n"}
+,{"stream_name":"stdout","time":116.466391011,"data":"12826     GSE201585 Jung macaque DRG                      cl6  RAMP3   6122   180  0.027591   9.801635e-03\n"}
+,{"stream_name":"stdout","time":116.466392921,"data":"12884     GSE201585 Jung macaque DRG                      cl7  RAMP1   5623   462  0.050805   4.207341e-03\n"}
+,{"stream_name":"stdout","time":116.466394831,"data":"12885     GSE201585 Jung macaque DRG                      cl7  RAMP2   5623   268  0.029230   4.207341e-03\n"}
+,{"stream_name":"stdout","time":116.466396731,"data":"12886     GSE201585 Jung macaque DRG                      cl7  RAMP3   5623  1476  0.242694   4.207341e-03\n"}
+,{"stream_name":"stdout","time":116.466398661,"data":"12944     GSE201585 Jung macaque DRG                      cl8  RAMP1   5378   371  0.061246   2.120269e-03\n"}
+,{"stream_name":"stdout","time":116.466400561,"data":"12945     GSE201585 Jung macaque DRG                      cl8  RAMP2   5378   234  0.037426   2.120269e-03\n"}
+,{"stream_name":"stdout","time":116.46640249,"data":"12946     GSE201585 Jung macaque DRG                      cl8  RAMP3   5378   675  0.096014   2.120269e-03\n"}
+,{"stream_name":"stdout","time":116.46640439,"data":"13004     GSE201585 Jung macaque DRG                      cl9  RAMP1   5163   107  0.020028   4.909133e-03\n"}
+,{"stream_name":"stdout","time":116.466406301,"data":"13005     GSE201585 Jung macaque DRG                      cl9  RAMP2   5163   193  0.032046   4.909133e-03\n"}
+,{"stream_name":"stdout","time":116.466408201,"data":"13006     GSE201585 Jung macaque DRG                      cl9  RAMP3   5163  3745  0.746511   4.909133e-03\n"}
+,{"stream_name":"stdout","time":116.46641013,"data":"13064     GSE201585 Jung macaque DRG                     cl10  RAMP1   5093   311  0.044794   6.019316e-03\n"}
+,{"stream_name":"stdout","time":116.466412031,"data":"13065     GSE201585 Jung macaque DRG                     cl10  RAMP2   5093   190  0.027963   6.019316e-03\n"}
+,{"stream_name":"stdout","time":116.466417001,"data":"13066     GSE201585 Jung macaque DRG                     cl10  RAMP3   5093  2170  0.397882   6.019316e-03\n"}
+,{"stream_name":"stdout","time":116.466418991,"data":"13124     GSE201585 Jung macaque DRG                     cl11  RAMP1   5092   119  0.018740   6.482919e-03\n"}
+,{"stream_name":"stdout","time":116.466420901,"data":"13125     GSE201585 Jung macaque DRG                     cl11  RAMP2   5092   120  0.018970   6.482919e-03\n"}
+,{"stream_name":"stdout","time":116.466422831,"data":"13126     GSE201585 Jung macaque DRG                     cl11  RAMP3   5092   638  0.093484   6.482919e-03\n"}
+,{"stream_name":"stdout","time":116.466424731,"data":"13183     GSE201585 Jung macaque DRG                     cl12  CALCR   4152    24  0.005452   4.808102e-03\n"}
+,{"stream_name":"stdout","time":116.466426851,"data":"13184     GSE201585 Jung macaque DRG                     cl12  RAMP1   4152   111  0.026089   4.808102e-03\n"}
+,{"stream_name":"stdout","time":116.466428781,"data":"13185     GSE201585 Jung macaque DRG                     cl12  RAMP2   4152   121  0.027938   4.808102e-03\n"}
+,{"stream_name":"stdout","time":116.466430691,"data":"13244     GSE201585 Jung macaque DRG                     cl13  RAMP1   3771    97  0.025404   3.869257e-03\n"}
+,{"stream_name":"stdout","time":116.466432601,"data":"13245     GSE201585 Jung macaque DRG                     cl13  RAMP2   3771   136  0.034898   3.869257e-03\n"}
+,{"stream_name":"stdout","time":116.466434501,"data":"13246     GSE201585 Jung macaque DRG                     cl13  RAMP3   3771   232  0.056201   3.869257e-03\n"}
+,{"stream_name":"stdout","time":116.466436411,"data":"13304     GSE201585 Jung macaque DRG                     cl14  RAMP1   3469   146  0.036149   7.507274e-03\n"}
+,{"stream_name":"stdout","time":116.466438301,"data":"13305     GSE201585 Jung macaque DRG                     cl14  RAMP2   3469  1225  0.334767   7.507274e-03\n"}
+,{"stream_name":"stdout","time":116.466440231,"data":"13306     GSE201585 Jung macaque DRG                     cl14  RAMP3   3469   916  0.224899   7.507274e-03\n"}
+,{"stream_name":"stdout","time":116.466442121,"data":"13364     GSE201585 Jung macaque DRG                     cl15  RAMP1   3311    57  0.015966   9.071455e-03\n"}
+,{"stream_name":"stdout","time":116.466444021,"data":"13365     GSE201585 Jung macaque DRG                     cl15  RAMP2   3311   208  0.050314   9.071455e-03\n"}
+,{"stream_name":"stdout","time":116.466445911,"data":"13366     GSE201585 Jung macaque DRG                     cl15  RAMP3   3311  2733  0.888910   9.071455e-03\n"}
+,{"stream_name":"stdout","time":116.466447841,"data":"13424     GSE201585 Jung macaque DRG                     cl16  RAMP1   2986    28  0.008322   7.138146e-03\n"}
+,{"stream_name":"stdout","time":116.466449751,"data":"13425     GSE201585 Jung macaque DRG                     cl16  RAMP2   2986    32  0.008678   7.138146e-03\n"}
+,{"stream_name":"stdout","time":116.466452761,"data":"13426     GSE201585 Jung macaque DRG                     cl16  RAMP3   2986   286  0.066724   7.138146e-03\n"}
+,{"stream_name":"stdout","time":116.466454651,"data":"13484     GSE201585 Jung macaque DRG                     cl17  RAMP1   2727   218  0.070968   8.183510e-03\n"}
+,{"stream_name":"stdout","time":116.466456661,"data":"13485     GSE201585 Jung macaque DRG                     cl17  RAMP2   2727   213  0.071129   8.183510e-03\n"}
+,{"stream_name":"stdout","time":116.466458601,"data":"13486     GSE201585 Jung macaque DRG                     cl17  RAMP3   2727   370  0.117395   8.183510e-03\n"}
+,{"stream_name":"stdout","time":116.466460511,"data":"13544     GSE201585 Jung macaque DRG                     cl18  RAMP1   2673   108  0.038985   2.208121e-03\n"}
+,{"stream_name":"stdout","time":116.466464751,"data":"13545     GSE201585 Jung macaque DRG                     cl18  RAMP2   2673   214  0.072093   2.208121e-03\n"}
+,{"stream_name":"stdout","time":116.466466951,"data":"13546     GSE201585 Jung macaque DRG                     cl18  RAMP3   2673   453  0.147818   2.208121e-03\n"}
+,{"stream_name":"stdout","time":116.466468881,"data":"13604     GSE201585 Jung macaque DRG                     cl19  RAMP1   2604   231  0.077125   6.924093e-03\n"}
+,{"stream_name":"stdout","time":116.466470781,"data":"13605     GSE201585 Jung macaque DRG                     cl19  RAMP2   2604   264  0.086618   6.924093e-03\n"}
+,{"stream_name":"stdout","time":116.466472681,"data":"13606     GSE201585 Jung macaque DRG                     cl19  RAMP3   2604   249  0.089419   6.924093e-03\n"}
+,{"stream_name":"stdout","time":116.466474611,"data":"13664     GSE201585 Jung macaque DRG                     cl20  RAMP1   2599   216  0.071831   4.967334e-03\n"}
+,{"stream_name":"stdout","time":116.466476511,"data":"13665     GSE201585 Jung macaque DRG                     cl20  RAMP2   2599   107  0.036461   4.967334e-03\n"}
+,{"stream_name":"stdout","time":116.466478421,"data":"13666     GSE201585 Jung macaque DRG                     cl20  RAMP3   2599    33  0.009716   4.967334e-03\n"}
+,{"stream_name":"stdout","time":116.466480341,"data":"13724     GSE201585 Jung macaque DRG                     cl21  RAMP1   2306   104  0.045655   1.364233e-02\n"}
+,{"stream_name":"stdout","time":116.466482241,"data":"13725     GSE201585 Jung macaque DRG                     cl21  RAMP2   2306   487  0.204402   1.364233e-02\n"}
+,{"stream_name":"stdout","time":116.466484331,"data":"13726     GSE201585 Jung macaque DRG                     cl21  RAMP3   2306   248  0.107859   1.364233e-02\n"}
+,{"stream_name":"stdout","time":116.466486331,"data":"13783     GSE201585 Jung macaque DRG                     cl23  CALCR   2084    46  0.020177   3.668530e-03\n"}
+,{"stream_name":"stdout","time":116.466488371,"data":"13784     GSE201585 Jung macaque DRG                     cl23  RAMP1   2084   619  0.276186   3.668530e-03\n"}
+,{"stream_name":"stdout","time":116.466490291,"data":"13785     GSE201585 Jung macaque DRG                     cl23  RAMP2   2084   255  0.100073   3.668530e-03\n"}
+,{"stream_name":"stdout","time":116.466492301,"data":"13786     GSE201585 Jung macaque DRG                     cl23  RAMP3   2084   121  0.055215   3.668530e-03\n"}
+,{"stream_name":"stdout","time":116.466494211,"data":"13842     GSE201585 Jung macaque DRG                     cl25   GCGR   1518    44  0.021521   5.223814e-03\n"}
+,{"stream_name":"stdout","time":116.466496241,"data":"13844     GSE201585 Jung macaque DRG                     cl25  RAMP1   1518    64  0.027292   5.223814e-03\n"}
+,{"stream_name":"stdout","time":116.466498151,"data":"13845     GSE201585 Jung macaque DRG                     cl25  RAMP2   1518    83  0.033053   5.223814e-03\n"}
+,{"stream_name":"stdout","time":116.466500091,"data":"13846     GSE201585 Jung macaque DRG                     cl25  RAMP3   1518   467  0.267487   5.223814e-03\n"}
+,{"stream_name":"stdout","time":116.466502071,"data":"13904     GSE201585 Jung macaque DRG                     cl26  RAMP1   1111    15  0.011081   4.114398e-03\n"}
+,{"stream_name":"stdout","time":116.466504331,"data":"13905     GSE201585 Jung macaque DRG                     cl26  RAMP2   1111    57  0.048669   4.114398e-03\n"}
+,{"stream_name":"stdout","time":116.466506351,"data":"13906     GSE201585 Jung macaque DRG                     cl26  RAMP3   1111   147  0.087018   4.114398e-03\n"}
+,{"stream_name":"stdout","time":116.466508361,"data":"13964     GSE201585 Jung macaque DRG                     cl27  RAMP1   1007   111  0.101149   5.267581e-03\n"}
+,{"stream_name":"stdout","time":116.466512681,"data":"13965     GSE201585 Jung macaque DRG                     cl27  RAMP2   1007    48  0.046031   5.267581e-03\n"}
+,{"stream_name":"stdout","time":116.466514631,"data":"13966     GSE201585 Jung macaque DRG                     cl27  RAMP3   1007   568  0.546715   5.267581e-03\n"}
+,{"stream_name":"stdout","time":116.466516631,"data":"14024     GSE201585 Jung macaque DRG                     cl29  RAMP1    966    47  0.043614   1.896864e-02\n"}
+,{"stream_name":"stdout","time":116.466518521,"data":"14025     GSE201585 Jung macaque DRG                     cl29  RAMP2    966    94  0.087888   1.896864e-02\n"}
+,{"stream_name":"stdout","time":116.466520401,"data":"14026     GSE201585 Jung macaque DRG                     cl29  RAMP3    966   595  0.610843   1.896864e-02\n"}
+,{"stream_name":"stdout","time":116.466522401,"data":"14084     GSE201585 Jung macaque DRG                     cl30  RAMP1    949    84  0.074943   8.052603e-03\n"}
+,{"stream_name":"stdout","time":116.466524291,"data":"14085     GSE201585 Jung macaque DRG                     cl30  RAMP2    949   104  0.087720   8.052603e-03\n"}
+,{"stream_name":"stdout","time":116.466526301,"data":"14086     GSE201585 Jung macaque DRG                     cl30  RAMP3    949   109  0.103963   8.052603e-03\n"}
+,{"stream_name":"stdout","time":116.466528201,"data":"14143     GSE201585 Jung macaque DRG                     cl32  CALCR    785    17  0.018616   1.142898e-02\n"}
+,{"stream_name":"stdout","time":116.466530091,"data":"14145     GSE201585 Jung macaque DRG                     cl32  RAMP2    785    23  0.026286   1.142898e-02\n"}
+,{"stream_name":"stdout","time":116.466532021,"data":"14146     GSE201585 Jung macaque DRG                     cl32  RAMP3    785    23  0.028962   1.142898e-02\n"}
+,{"stream_name":"stdout","time":116.466533921,"data":"14496       GSE201586 Jung human DRG                      cl1  RAMP1  15440   101  0.005521   4.094139e-03\n"}
+,{"stream_name":"stdout","time":116.466535821,"data":"14497       GSE201586 Jung human DRG                      cl1  RAMP2  15440    70  0.004213   4.094139e-03\n"}
+,{"stream_name":"stdout","time":116.466537721,"data":"14642       GSE201586 Jung human DRG                      cl3  RAMP1  12043   432  0.024100   3.144111e-03\n"}
+,{"stream_name":"stdout","time":116.466539621,"data":"14643       GSE201586 Jung human DRG                      cl3  RAMP2  12043   599  0.034542   3.144111e-03\n"}
+,{"stream_name":"stdout","time":116.466542161,"data":"14644       GSE201586 Jung human DRG                      cl3  RAMP3  12043   642  0.042710   3.144111e-03\n"}
+,{"stream_name":"stdout","time":116.466544191,"data":"14715       GSE201586 Jung human DRG                      cl4  RAMP1  11325    93  0.007989   3.652346e-03\n"}
+,{"stream_name":"stdout","time":116.466546381,"data":"14716       GSE201586 Jung human DRG                      cl4  RAMP2  11325   110  0.009682   3.652346e-03\n"}
+,{"stream_name":"stdout","time":116.466548361,"data":"14717       GSE201586 Jung human DRG                      cl4  RAMP3  11325   136  0.011456   3.652346e-03\n"}
+,{"stream_name":"stdout","time":116.466550381,"data":"14788       GSE201586 Jung human DRG                      cl5  RAMP1  10485   171  0.008915   5.947718e-03\n"}
+,{"stream_name":"stdout","time":116.466552361,"data":"14789       GSE201586 Jung human DRG                      cl5  RAMP2  10485  2095  0.176591   5.947718e-03\n"}
+,{"stream_name":"stdout","time":116.466554261,"data":"14790       GSE201586 Jung human DRG                      cl5  RAMP3  10485  2836  0.248559   5.947718e-03\n"}
+,{"stream_name":"stdout","time":116.466556171,"data":"14859       GSE201586 Jung human DRG                      cl6   GCGR  10008   120  0.009280   5.108912e-03\n"}
+,{"stream_name":"stdout","time":116.466558071,"data":"14861       GSE201586 Jung human DRG                      cl6  RAMP1  10008   585  0.039464   5.108912e-03\n"}
+,{"stream_name":"stdout","time":116.466562541,"data":"14862       GSE201586 Jung human DRG                      cl6  RAMP2  10008   712  0.046657   5.108912e-03\n"}
+,{"stream_name":"stdout","time":116.466564501,"data":"14863       GSE201586 Jung human DRG                      cl6  RAMP3  10008   414  0.028346   5.108912e-03\n"}
+,{"stream_name":"stdout","time":116.466566391,"data":"14932       GSE201586 Jung human DRG                      cl7   GCGR   8243   120  0.012711   4.291225e-03\n"}
+,{"stream_name":"stdout","time":116.466568311,"data":"14934       GSE201586 Jung human DRG                      cl7  RAMP1   8243   130  0.012056   4.291225e-03\n"}
+,{"stream_name":"stdout","time":116.466570221,"data":"14935       GSE201586 Jung human DRG                      cl7  RAMP2   8243   523  0.050242   4.291225e-03\n"}
+,{"stream_name":"stdout","time":116.466572131,"data":"14936       GSE201586 Jung human DRG                      cl7  RAMP3   8243    63  0.007377   4.291225e-03\n"}
+,{"stream_name":"stdout","time":116.466574031,"data":"15003       GSE201586 Jung human DRG                      cl8  GLP1R   7506    59  0.005985   5.915088e-03\n"}
+,{"stream_name":"stdout","time":116.466575921,"data":"15005       GSE201586 Jung human DRG                      cl8   GCGR   7506   676  0.087139   5.915088e-03\n"}
+,{"stream_name":"stdout","time":116.466577821,"data":"15008       GSE201586 Jung human DRG                      cl8  RAMP2   7506   189  0.022019   5.915088e-03\n"}
+,{"stream_name":"stdout","time":116.466579711,"data":"15079       GSE201586 Jung human DRG                      cl9  CALCR   5855    43  0.006517   6.195005e-03\n"}
+,{"stream_name":"stdout","time":116.466581631,"data":"15080       GSE201586 Jung human DRG                      cl9  RAMP1   5855    79  0.011720   6.195005e-03\n"}
+,{"stream_name":"stdout","time":116.466583541,"data":"15151       GSE201586 Jung human DRG                     cl10   GCGR   5812    39  0.006569   3.297865e-03\n"}
+,{"stream_name":"stdout","time":116.466585551,"data":"15152       GSE201586 Jung human DRG                     cl10  CALCR   5812    28  0.004201   3.297865e-03\n"}
+,{"stream_name":"stdout","time":116.466587481,"data":"15153       GSE201586 Jung human DRG                     cl10  RAMP1   5812    46  0.006255   3.297865e-03\n"}
+,{"stream_name":"stdout","time":116.466589391,"data":"15154       GSE201586 Jung human DRG                     cl10  RAMP2   5812   112  0.017525   3.297865e-03\n"}
+,{"stream_name":"stdout","time":116.466591321,"data":"15155       GSE201586 Jung human DRG                     cl10  RAMP3   5812   139  0.019061   3.297865e-03\n"}
+,{"stream_name":"stdout","time":116.466593251,"data":"15224       GSE201586 Jung human DRG                     cl11   GCGR   4090   105  0.021454   3.575191e-03\n"}
+,{"stream_name":"stdout","time":116.466595141,"data":"15226       GSE201586 Jung human DRG                     cl11  RAMP1   4090   101  0.010447   3.575191e-03\n"}
+,{"stream_name":"stdout","time":116.466597061,"data":"15227       GSE201586 Jung human DRG                     cl11  RAMP2   4090   123  0.021137   3.575191e-03\n"}
+,{"stream_name":"stdout","time":116.466598961,"data":"15228       GSE201586 Jung human DRG                     cl11  RAMP3   4090    39  0.008496   3.575191e-03\n"}
+,{"stream_name":"stdout","time":116.466600871,"data":"15298       GSE201586 Jung human DRG                     cl12  CALCR   3777   110  0.021176   4.203410e-03\n"}
+,{"stream_name":"stdout","time":116.466602781,"data":"15299       GSE201586 Jung human DRG                     cl12  RAMP1   3777    26  0.005005   4.203410e-03\n"}
+,{"stream_name":"stdout","time":116.466604711,"data":"15300       GSE201586 Jung human DRG                     cl12  RAMP2   3777    42  0.010968   4.203410e-03\n"}
+,{"stream_name":"stdout","time":116.466609221,"data":"15301       GSE201586 Jung human DRG                     cl12  RAMP3   3777    19  0.004892   4.203410e-03\n"}
+,{"stream_name":"stdout","time":116.466611171,"data":"15372       GSE201586 Jung human DRG                     cl13  RAMP1   3525   633  0.130442   4.340947e-03\n"}
+,{"stream_name":"stdout","time":116.466613071,"data":"15373       GSE201586 Jung human DRG                     cl13  RAMP2   3525    30  0.006342   4.340947e-03\n"}
+,{"stream_name":"stdout","time":116.466614991,"data":"15374       GSE201586 Jung human DRG                     cl13  RAMP3   3525    45  0.011591   4.340947e-03\n"}
+,{"stream_name":"stdout","time":116.466616891,"data":"15443       GSE201586 Jung human DRG                     cl14   GCGR   2117    53  0.018114   1.452027e-02\n"}
+,{"stream_name":"stdout","time":116.466618811,"data":"15445       GSE201586 Jung human DRG                     cl14  RAMP1   2117    66  0.020123   1.452027e-02\n"}
+,{"stream_name":"stdout","time":116.466620731,"data":"15446       GSE201586 Jung human DRG                     cl14  RAMP2   2117    75  0.029975   1.452027e-02\n"}
+,{"stream_name":"stdout","time":116.466622631,"data":"15447       GSE201586 Jung human DRG                     cl14  RAMP3   2117   275  0.091519   1.452027e-02\n"}
+,{"stream_name":"stdout","time":116.466624771,"data":"15518       GSE201586 Jung human DRG                     cl15  RAMP1   2111   106  0.027876   9.411017e-03\n"}
+,{"stream_name":"stdout","time":116.466626721,"data":"15519       GSE201586 Jung human DRG                     cl15  RAMP2   2111    75  0.024584   9.411017e-03\n"}
+,{"stream_name":"stdout","time":116.466628631,"data":"15520       GSE201586 Jung human DRG                     cl15  RAMP3   2111   301  0.124401   9.411017e-03\n"}
+,{"stream_name":"stdout","time":116.466630521,"data":"15591       GSE201586 Jung human DRG                     cl16  RAMP1   1791   249  0.110564   4.984489e-03\n"}
+,{"stream_name":"stdout","time":116.466632861,"data":"15592       GSE201586 Jung human DRG                     cl16  RAMP2   1791    69  0.033257   4.984489e-03\n"}
+,{"stream_name":"stdout","time":116.466634841,"data":"15593       GSE201586 Jung human DRG                     cl16  RAMP3   1791    32  0.016283   4.984489e-03\n"}
+,{"stream_name":"stdout","time":116.466636761,"data":"15665       GSE201586 Jung human DRG                     cl17  RAMP2   1515   293  0.179202   1.353533e-02\n"}
+,{"stream_name":"stdout","time":116.466638681,"data":"15738       GSE201586 Jung human DRG                     cl18  RAMP2   1010   156  0.144609   2.142857e-02\n"}
+,{"stream_name":"stdout","time":116.466640591,"data":"15811       GSE201586 Jung human DRG                     cl19  RAMP2    957   103  0.087555   1.733569e-02\n"}
+,{"stream_name":"stdout","time":116.466644221,"data":"15812       GSE201586 Jung human DRG                     cl19  RAMP3    957    34  0.030578   1.733569e-02\n"}
+,{"stream_name":"stdout","time":116.466646671,"data":"15954       GSE201586 Jung human DRG                     cl21   GCGR    887    66  0.070465   1.837767e-02\n"}
+,{"stream_name":"stdout","time":116.466648621,"data":"15956       GSE201586 Jung human DRG                     cl21  RAMP1    887    39  0.032561   1.837767e-02\n"}
+,{"stream_name":"stdout","time":116.466650561,"data":"15957       GSE201586 Jung human DRG                     cl21  RAMP2    887   128  0.135351   1.837767e-02\n"}
+,{"stream_name":"stdout","time":116.466652481,"data":"15958       GSE201586 Jung human DRG                     cl21  RAMP3    887    93  0.092709   1.837767e-02\n"}
+,{"stream_name":"stdout","time":116.466654411,"data":"16026       GSE201586 Jung human DRG                     cl22   GIPR    737    11  0.015287   6.324216e-03\n"}
+,{"stream_name":"stdout","time":116.466658761,"data":"16176       GSE201586 Jung human DRG                     cl24  RAMP2    617    43  0.063436   1.525330e-02\n"}
+,{"stream_name":"stdout","time":116.466660741,"data":"16177       GSE201586 Jung human DRG                     cl24  RAMP3    617   100  0.159605   1.525330e-02\n"}
+,{"stream_name":"stdout","time":116.466662631,"data":"16456       GSE201653 Jung mouse DRG                      cl0  RAMP2   6261  1962  0.307992   2.187689e-03\n"}
+,{"stream_name":"stdout","time":116.466664531,"data":"16525       GSE201653 Jung mouse DRG                      cl1  RAMP2   4178   687  0.163055   3.566098e-03\n"}
+,{"stream_name":"stdout","time":116.466666681,"data":"16594       GSE201653 Jung mouse DRG                      cl2  RAMP2   3835   572  0.145553   2.629120e-03\n"}
+,{"stream_name":"stdout","time":116.466668611,"data":"16663       GSE201653 Jung mouse DRG                      cl3  RAMP2   3461   690  0.136816   5.268103e-03\n"}
+,{"stream_name":"stdout","time":116.466670521,"data":"16732       GSE201653 Jung mouse DRG                      cl4  RAMP2   3261  1086  0.319612   4.193820e-03\n"}
+,{"stream_name":"stdout","time":116.466672451,"data":"16800       GSE201653 Jung mouse DRG                      cl5  RAMP1   2660    16  0.005572   1.987699e-03\n"}
+,{"stream_name":"stdout","time":116.466674361,"data":"16801       GSE201653 Jung mouse DRG                      cl5  RAMP2   2660   497  0.177723   1.987699e-03\n"}
+,{"stream_name":"stdout","time":116.466676251,"data":"16802       GSE201653 Jung mouse DRG                      cl5  RAMP3   2660    10  0.003763   1.987699e-03\n"}
+,{"stream_name":"stdout","time":116.466678171,"data":"16870       GSE201653 Jung mouse DRG                      cl6  RAMP2   2358   142  0.037405   1.462365e-03\n"}
+,{"stream_name":"stdout","time":116.466680071,"data":"16939       GSE201653 Jung mouse DRG                      cl7  RAMP2   2127   814  0.362577   5.049973e-03\n"}
+,{"stream_name":"stdout","time":116.466681981,"data":"16940       GSE201653 Jung mouse DRG                      cl7  RAMP3   2127    27  0.011065   5.049973e-03\n"}
+,{"stream_name":"stdout","time":116.466683901,"data":"17008       GSE201653 Jung mouse DRG                      cl8  RAMP2   2038   256  0.101694   1.613700e-03\n"}
+,{"stream_name":"stdout","time":116.466685791,"data":"17077       GSE201653 Jung mouse DRG                      cl9  RAMP2   1805    77  0.022360   2.035930e-03\n"}
+,{"stream_name":"stdout","time":116.466687721,"data":"17078       GSE201653 Jung mouse DRG                      cl9  RAMP3   1805    23  0.007704   2.035930e-03\n"}
+,{"stream_name":"stdout","time":116.466689611,"data":"17146       GSE201653 Jung mouse DRG                     cl11  RAMP2   1354    69  0.035860   3.384092e-03\n"}
+,{"stream_name":"stdout","time":116.466691541,"data":"17147       GSE201653 Jung mouse DRG                     cl11  RAMP3   1354    24  0.016671   3.384092e-03\n"}
+,{"stream_name":"stdout","time":116.466693461,"data":"17216       GSE201653 Jung mouse DRG                     cl12  RAMP3   1299    12  0.009354   1.320116e-03\n"}
+,{"stream_name":"stdout","time":116.466695361,"data":"17284       GSE201653 Jung mouse DRG                     cl13  RAMP2   1150    33  0.022481   6.785675e-03\n"}
+,{"stream_name":"stdout","time":116.466697261,"data":"17285       GSE201653 Jung mouse DRG                     cl13  RAMP3   1150    15  0.008452   6.785675e-03\n"}
+,{"stream_name":"stdout","time":116.466699161,"data":"17352       GSE201653 Jung mouse DRG                     cl15  RAMP1    822    99  0.113148   9.374238e-02\n"}
+,{"stream_name":"stdout","time":116.466701061,"data":"17353       GSE201653 Jung mouse DRG                     cl15  RAMP2    822   278  0.321090   9.374238e-02\n"}
+,{"stream_name":"stdout","time":116.466705621,"data":"17491       GSE201653 Jung mouse DRG                     cl19  RAMP2    518    15  0.023099   9.921314e-03\n"}
+,{"stream_name":"stdout","time":116.466707611,"data":"17560       GSE201653 Jung mouse DRG                     cl20  RAMP2    499   102  0.192627   3.763951e-03\n"}
+,{"stream_name":"stdout","time":116.466709531,"data":"17629       GSE201653 Jung mouse DRG                     cl21  RAMP2    460   166  0.355288   3.651561e-03\n"}
+,{"stream_name":"stdout","time":116.466712551,"data":"17697       GSE201653 Jung mouse DRG                     cl22  RAMP1    459    35  0.055988   7.791834e-03\n"}
+,{"stream_name":"stdout","time":116.466714471,"data":"17698       GSE201653 Jung mouse DRG                     cl22  RAMP2    459    12  0.018978   7.791834e-03\n"}
+,{"stream_name":"stdout","time":116.466716421,"data":"17766       GSE201653 Jung mouse DRG                     cl23  RAMP1    442    26  0.051067   3.887115e-03\n"}
+,{"stream_name":"stdout","time":116.466718331,"data":"17767       GSE201653 Jung mouse DRG                     cl23  RAMP2    442    24  0.028327   3.887115e-03\n"}
+,{"stream_name":"stdout","time":116.466720281,"data":"17835       GSE201653 Jung mouse DRG                     cl25  RAMP1    267    21  0.063298   3.557157e-03\n"}
+,{"stream_name":"stdout","time":116.466722481,"data":"17836       GSE201653 Jung mouse DRG                     cl25  RAMP2    267    32  0.079615   3.557157e-03\n"}
+,{"stream_name":"stdout","time":116.466724711,"data":"18125            GSE168243 human DRG                      cl0  RAMP3    184    19  0.100020   3.564289e-03\n"}
+,{"stream_name":"stdout","time":116.466726611,"data":"18198            GSE168243 human DRG                      cl1  RAMP3    177    18  0.104052   1.462549e-02\n"}
+,{"stream_name":"stdout","time":116.466728551,"data":"18271            GSE168243 human DRG                      cl2  RAMP3    160    14  0.076873   4.187292e-03\n"}
+,{"stream_name":"stdout","time":116.466730441,"data":"18340            GSE168243 human DRG                      cl3   GCGR    151    17  0.059368   1.581942e-02\n"}
+,{"stream_name":"stdout","time":116.466732361,"data":"18344            GSE168243 human DRG                      cl3  RAMP3    151    24  0.125026   1.581942e-02\n"}
+,{"stream_name":"stdout","time":116.466734251,"data":"18415            GSE168243 human DRG                      cl4  RAMP1    147    14  0.088686   3.270239e-03\n"}
+,{"stream_name":"stdout","time":116.466736171,"data":"18417            GSE168243 human DRG                      cl4  RAMP3    147    41  0.264198   3.270239e-03\n"}
+,{"stream_name":"stdout","time":116.466738091,"data":"18490            GSE168243 human DRG                      cl5  RAMP3    127    27  0.134786   3.424899e-02\n"}
+,{"stream_name":"stdout","time":116.466740021,"data":"18563            GSE168243 human DRG                      cl6  RAMP3    125    80  0.783202   1.290728e-02\n"}
+,{"stream_name":"stdout","time":116.466741971,"data":"18632            GSE168243 human DRG                      cl7   GCGR    124    11  0.085930   2.271140e-02\n"}
+,{"stream_name":"stdout","time":116.466744251,"data":"18636            GSE168243 human DRG                      cl7  RAMP3    124    23  0.135934   2.271140e-02\n"}
+,{"stream_name":"stdout","time":116.466746191,"data":"18709            GSE168243 human DRG                      cl8  RAMP3    121    18  0.097156   3.596581e-02\n"}
+,{"stream_name":"stdout","time":116.466748111,"data":"18855            GSE168243 human DRG                     cl10  RAMP3     93    15  0.118852   2.932633e-02\n"}
+,{"stream_name":"stdout","time":116.466750041,"data":"19279         GSE185173 mouse nodose                     NG14  RAMP1    741    76  0.101847   1.170281e-02\n"}
+,{"stream_name":"stdout","time":116.466754391,"data":"19280         GSE185173 mouse nodose                     NG14  RAMP2    741    48  0.064638   1.170281e-02\n"}
+,{"stream_name":"stdout","time":116.466756341,"data":"19348         GSE185173 mouse nodose                     NG16  RAMP1    674    22  0.033043   1.666767e-02\n"}
+,{"stream_name":"stdout","time":116.466758231,"data":"19349         GSE185173 mouse nodose                     NG16  RAMP2    674    48  0.072204   1.666767e-02\n"}
+,{"stream_name":"stdout","time":116.466760161,"data":"19418         GSE185173 mouse nodose              Endothelial  RAMP2    543   316  0.578880   1.323805e-02\n"}
+,{"stream_name":"stdout","time":116.466762061,"data":"19419         GSE185173 mouse nodose              Endothelial  RAMP3    543    22  0.040530   1.323805e-02\n"}
+,{"stream_name":"stdout","time":116.466763961,"data":"19486         GSE185173 mouse nodose                     NG12  RAMP1    382    10  0.019223   1.827533e-02\n"}
+,{"stream_name":"stdout","time":116.466765891,"data":"19487         GSE185173 mouse nodose                     NG12  RAMP2    382    21  0.056752   1.827533e-02\n"}
+,{"stream_name":"stdout","time":116.466767791,"data":"19556         GSE185173 mouse nodose           Satellite glia  RAMP2    337    40  0.117474   5.775418e-03\n"}
+,{"stream_name":"stdout","time":116.466769711,"data":"19624         GSE185173 mouse nodose                      NG8  RAMP1    309    53  0.164797   8.048196e-03\n"}
+,{"stream_name":"stdout","time":116.466772391,"data":"19625         GSE185173 mouse nodose                      NG8  RAMP2    309    11  0.029078   8.048196e-03\n"}
+,{"stream_name":"stdout","time":116.466774291,"data":"19693         GSE185173 mouse nodose                     NG11  RAMP1    295    35  0.118360   5.536997e-03\n"}
+,{"stream_name":"stdout","time":116.466776211,"data":"19694         GSE185173 mouse nodose                     NG11  RAMP2    295    19  0.064497   5.536997e-03\n"}
+,{"stream_name":"stdout","time":116.466778091,"data":"19763         GSE185173 mouse nodose                     NG17  RAMP2    263    11  0.040003   2.710677e-03\n"}
+,{"stream_name":"stdout","time":116.466780021,"data":"19832         GSE185173 mouse nodose                     NG18  RAMP2    261    15  0.057899   1.067184e-02\n"}
+,{"stream_name":"stdout","time":116.466781921,"data":"19900         GSE185173 mouse nodose                     NG13  RAMP1    252    70  0.250840   2.786660e-03\n"}
+,{"stream_name":"stdout","time":116.466784051,"data":"19969         GSE185173 mouse nodose                     NG15  RAMP1    224    11  0.042026   7.932145e-03\n"}
+,{"stream_name":"stdout","time":116.466785961,"data":"19970         GSE185173 mouse nodose                     NG15  RAMP2    224    13  0.040490   7.932145e-03\n"}
+,{"stream_name":"stdout","time":116.466787851,"data":"20314         GSE185173 mouse nodose                     NG10  RAMP1     92    11  0.104834   3.670851e-03\n"}
+,{"stream_name":"stdout","time":116.466789761,"data":"20521         GSE185173 mouse nodose              Sympathetic  RAMP1     84    42  0.504982   1.051420e-02\n"}
+,{"stream_name":"stdout","time":116.466791661,"data":"20590         GSE185173 mouse nodose                      NG6  RAMP1     77    13  0.154633   1.094323e-02\n"}
+,{"stream_name":"stdout","time":116.466793591,"data":"20591         GSE185173 mouse nodose                      NG6  RAMP2     77    16  0.207307   1.094323e-02\n"}
+,{"stream_name":"stdout","time":116.466795511,"data":"20797         GSE185173 mouse nodose                      NG9  RAMP1     53    13  0.246300   0.000000e+00\n"}
+,{"stream_name":"stdout","time":116.466797421,"data":"21155          GSE202491 human islet                    alpha   GIPR  14217  1217  0.083911   2.107166e-02\n"}
+,{"stream_name":"stdout","time":116.466801581,"data":"21158          GSE202491 human islet                    alpha  RAMP1  14217   456  0.021471   2.107166e-02\n"}
+,{"stream_name":"stdout","time":116.466803551,"data":"21159          GSE202491 human islet                    alpha  RAMP2  14217  3201  0.217356   2.107166e-02\n"}
+,{"stream_name":"stdout","time":116.466805461,"data":"21227          GSE202491 human islet                     beta  GLP1R  10585   922  0.083643   2.977014e-02\n"}
+,{"stream_name":"stdout","time":116.466807401,"data":"21228          GSE202491 human islet                     beta   GIPR  10585  1249  0.107877   2.977014e-02\n"}
+,{"stream_name":"stdout","time":116.466809311,"data":"21229          GSE202491 human islet                     beta   GCGR  10585  1731  0.163925   2.977014e-02\n"}
+,{"stream_name":"stdout","time":116.466811241,"data":"21231          GSE202491 human islet                     beta  RAMP1  10585   352  0.032830   2.977014e-02\n"}
+,{"stream_name":"stdout","time":116.466813141,"data":"21232          GSE202491 human islet                     beta  RAMP2  10585   458  0.042799   2.977014e-02\n"}
+,{"stream_name":"stdout","time":116.466815511,"data":"21300          GSE202491 human islet                    delta  GLP1R   1614    71  0.039856   1.361278e-02\n"}
+,{"stream_name":"stdout","time":116.466817431,"data":"21301          GSE202491 human islet                    delta   GIPR   1614   179  0.109757   1.361278e-02\n"}
+,{"stream_name":"stdout","time":116.466819361,"data":"21302          GSE202491 human islet                    delta   GCGR   1614   161  0.094424   1.361278e-02\n"}
+,{"stream_name":"stdout","time":116.466821341,"data":"21304          GSE202491 human islet                    delta  RAMP1   1614    92  0.055649   1.361278e-02\n"}
+,{"stream_name":"stdout","time":116.466823291,"data":"21305          GSE202491 human islet                    delta  RAMP2   1614    92  0.048785   1.361278e-02\n"}
+,{"stream_name":"stdout","time":116.466825391,"data":"21374          GSE202491 human islet                    gamma   GIPR    695    68  0.096103   1.981739e-02\n"}
+,{"stream_name":"stdout","time":116.466827331,"data":"21375          GSE202491 human islet                    gamma   GCGR    695    44  0.022775   1.981739e-02\n"}
+,{"stream_name":"stdout","time":116.466829271,"data":"21377          GSE202491 human islet                    gamma  RAMP1    695    38  0.034262   1.981739e-02\n"}
+,{"stream_name":"stdout","time":116.466831201,"data":"21378          GSE202491 human islet                    gamma  RAMP2    695    62  0.084857   1.981739e-02\n"}
+,{"stream_name":"stdout","time":116.466833111,"data":"21817            GSE310000 human DRG                      cl0  RAMP3   1809    30  0.015922   3.894796e-03\n"}
+,{"stream_name":"stdout","time":116.466835041,"data":"21890            GSE310000 human DRG                      cl1  RAMP3   1571   107  0.064792   5.929747e-03\n"}
+,{"stream_name":"stdout","time":116.466836951,"data":"21963            GSE310000 human DRG                      cl2  RAMP3   1433    40  0.026908   2.244329e-03\n"}
+,{"stream_name":"stdout","time":116.466838881,"data":"22036            GSE310000 human DRG                      cl3  RAMP3   1091   253  0.198679   5.373777e-03\n"}
+,{"stream_name":"stdout","time":116.466840821,"data":"22105            GSE310000 human DRG                      cl4   GCGR    976    14  0.010828   5.150980e-03\n"}
+,{"stream_name":"stdout","time":116.466842751,"data":"22109            GSE310000 human DRG                      cl4  RAMP3    976   298  0.294661   5.150980e-03\n"}
+,{"stream_name":"stdout","time":116.466844641,"data":"22180            GSE310000 human DRG                      cl5  RAMP1    816    14  0.012168   5.474228e-03\n"}
+,{"stream_name":"stdout","time":116.466848811,"data":"22182            GSE310000 human DRG                      cl5  RAMP3    816    88  0.103931   5.474228e-03\n"}
+,{"stream_name":"stdout","time":116.466850771,"data":"22255            GSE310000 human DRG                      cl6  RAMP3    784    45  0.042863   5.779340e-03\n"}
+,{"stream_name":"stdout","time":116.466852691,"data":"22328            GSE310000 human DRG                      cl7  RAMP3    734    23  0.025886   3.243290e-03\n"}
+,{"stream_name":"stdout","time":116.466854591,"data":"22397            GSE310000 human DRG                      cl8   GCGR    643    10  0.013589   4.272441e-03\n"}
+,{"stream_name":"stdout","time":116.466856481,"data":"22401            GSE310000 human DRG                      cl8  RAMP3    643    19  0.025597   4.272441e-03\n"}
+,{"stream_name":"stdout","time":116.466858381,"data":"22474            GSE310000 human DRG                      cl9  RAMP3    435    31  0.056886   4.175217e-03\n"}
+,{"stream_name":"stdout","time":116.466860271,"data":"22543            GSE310000 human DRG                     cl10   GCGR    350    53  0.158236   2.690624e-02\n"}
+,{"stream_name":"stdout","time":116.466862171,"data":"22547            GSE310000 human DRG                     cl10  RAMP3    350    38  0.111140   2.690624e-02\n"}
+,{"stream_name":"stdout","time":116.466864351,"data":"22620            GSE310000 human DRG                     cl11  RAMP3    248    76  0.118972   1.624319e-02\n"}
+,{"stream_name":"stdout","time":116.466866321,"data":"22691            GSE310000 human DRG                     cl12  RAMP1    244    20  0.070322   3.079597e-03\n"}
+,{"stream_name":"stdout","time":116.466868231,"data":"22766            GSE310000 human DRG                     cl13  RAMP3    243    27  0.090548   4.381972e-03\n"}
+,{"stream_name":"stdout","time":116.466870151,"data":"22985            GSE310000 human DRG                     cl16  RAMP3     58    26  0.472320   3.179048e-02\n"}
+,{"stream_name":"stderr","time":119.164119603,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":119.164155723,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":119.512257588,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":119.512283198,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":121.539807426,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":122.679323723,"data":"[NbConvertApp] Writing 320170 bytes to __results__.html\n"}
+]

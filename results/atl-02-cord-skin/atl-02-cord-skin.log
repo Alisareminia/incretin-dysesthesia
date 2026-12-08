@@ -1,0 +1,51 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+cord id examples: counts ['ACATGCAAGAAGGGAT.1_2', 'ATTCGTTTCAGTGTCA.1_2', 'CATGCGGTCTGCTTTA.1_2'] meta ['ACATGCAAGAAGGGAT-1_2', 'ATTCGTTTCAGTGTCA-1_2', 'CATGCGGTCTGCTTTA-1_2']
+cord barcodes matched 55289 of 55289
+SAVED panel_GSE190442_human_spinal_cord.csv.gz: 55289 cells; compartments {'non-neuronal': 52136, 'other neuron': 2051, 'dorsal-horn neuron': 1102}; targets missing []; null genes found 50/50; median total 3931
+skin (16062, 32738)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796576610.147528       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796576625.133081       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/kaggle/src/script.py:158: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:163: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=det.groupby(A.obs.cl.values).mean()
+skin cluster labels:
+     keratinocyte  fibroblast  endothelial  immune  melanocyte  smooth muscle/pericyte                   label
+0           0.32        0.87         0.00    0.03        0.01                    0.05              fibroblast
+1           0.36        0.34         0.00    0.31        0.01                    0.03            keratinocyte
+2           0.41        0.95         0.00    0.03        0.01                    0.03              fibroblast
+3           0.86        0.95         0.04    0.10        0.05                    0.17              fibroblast
+4           0.33        0.30         0.01    0.31        0.01                    0.05            keratinocyte
+5           0.89        0.47         0.02    0.04        0.05                    0.04            keratinocyte
+6           0.88        0.44         0.01    0.04        0.02                    0.04            keratinocyte
+7           0.34        0.45         0.00    0.03        0.01                    0.64  smooth muscle/pericyte
+8           0.39        0.34         0.29    0.04        0.01                    0.05            keratinocyte
+9           0.31        0.75         0.01    0.03        0.00                    0.04              fibroblast
+10          0.97        0.80         0.05    0.18        0.12                    0.24            keratinocyte
+11          0.42        0.99         0.01    0.04        0.01                    0.08              fibroblast
+12          0.84        0.71         0.31    0.12        0.06                    0.18            keratinocyte
+13          0.86        0.74         0.02    0.36        0.08                    0.17            keratinocyte
+14          0.59        0.50         0.28    0.07        0.04                    0.11            keratinocyte
+15          0.12        0.16         0.00    0.01        0.01                    0.04              unassigned
+16          0.79        0.72         0.05    0.10        0.06                    0.74            keratinocyte
+17          0.63        0.51         0.01    0.21        0.05                    0.09            keratinocyte
+18          0.73        0.67         0.33    0.10        0.05                    0.81  smooth muscle/pericyte
+19          0.45        0.89         0.01    0.28        0.01                    0.08              fibroblast
+20          0.53        0.40         0.02    0.04        0.95                    0.07              melanocyte
+SAVED panel_GSE130973_human_skin.csv.gz: 16062 cells; compartments {'keratinocyte': 8335, 'fibroblast': 6264, 'smooth muscle/pericyte': 1105, 'unassigned': 276, 'melanocyte': 82}; targets missing []; null genes found 50/50; median total 2756
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 343062 bytes to __results__.html

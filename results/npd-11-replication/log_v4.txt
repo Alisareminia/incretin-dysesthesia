@@ -1,0 +1,191 @@
+CV incretin drug rows: 8378 {'Suspect': 5953, 'Concomitant': 2425}
+            dys          nau          vom        
+            sum    mean  sum    mean  sum    mean
+drug                                             
+dulaglutide   0  0.0000   22  0.1705   19  0.1473
+liraglutide   3  0.0020  431  0.2804  214  0.1392
+semaglutide  22  0.0113  465  0.2394  313  0.1612
+tirzepatide   4  0.1333    3  0.1000    3  0.1000
+years: drug  dulaglutide  liraglutide  semaglutide  tirzepatide
+year                                                    
+2010          NaN         13.0          NaN          NaN
+2011          NaN         48.0          NaN          NaN
+2012          NaN         60.0          NaN          NaN
+2013          NaN         50.0          NaN          NaN
+2014          NaN         61.0          NaN          NaN
+2015          NaN         40.0          NaN          NaN
+2016         13.0         84.0          NaN          NaN
+2017         17.0        127.0          NaN          NaN
+2018         25.0        351.0         51.0          NaN
+2019         24.0         96.0        112.0          NaN
+2020         20.0         66.0        150.0          NaN
+2021         12.0         63.0        254.0          NaN
+2022          7.0         47.0        228.0          NaN
+2023          6.0        192.0        532.0          3.0
+2024          5.0        239.0        615.0         27.0
+CV sensory PTs by drug:
+drug                    liraglutide  semaglutide  tirzepatide
+pt                                                           
+Allodynia                         0            4            2
+Burning sensation                 2            8            2
+Dysaesthesia                      0            2            0
+Hyperaesthesia                    2            2            3
+Pain of skin                      0            4            1
+Sensitive skin                    0            4            0
+Skin burning sensation            0            5            0
+{'db': 'Canada Vigilance (to 2024-11)', 'outcome': 'dys', 'n': 1438, 'ev_sema': 22, 'n_sema': 1417, 'ev_tirz': 4, 'n_tirz': 21, 'OR': np.float64(13.100971958537778), 'lo': np.float64(3.5399681502391154), 'hi': np.float64(48.48503121328923), 'p': np.float64(0.00011651281348925758), 'logOR': np.float64(2.5726864227629975), 'se': np.float64(0.6676493563592016)}
+{'db': 'Canada Vigilance (to 2024-11)', 'outcome': 'nau', 'n': 1438, 'ev_sema': 375, 'n_sema': 1417, 'ev_tirz': 3, 'n_tirz': 21, 'OR': np.float64(0.3872067089554485), 'lo': np.float64(0.11190338935283996), 'hi': np.float64(1.339807813929314), 'p': np.float64(0.13411114171118135), 'logOR': np.float64(-0.948796596882074), 'se': np.float64(0.6333395857829519)}
+{'db': 'Canada Vigilance (to 2024-11)', 'outcome': 'vom', 'n': 1438, 'ev_sema': 254, 'n_sema': 1417, 'ev_tirz': 3, 'n_tirz': 21, 'OR': np.float64(0.761907239931044), 'lo': np.float64(0.21848976136711457), 'hi': np.float64(2.6568871631653237), 'p': np.float64(0.6696042293439936), 'logOR': np.float64(-0.2719304630794355), 'se': np.float64(0.6373003131941867)}
+demo (1067224, 11) ['識別番号', '報告回数', '性別', '年齢', '体重', '身長', '報告年度・四半期', '状況', '報告の種類', '報告者の資格', 'E2B']
+drug (5078060, 16) ['識別番号', '報告回数', '医薬品連番', '医薬品の関与', '医薬品（一般名）', '医薬品（販売名）', '経路', '投与開始日', '投与終了日', '投与量', '投与単位', '分割投与回数', '使用理由', '医薬品の処置', '再投与による再発の有無', 'リスク区分等']
+reac (1774130, 6) ['識別番号', '報告回数', '有害事象連番', '有害事象', '転帰', '有害事象の発現日']
+involvement: {'併用薬': 2942378, '被疑薬': 2116045, '相互作用': 19637}
+single-incretin suspect reports: {'tirzepatide': 1109, 'dulaglutide': 888, 'semaglutide': 780, 'liraglutide': 495}
+top 25 PTs per drug:
+drug         有害事象            
+dulaglutide  低血糖                 78
+             嘔吐                  75
+             食欲減退                61
+             悪心                  52
+             急性膵炎                51
+             脱水                  38
+             死亡                  37
+             下痢                  35
+             イレウス                24
+             胆嚢炎                 21
+             高血糖                 17
+             腸閉塞                 16
+             膵炎                  15
+             便秘                  12
+             麻痺性イレウス             12
+             低血糖昏睡               11
+             体重減少                11
+             胆石症                 11
+             誤嚥性肺炎               11
+             正常血糖糖尿病性ケトアシドーシス    10
+             糖尿病性ケトアシドーシス        10
+             急性腎障害                9
+             肝機能異常                9
+             膵癌                   9
+             血中ブドウ糖増加             9
+liraglutide  低血糖                 47
+             急性膵炎                33
+             高血糖                 29
+             食欲減退                18
+             膵癌                  15
+             嘔吐                  14
+             コントロール不良の糖尿病        13
+             糖尿病性ケトアシドーシス        13
+             悪心                  11
+             急性胆嚢炎               10
+             死亡                   9
+             膵炎                   9
+             麻痺性イレウス              9
+             胆石症                  8
+             肝機能異常                7
+             下痢                   6
+             低血糖性意識消失             6
+             意識消失                 6
+             胃癌                   6
+             胆嚢炎                  6
+             脱水                   6
+             腸閉塞                  6
+             自殺企図                 6
+             便秘                   5
+             心不全                  5
+semaglutide  嘔吐                  69
+             急性膵炎                59
+             食欲減退                51
+             悪心                  41
+             脱水                  31
+             下痢                  26
+             急性胆嚢炎               25
+             糖尿病性ケトアシドーシス        25
+             胆石症                 24
+             正常血糖糖尿病性ケトアシドーシス    22
+             低血糖                 21
+             虚血性大腸炎              21
+             ケトアシドーシス            19
+             胆管炎                 19
+             膵炎                  19
+             乳酸アシドーシス            16
+             コントロール不良の糖尿病        15
+             胆嚢炎                 15
+             急性腎障害               12
+             腸閉塞                 12
+             死亡                  11
+             イレウス                10
+             便秘                  10
+             尿路感染                10
+             胆管結石                10
+tirzepatide  嘔吐                  86
+             膵炎                  78
+             低血糖                 75
+             急性膵炎                64
+             悪心                  53
+             脱水                  53
+             食欲減退                53
+             胆嚢炎                 46
+             胆石症                 40
+             急性腎障害               27
+             麻痺性イレウス             27
+             体重減少                25
+             糖尿病性ケトアシドーシス        25
+             イレウス                24
+             ケトアシドーシス            23
+             下痢                  20
+             腸閉塞                 20
+             死亡                  17
+             急性胆嚢炎               16
+             正常血糖糖尿病性ケトアシドーシス    16
+             浮動性めまい              15
+             腹痛                  15
+             胆管炎                 14
+             転倒                  14
+             自殺念慮                13
+sensory terms present:
+drug  tirzepatide
+有害事象             
+皮膚疼痛            1
+            dys         nau         vom        
+            sum    mean sum    mean sum    mean
+drug                                           
+dulaglutide   0  0.0000  52  0.0586  75  0.0845
+liraglutide   0  0.0000  11  0.0222  13  0.0263
+semaglutide   0  0.0000  40  0.0513  66  0.0846
+tirzepatide   1  0.0009  53  0.0478  86  0.0775
+drug  dulaglutide  liraglutide  semaglutide  tirzepatide
+year                                                    
+2010          NaN         54.0          NaN          NaN
+2011          NaN         75.0          NaN          NaN
+2012          NaN         56.0          NaN          NaN
+2013          NaN         40.0          NaN          NaN
+2014          1.0         30.0          NaN          NaN
+2015         21.0         18.0          NaN          NaN
+2016        117.0         40.0          NaN          NaN
+2017        114.0         30.0          NaN          NaN
+2018        106.0         18.0          NaN          NaN
+2019        175.0         13.0          NaN          NaN
+2020         88.0         21.0         22.0          NaN
+2021         90.0         24.0         71.0          NaN
+2022         81.0         23.0        114.0          NaN
+2023         35.0         19.0        152.0        144.0
+2024         20.0         20.0        168.0        260.0
+2025         27.0         13.0        193.0        480.0
+2026         13.0          1.0         60.0        225.0
+{'db': 'JADER (Japan, 2026-11 release)', 'outcome': 'dys', 'n': 1889, 'ev_sema': 0, 'n_sema': 780, 'ev_tirz': 1, 'n_tirz': 1109, 'OR': np.float64(24652282.72264775), 'lo': np.float64(0.0), 'hi': np.float64(inf), 'p': np.float64(0.9969420198428794), 'logOR': np.float64(17.020380059546607), 'se': np.float64(4440.926534528278)}
+{'db': 'JADER (Japan, 2026-11 release)', 'outcome': 'nau', 'n': 1889, 'ev_sema': 40, 'n_sema': 780, 'ev_tirz': 53, 'n_tirz': 1109, 'OR': np.float64(1.246498867239765), 'lo': np.float64(0.7299093109817237), 'hi': np.float64(2.128702021817231), 'p': np.float64(0.4196979500117557), 'logOR': np.float64(0.220338715228367), 'se': np.float64(0.2730528231838495)}
+{'db': 'JADER (Japan, 2026-11 release)', 'outcome': 'vom', 'n': 1889, 'ev_sema': 66, 'n_sema': 780, 'ev_tirz': 86, 'n_tirz': 1109, 'OR': np.float64(1.2485475452596708), 'lo': np.float64(0.8344842249396361), 'hi': np.float64(1.868065238604976), 'p': np.float64(0.28023231531405357), 'logOR': np.float64(0.22198091191861738), 'se': np.float64(0.20557640587435616)}
+                               db outcome     n  ev_sema  n_sema  ev_tirz  n_tirz            OR      lo       hi       p    logOR         se
+0   Canada Vigilance (to 2024-11)     dys  1438       22    1417        4      21  1.310100e+01  3.5400  48.4850  0.0001   2.5727     0.6676
+1   Canada Vigilance (to 2024-11)     nau  1438      375    1417        3      21  3.872000e-01  0.1119   1.3398  0.1341  -0.9488     0.6333
+2   Canada Vigilance (to 2024-11)     vom  1438      254    1417        3      21  7.619000e-01  0.2185   2.6569  0.6696  -0.2719     0.6373
+3  JADER (Japan, 2026-11 release)     dys  1889        0     780        1    1109  2.465228e+07  0.0000      inf  0.9969  17.0204  4440.9265
+4  JADER (Japan, 2026-11 release)     nau  1889       40     780       53    1109  1.246500e+00  0.7299   2.1287  0.4197   0.2203     0.2731
+5  JADER (Japan, 2026-11 release)     vom  1889       66     780       86    1109  1.248500e+00  0.8345   1.8681  0.2802   0.2220     0.2056
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 322133 bytes to __results__.html

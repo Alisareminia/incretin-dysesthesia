@@ -1,0 +1,2 @@
+{"id":"alisaremi/npd-15-figdata","title":"npd-15-figdata","code_file":"npd-15-figdata.py","language":"python","kernel_type":"script","is_private":true,"enable_gpu":false,"enable_tpu":false,"enable_internet":true,"dataset_sources":[],"competition_sources":[],
+"kernel_sources":["alisaremi/npd-03-arms","alisaremi/npd-04-faers","alisaremi/npd-06-model","alisaremi/npd-07-drg","alisaremi/npd-08-faers-sens","alisaremi/npd-10-discover","alisaremi/npd-11-replication","alisaremi/npd-13-dosecontrast","alisaremi/npd-14-dechal"],"model_sources":[]}

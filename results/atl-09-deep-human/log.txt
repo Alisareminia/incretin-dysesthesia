@@ -1,0 +1,37 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+GSE201586 (145035, 58302) raw files 18
+GSE201586 Jung human DRG scrublet removed 961
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796662948.426712       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796662964.467893       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+GSE201586 Jung human DRG res 0.5 {'non-neuronal': 123515, 'other neuron': 16981, 'nociceptor': 3578}
+GSE201586 Jung human DRG res 1.0 {'non-neuronal': 106018, 'other neuron': 33828, 'nociceptor': 4228}
+GSE201586 Jung human DRG res 2.0 {'non-neuronal': 115090, 'other neuron': 26841, 'nociceptor': 2143}
+WARNING: adata.X seems to be already log-transformed.
+GSE201586 Jung human DRG DONE
+GSE310000 (11670, 36601)
+GSE310000 human DRG scrublet removed 1
+GSE310000 human DRG res 0.5 {'other neuron': 7315, 'non-neuronal': 2856, 'nociceptor': 1497}
+GSE310000 human DRG res 1.0 {'other neuron': 7458, 'non-neuronal': 2823, 'nociceptor': 1387}
+GSE310000 human DRG res 2.0 {'other neuron': 8684, 'non-neuronal': 1633, 'nociceptor': 1351}
+WARNING: adata.X seems to be already log-transformed.
+GSE310000 human DRG DONE
+GSE168243 (1837, 58188)
+GSE168243 human DRG scrublet removed 29
+GSE168243 human DRG res 0.5 {'other neuron': 883, 'nociceptor': 746, 'non-neuronal': 179}
+GSE168243 human DRG res 1.0 {'other neuron': 816, 'nociceptor': 813, 'non-neuronal': 179}
+GSE168243 human DRG res 2.0 {'nociceptor': 891, 'other neuron': 673, 'non-neuronal': 244}
+WARNING: adata.X seems to be already log-transformed.
+GSE168243 human DRG DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 405998 bytes to __results__.html

@@ -1,0 +1,1247 @@
+drug,nct,thr,type,term,group,affected,atrisk
+semaglutide,NCT02970942,5,seriousEvents,Diabetic neuropathy,Semaglutide 0.1 mg,0,80
+semaglutide,NCT02970942,5,seriousEvents,Diabetic neuropathy,Semaglutide 0.2 mg,1,78
+semaglutide,NCT02970942,5,seriousEvents,Diabetic neuropathy,Semaglutide 0.4 mg,0,81
+semaglutide,NCT02970942,5,seriousEvents,Diabetic neuropathy,Placebo,0,80
+semaglutide,NCT04916470,5,seriousEvents,Diabetic neuropathy,Semaglutide 2.4 mg,1,310
+semaglutide,NCT04916470,5,seriousEvents,Diabetic neuropathy,Placebo,0,306
+semaglutide,NCT04916470,5,seriousEvents,Peroneal nerve palsy,Semaglutide 2.4 mg,0,310
+semaglutide,NCT04916470,5,seriousEvents,Peroneal nerve palsy,Placebo,1,306
+semaglutide,NCT02692716,5,seriousEvents,Diabetic neuropathy,Oral Semaglutide,0,1591
+semaglutide,NCT02692716,5,seriousEvents,Diabetic neuropathy,Placebo,1,1591
+semaglutide,NCT02692716,5,seriousEvents,Hypoaesthesia,Oral Semaglutide,1,1591
+semaglutide,NCT02692716,5,seriousEvents,Hypoaesthesia,Placebo,1,1591
+semaglutide,NCT01720446,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Semaglutide 0.5 mg,1,826
+semaglutide,NCT01720446,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Semaglutide 1.0 mg,0,822
+semaglutide,NCT01720446,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Placebo 0.5 mg,0,824
+semaglutide,NCT01720446,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Placebo 1.0 mg,0,825
+semaglutide,NCT01720446,5,seriousEvents,Diabetic mononeuropathy,Semaglutide 0.5 mg,1,826
+semaglutide,NCT01720446,5,seriousEvents,Diabetic mononeuropathy,Semaglutide 1.0 mg,0,822
+semaglutide,NCT01720446,5,seriousEvents,Diabetic mononeuropathy,Placebo 0.5 mg,0,824
+semaglutide,NCT01720446,5,seriousEvents,Diabetic mononeuropathy,Placebo 1.0 mg,0,825
+semaglutide,NCT01720446,5,seriousEvents,Hypoaesthesia,Semaglutide 0.5 mg,0,826
+semaglutide,NCT01720446,5,seriousEvents,Hypoaesthesia,Semaglutide 1.0 mg,1,822
+semaglutide,NCT01720446,5,seriousEvents,Hypoaesthesia,Placebo 0.5 mg,0,824
+semaglutide,NCT01720446,5,seriousEvents,Hypoaesthesia,Placebo 1.0 mg,0,825
+semaglutide,NCT01720446,5,seriousEvents,Neuralgia,Semaglutide 0.5 mg,0,826
+semaglutide,NCT01720446,5,seriousEvents,Neuralgia,Semaglutide 1.0 mg,1,822
+semaglutide,NCT01720446,5,seriousEvents,Neuralgia,Placebo 0.5 mg,0,824
+semaglutide,NCT01720446,5,seriousEvents,Neuralgia,Placebo 1.0 mg,0,825
+semaglutide,NCT01720446,5,seriousEvents,Optic ischaemic neuropathy,Semaglutide 0.5 mg,0,826
+semaglutide,NCT01720446,5,seriousEvents,Optic ischaemic neuropathy,Semaglutide 1.0 mg,2,822
+semaglutide,NCT01720446,5,seriousEvents,Optic ischaemic neuropathy,Placebo 0.5 mg,0,824
+semaglutide,NCT01720446,5,seriousEvents,Optic ischaemic neuropathy,Placebo 1.0 mg,0,825
+semaglutide,NCT03819153,5,seriousEvents,Autonomic neuropathy,Semaglutide,0,1767
+semaglutide,NCT03819153,5,seriousEvents,Autonomic neuropathy,Placebo,1,1766
+semaglutide,NCT03819153,5,seriousEvents,Carpal tunnel syndrome,Semaglutide,2,1767
+semaglutide,NCT03819153,5,seriousEvents,Carpal tunnel syndrome,Placebo,0,1766
+semaglutide,NCT03819153,5,seriousEvents,Diabetic autonomic neuropathy,Semaglutide,1,1767
+semaglutide,NCT03819153,5,seriousEvents,Diabetic autonomic neuropathy,Placebo,1,1766
+semaglutide,NCT03819153,5,seriousEvents,Diabetic neuropathy,Semaglutide,1,1767
+semaglutide,NCT03819153,5,seriousEvents,Diabetic neuropathy,Placebo,3,1766
+semaglutide,NCT03819153,5,seriousEvents,Hypoaesthesia,Semaglutide,0,1767
+semaglutide,NCT03819153,5,seriousEvents,Hypoaesthesia,Placebo,1,1766
+semaglutide,NCT03819153,5,seriousEvents,Hypoaesthesia oral,Semaglutide,0,1767
+semaglutide,NCT03819153,5,seriousEvents,Hypoaesthesia oral,Placebo,1,1766
+semaglutide,NCT03819153,5,seriousEvents,Neuropathic arthropathy,Semaglutide,0,1767
+semaglutide,NCT03819153,5,seriousEvents,Neuropathic arthropathy,Placebo,2,1766
+semaglutide,NCT03819153,5,seriousEvents,Neuropathy peripheral,Semaglutide,2,1767
+semaglutide,NCT03819153,5,seriousEvents,Neuropathy peripheral,Placebo,0,1766
+semaglutide,NCT03819153,5,seriousEvents,Post herpetic neuralgia,Semaglutide,1,1767
+semaglutide,NCT03819153,5,seriousEvents,Post herpetic neuralgia,Placebo,0,1766
+semaglutide,NCT03021187,5,seriousEvents,Carpal tunnel syndrome,Oral Semaglutide 3 mg,0,184
+semaglutide,NCT03021187,5,seriousEvents,Carpal tunnel syndrome,Oral Semaglutide 7 mg,0,181
+semaglutide,NCT03021187,5,seriousEvents,Carpal tunnel syndrome,Oral Semaglutide 14 mg,0,181
+semaglutide,NCT03021187,5,seriousEvents,Carpal tunnel syndrome,Placebo,1,184
+semaglutide,NCT03021187,5,seriousEvents,Mononeuropathy,Oral Semaglutide 3 mg,0,184
+semaglutide,NCT03021187,5,seriousEvents,Mononeuropathy,Oral Semaglutide 7 mg,0,181
+semaglutide,NCT03021187,5,seriousEvents,Mononeuropathy,Oral Semaglutide 14 mg,0,181
+semaglutide,NCT03021187,5,seriousEvents,Mononeuropathy,Placebo,1,184
+semaglutide,NCT05649137,5,seriousEvents,Paraesthesia,Semaglutide 7.2 mg,0,307
+semaglutide,NCT05649137,5,seriousEvents,Paraesthesia,Semaglutide 2.4 mg,0,103
+semaglutide,NCT05649137,5,seriousEvents,Paraesthesia,Placebo,1,102
+semaglutide,NCT05649137,5,otherEvents,Sensitive skin,Semaglutide 7.2 mg,18,307
+semaglutide,NCT05649137,5,otherEvents,Sensitive skin,Semaglutide 2.4 mg,2,103
+semaglutide,NCT05649137,5,otherEvents,Sensitive skin,Placebo,0,102
+semaglutide,NCT03989232,5,seriousEvents,Optic ischaemic neuropathy,Semaglutide 1.0 mg,0,480
+semaglutide,NCT03989232,5,seriousEvents,Optic ischaemic neuropathy,Semaglutide 2.0 mg,1,479
+semaglutide,NCT03548935,5,seriousEvents,Optic ischaemic neuropathy,Sema 2.4 mg,2,1306
+semaglutide,NCT03548935,5,seriousEvents,Optic ischaemic neuropathy,Placebo,0,655
+semaglutide,NCT03548935,5,seriousEvents,Peroneal nerve palsy,Sema 2.4 mg,0,1306
+semaglutide,NCT03548935,5,seriousEvents,Peroneal nerve palsy,Placebo,1,655
+semaglutide,NCT05352815,5,seriousEvents,Neuralgia,Icodec,0,644
+semaglutide,NCT05352815,5,seriousEvents,Neuralgia,IcoSema,1,644
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia teeth,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia teeth,10/30 mg/kg Bimagrumab,1,56
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia teeth,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia teeth,Placebo + 1.0 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia teeth,Placebo + 2.4 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia teeth,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia teeth,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia teeth,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia teeth,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia oral,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia oral,10/30 mg/kg Bimagrumab,1,56
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia oral,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia oral,Placebo + 1.0 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia oral,Placebo + 2.4 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia oral,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia oral,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia oral,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia oral,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia oral,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia oral,10/30 mg/kg Bimagrumab,0,56
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia oral,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia oral,Placebo + 1.0 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia oral,Placebo + 2.4 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia oral,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia oral,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia oral,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,1,56
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia oral,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Allodynia,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Allodynia,10/30 mg/kg Bimagrumab,0,56
+semaglutide,NCT05616013,0,otherEvents,Allodynia,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Allodynia,Placebo + 1.0 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Allodynia,Placebo + 2.4 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Allodynia,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Allodynia,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Allodynia,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Allodynia,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Burning sensation,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Burning sensation,10/30 mg/kg Bimagrumab,1,56
+semaglutide,NCT05616013,0,otherEvents,Burning sensation,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Burning sensation,Placebo + 1.0 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Burning sensation,Placebo + 2.4 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Burning sensation,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Burning sensation,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Burning sensation,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Burning sensation,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Carpal tunnel syndrome,Placebo/30 mg/kg Bimagrumab,1,55
+semaglutide,NCT05616013,0,otherEvents,Carpal tunnel syndrome,10/30 mg/kg Bimagrumab,0,56
+semaglutide,NCT05616013,0,otherEvents,Carpal tunnel syndrome,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Carpal tunnel syndrome,Placebo + 1.0 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Carpal tunnel syndrome,Placebo + 2.4 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Carpal tunnel syndrome,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,1,56
+semaglutide,NCT05616013,0,otherEvents,Carpal tunnel syndrome,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Carpal tunnel syndrome,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,1,56
+semaglutide,NCT05616013,0,otherEvents,Carpal tunnel syndrome,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Dysaesthesia,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Dysaesthesia,10/30 mg/kg Bimagrumab,0,56
+semaglutide,NCT05616013,0,otherEvents,Dysaesthesia,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Dysaesthesia,Placebo + 1.0 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Dysaesthesia,Placebo + 2.4 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Dysaesthesia,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Dysaesthesia,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Dysaesthesia,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Dysaesthesia,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia,10/30 mg/kg Bimagrumab,0,56
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia,Placebo + 1.0 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia,Placebo + 2.4 mg Semaglutide,1,56
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Hyperaesthesia,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,2,55
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia,10/30 mg/kg Bimagrumab,1,56
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia,30 mg/kg Bimagrumab,1,57
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia,Placebo + 1.0 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia,Placebo + 2.4 mg Semaglutide,2,56
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,2,56
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,2,55
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Hypoaesthesia,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Neuropathy peripheral,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Neuropathy peripheral,10/30 mg/kg Bimagrumab,0,56
+semaglutide,NCT05616013,0,otherEvents,Neuropathy peripheral,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Neuropathy peripheral,Placebo + 1.0 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Neuropathy peripheral,Placebo + 2.4 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Neuropathy peripheral,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Neuropathy peripheral,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Neuropathy peripheral,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Neuropathy peripheral,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia,10/30 mg/kg Bimagrumab,2,56
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia,30 mg/kg Bimagrumab,4,57
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia,Placebo + 1.0 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia,Placebo + 2.4 mg Semaglutide,3,56
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,2,56
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,3,56
+semaglutide,NCT05616013,0,otherEvents,Paraesthesia,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Pain of skin,Placebo/30 mg/kg Bimagrumab,1,55
+semaglutide,NCT05616013,0,otherEvents,Pain of skin,10/30 mg/kg Bimagrumab,0,56
+semaglutide,NCT05616013,0,otherEvents,Pain of skin,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Pain of skin,Placebo + 1.0 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Pain of skin,Placebo + 2.4 mg Semaglutide,2,56
+semaglutide,NCT05616013,0,otherEvents,Pain of skin,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Pain of skin,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Pain of skin,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Pain of skin,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Sensitive skin,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Sensitive skin,10/30 mg/kg Bimagrumab,0,56
+semaglutide,NCT05616013,0,otherEvents,Sensitive skin,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Sensitive skin,Placebo + 1.0 mg Semaglutide,2,55
+semaglutide,NCT05616013,0,otherEvents,Sensitive skin,Placebo + 2.4 mg Semaglutide,2,56
+semaglutide,NCT05616013,0,otherEvents,Sensitive skin,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,1,56
+semaglutide,NCT05616013,0,otherEvents,Sensitive skin,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Sensitive skin,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,1,56
+semaglutide,NCT05616013,0,otherEvents,Sensitive skin,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Skin burning sensation,Placebo/30 mg/kg Bimagrumab,0,55
+semaglutide,NCT05616013,0,otherEvents,Skin burning sensation,10/30 mg/kg Bimagrumab,0,56
+semaglutide,NCT05616013,0,otherEvents,Skin burning sensation,30 mg/kg Bimagrumab,0,57
+semaglutide,NCT05616013,0,otherEvents,Skin burning sensation,Placebo + 1.0 mg Semaglutide,1,55
+semaglutide,NCT05616013,0,otherEvents,Skin burning sensation,Placebo + 2.4 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Skin burning sensation,10 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Skin burning sensation,10 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT05616013,0,otherEvents,Skin burning sensation,30 mg/kg Bimagrumab + 1.0 mg Semaglutide,0,56
+semaglutide,NCT05616013,0,otherEvents,Skin burning sensation,30 mg/kg Bimagrumab + 2.4 mg Semaglutide,0,55
+semaglutide,NCT03574597,5,seriousEvents,Carpal tunnel syndrome,Semaglutide,2,8803
+semaglutide,NCT03574597,5,seriousEvents,Carpal tunnel syndrome,Placebo,2,8801
+semaglutide,NCT03574597,5,seriousEvents,Demyelinating polyneuropathy,Semaglutide,0,8803
+semaglutide,NCT03574597,5,seriousEvents,Demyelinating polyneuropathy,Placebo,1,8801
+semaglutide,NCT03574597,5,seriousEvents,Hemiparaesthesia,Semaglutide,1,8803
+semaglutide,NCT03574597,5,seriousEvents,Hemiparaesthesia,Placebo,0,8801
+semaglutide,NCT03574597,5,seriousEvents,Hypoaesthesia,Semaglutide,3,8803
+semaglutide,NCT03574597,5,seriousEvents,Hypoaesthesia,Placebo,7,8801
+semaglutide,NCT03574597,5,seriousEvents,Intercostal neuralgia,Semaglutide,0,8803
+semaglutide,NCT03574597,5,seriousEvents,Intercostal neuralgia,Placebo,1,8801
+semaglutide,NCT03574597,5,seriousEvents,Neuralgia,Semaglutide,0,8803
+semaglutide,NCT03574597,5,seriousEvents,Neuralgia,Placebo,1,8801
+semaglutide,NCT03574597,5,seriousEvents,Neuralgic amyotrophy,Semaglutide,1,8803
+semaglutide,NCT03574597,5,seriousEvents,Neuralgic amyotrophy,Placebo,0,8801
+semaglutide,NCT03574597,5,seriousEvents,Neuropathy peripheral,Semaglutide,2,8803
+semaglutide,NCT03574597,5,seriousEvents,Neuropathy peripheral,Placebo,2,8801
+semaglutide,NCT03574597,5,seriousEvents,Occipital neuralgia,Semaglutide,0,8803
+semaglutide,NCT03574597,5,seriousEvents,Occipital neuralgia,Placebo,1,8801
+semaglutide,NCT03574597,5,seriousEvents,Optic ischaemic neuropathy,Semaglutide,2,8803
+semaglutide,NCT03574597,5,seriousEvents,Optic ischaemic neuropathy,Placebo,1,8801
+semaglutide,NCT03574597,5,seriousEvents,Paraesthesia,Semaglutide,0,8803
+semaglutide,NCT03574597,5,seriousEvents,Paraesthesia,Placebo,3,8801
+semaglutide,NCT03574597,5,seriousEvents,Polyneuropathy,Semaglutide,1,8803
+semaglutide,NCT03574597,5,seriousEvents,Polyneuropathy,Placebo,0,8801
+semaglutide,NCT03574597,5,seriousEvents,Trigeminal neuralgia,Semaglutide,1,8803
+semaglutide,NCT03574597,5,seriousEvents,Trigeminal neuralgia,Placebo,0,8801
+semaglutide,NCT03574597,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Semaglutide,0,8803
+semaglutide,NCT03574597,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Placebo,1,8801
+semaglutide,NCT03574597,5,seriousEvents,Peroneal nerve palsy,Semaglutide,0,8803
+semaglutide,NCT03574597,5,seriousEvents,Peroneal nerve palsy,Placebo,1,8801
+semaglutide,NCT03574597,5,seriousEvents,Polyneuropathy alcoholic,Semaglutide,0,8803
+semaglutide,NCT03574597,5,seriousEvents,Polyneuropathy alcoholic,Placebo,1,8801
+semaglutide,NCT02863419,5,seriousEvents,Carpal tunnel syndrome,Oral Semaglutide 14 mg,1,285
+semaglutide,NCT02863419,5,seriousEvents,Carpal tunnel syndrome,Liraglutide 1.8 mg,0,284
+semaglutide,NCT02863419,5,seriousEvents,Carpal tunnel syndrome,Placebo,0,142
+semaglutide,NCT02863419,5,seriousEvents,Diabetic neuropathy,Oral Semaglutide 14 mg,1,285
+semaglutide,NCT02863419,5,seriousEvents,Diabetic neuropathy,Liraglutide 1.8 mg,0,284
+semaglutide,NCT02863419,5,seriousEvents,Diabetic neuropathy,Placebo,0,142
+semaglutide,NCT02863419,5,seriousEvents,Trigeminal neuralgia,Oral Semaglutide 14 mg,0,285
+semaglutide,NCT02863419,5,seriousEvents,Trigeminal neuralgia,Liraglutide 1.8 mg,1,284
+semaglutide,NCT02863419,5,seriousEvents,Trigeminal neuralgia,Placebo,0,142
+semaglutide,NCT05132088,5,seriousEvents,Carpal tunnel syndrome,Oral Semaglutide 50 mg,0,134
+semaglutide,NCT05132088,5,seriousEvents,Carpal tunnel syndrome,Oral Semaglutide Placebo,1,66
+semaglutide,NCT05132088,5,otherEvents,Hyperaesthesia,Oral Semaglutide 50 mg,10,134
+semaglutide,NCT05132088,5,otherEvents,Hyperaesthesia,Oral Semaglutide Placebo,0,66
+semaglutide,NCT03914326,5,seriousEvents,Carpal tunnel syndrome,Oral Semaglutide,3,4825
+semaglutide,NCT03914326,5,seriousEvents,Carpal tunnel syndrome,Placebo,3,4825
+semaglutide,NCT03914326,5,seriousEvents,Demyelinating polyneuropathy,Oral Semaglutide,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Demyelinating polyneuropathy,Placebo,2,4825
+semaglutide,NCT03914326,5,seriousEvents,Diabetic neuropathy,Oral Semaglutide,5,4825
+semaglutide,NCT03914326,5,seriousEvents,Diabetic neuropathy,Placebo,3,4825
+semaglutide,NCT03914326,5,seriousEvents,Hemihyperaesthesia,Oral Semaglutide,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Hemihyperaesthesia,Placebo,1,4825
+semaglutide,NCT03914326,5,seriousEvents,Hemiparaesthesia,Oral Semaglutide,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Hemiparaesthesia,Placebo,1,4825
+semaglutide,NCT03914326,5,seriousEvents,Hypoaesthesia,Oral Semaglutide,1,4825
+semaglutide,NCT03914326,5,seriousEvents,Hypoaesthesia,Placebo,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Intercostal neuralgia,Oral Semaglutide,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Intercostal neuralgia,Placebo,1,4825
+semaglutide,NCT03914326,5,seriousEvents,Ischaemic neuropathy,Oral Semaglutide,1,4825
+semaglutide,NCT03914326,5,seriousEvents,Ischaemic neuropathy,Placebo,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Neuralgia,Oral Semaglutide,1,4825
+semaglutide,NCT03914326,5,seriousEvents,Neuralgia,Placebo,1,4825
+semaglutide,NCT03914326,5,seriousEvents,Neuropathic arthropathy,Oral Semaglutide,2,4825
+semaglutide,NCT03914326,5,seriousEvents,Neuropathic arthropathy,Placebo,3,4825
+semaglutide,NCT03914326,5,seriousEvents,Neuropathy peripheral,Oral Semaglutide,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Neuropathy peripheral,Placebo,2,4825
+semaglutide,NCT03914326,5,seriousEvents,Occipital neuralgia,Oral Semaglutide,1,4825
+semaglutide,NCT03914326,5,seriousEvents,Occipital neuralgia,Placebo,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Paraesthesia,Oral Semaglutide,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Paraesthesia,Placebo,4,4825
+semaglutide,NCT03914326,5,seriousEvents,Peripheral sensorimotor neuropathy,Oral Semaglutide,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Peripheral sensorimotor neuropathy,Placebo,2,4825
+semaglutide,NCT03914326,5,seriousEvents,Polyneuropathy,Oral Semaglutide,1,4825
+semaglutide,NCT03914326,5,seriousEvents,Polyneuropathy,Placebo,0,4825
+semaglutide,NCT03914326,5,seriousEvents,Trigeminal neuralgia,Oral Semaglutide,2,4825
+semaglutide,NCT03914326,5,seriousEvents,Trigeminal neuralgia,Placebo,0,4825
+semaglutide,NCT05646706,5,seriousEvents,Optic ischaemic neuropathy,Semaglutide 7.2 mg,1,1004
+semaglutide,NCT05646706,5,seriousEvents,Optic ischaemic neuropathy,Semaglutide 2.4 mg,0,201
+semaglutide,NCT05646706,5,seriousEvents,Optic ischaemic neuropathy,Placebo,0,201
+semaglutide,NCT05646706,5,otherEvents,Hyperaesthesia,Semaglutide 7.2 mg,55,1004
+semaglutide,NCT05646706,5,otherEvents,Hyperaesthesia,Semaglutide 2.4 mg,1,201
+semaglutide,NCT05646706,5,otherEvents,Hyperaesthesia,Placebo,1,201
+semaglutide,NCT05646706,5,otherEvents,Sensitive skin,Semaglutide 7.2 mg,71,1004
+semaglutide,NCT05646706,5,otherEvents,Sensitive skin,Semaglutide 2.4 mg,0,201
+semaglutide,NCT05646706,5,otherEvents,Sensitive skin,Placebo,0,201
+semaglutide,NCT04560998,5,seriousEvents,Diabetic neuropathy,Semaglutide,1,396
+semaglutide,NCT04560998,5,seriousEvents,Diabetic neuropathy,Placebo,0,395
+semaglutide,NCT04560998,5,seriousEvents,Polyneuropathy,Semaglutide,0,396
+semaglutide,NCT04560998,5,seriousEvents,Polyneuropathy,Placebo,1,395
+semaglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.05 mg,0,103
+semaglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.1 mg,0,102
+semaglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.2 mg,0,103
+semaglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.3 mg,0,103
+semaglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.4 mg,0,102
+semaglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.3 mg (Fast Escalation),0,102
+semaglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.4 mg (Fast Escalation),0,103
+semaglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Liraglutide 3.0 mg,0,103
+semaglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Placebo Pool,1,136
+semaglutide,NCT04017832,5,seriousEvents,Neuralgia,Oral Semaglutide 3 mg,0,361
+semaglutide,NCT04017832,5,seriousEvents,Neuralgia,Oral Semaglutide 7 mg,0,358
+semaglutide,NCT04017832,5,seriousEvents,Neuralgia,Oral Semaglutide 14 mg,0,361
+semaglutide,NCT04017832,5,seriousEvents,Neuralgia,Sitagliptin 100 mg,1,358
+semaglutide,NCT03689374,5,seriousEvents,Optic ischaemic neuropathy,Semaglutide,1,874
+semaglutide,NCT03689374,5,seriousEvents,Optic ischaemic neuropathy,Insulin Aspart,0,864
+semaglutide,NCT03811574,5,seriousEvents,Carpal tunnel syndrome,Semaglutide 1.7 mg,0,100
+semaglutide,NCT03811574,5,seriousEvents,Carpal tunnel syndrome,Semaglutide 2.4 mg,1,199
+semaglutide,NCT03811574,5,seriousEvents,Carpal tunnel syndrome,Placebo,0,101
+semaglutide,NCT05486065,5,otherEvents,Hyperaesthesia,Semaglutide 2.0 mg,0,60
+semaglutide,NCT05486065,5,otherEvents,Hyperaesthesia,Semaglutide 8.0 mg,0,60
+semaglutide,NCT05486065,5,otherEvents,Hyperaesthesia,Semaglutide 16.0 mg,5,62
+semaglutide,NCT05486065,5,otherEvents,Hyperaesthesia,Placebo,0,59
+semaglutide,NCT05486065,5,otherEvents,Paraesthesia,Semaglutide 2.0 mg,0,60
+semaglutide,NCT05486065,5,otherEvents,Paraesthesia,Semaglutide 8.0 mg,0,60
+semaglutide,NCT05486065,5,otherEvents,Paraesthesia,Semaglutide 16.0 mg,5,62
+semaglutide,NCT05486065,5,otherEvents,Paraesthesia,Placebo,0,59
+semaglutide,NCT04969939,5,otherEvents,Hypoaesthesia,Part 1: NNC0165-1875 1.0 mg + Semaglutide 2.4 mg,1,8
+semaglutide,NCT04969939,5,otherEvents,Hypoaesthesia,Part 1: NNC0165-1875 2.0 mg + Semaglutide 2.4 mg,0,8
+semaglutide,NCT04969939,5,otherEvents,Hypoaesthesia,Part 1: Placebo + Semaglutide 2.4 mg,0,8
+semaglutide,NCT04969939,5,otherEvents,Hypoaesthesia,Part 2a (Run-in Period): Semaglutide 2.4 mg,0,96
+semaglutide,NCT04969939,5,otherEvents,Hypoaesthesia,Part 2b : NNC0165-1875 1.0 mg + Semaglutide 2.4 mg,0,47
+semaglutide,NCT04969939,5,otherEvents,Hypoaesthesia,Part 2b : NNC0165-1875 2.0 mg + Semaglutide 2.4 mg,0,8
+semaglutide,NCT04969939,5,otherEvents,Hypoaesthesia,Part 2b: Placebo + Semaglutide 2.4 mg,0,28
+semaglutide,NCT04515849,0,otherEvents,Neuropathy peripheral,Cotadutide 100 ug,0,52
+semaglutide,NCT04515849,0,otherEvents,Neuropathy peripheral,Cotadutide 300 ug,0,49
+semaglutide,NCT04515849,0,otherEvents,Neuropathy peripheral,Cotadutide 600 ug,0,51
+semaglutide,NCT04515849,0,otherEvents,Neuropathy peripheral,Placebo ug,1,51
+semaglutide,NCT04515849,0,otherEvents,Neuropathy peripheral,Semaglutide 1 mg,0,45
+semaglutide,NCT04515849,0,otherEvents,Polyneuropathy,Cotadutide 100 ug,0,52
+semaglutide,NCT04515849,0,otherEvents,Polyneuropathy,Cotadutide 300 ug,1,49
+semaglutide,NCT04515849,0,otherEvents,Polyneuropathy,Cotadutide 600 ug,0,51
+semaglutide,NCT04515849,0,otherEvents,Polyneuropathy,Placebo ug,0,51
+semaglutide,NCT04515849,0,otherEvents,Polyneuropathy,Semaglutide 1 mg,0,45
+semaglutide,NCT04515849,0,otherEvents,Neuralgia,Cotadutide 100 ug,0,52
+semaglutide,NCT04515849,0,otherEvents,Neuralgia,Cotadutide 300 ug,0,49
+semaglutide,NCT04515849,0,otherEvents,Neuralgia,Cotadutide 600 ug,1,51
+semaglutide,NCT04515849,0,otherEvents,Neuralgia,Placebo ug,0,51
+semaglutide,NCT04515849,0,otherEvents,Neuralgia,Semaglutide 1 mg,0,45
+semaglutide,NCT02648204,5,seriousEvents,Carpal tunnel syndrome,Semaglutide 0.5 mg,0,301
+semaglutide,NCT02648204,5,seriousEvents,Carpal tunnel syndrome,Semaglutide 1.0 mg,0,300
+semaglutide,NCT02648204,5,seriousEvents,Carpal tunnel syndrome,Dulaglutide 0.75 mg,2,299
+semaglutide,NCT02648204,5,seriousEvents,Carpal tunnel syndrome,Dulaglutide 1.5 mg,0,299
+semaglutide,NCT02648204,5,seriousEvents,Diabetic neuropathy,Semaglutide 0.5 mg,0,301
+semaglutide,NCT02648204,5,seriousEvents,Diabetic neuropathy,Semaglutide 1.0 mg,0,300
+semaglutide,NCT02648204,5,seriousEvents,Diabetic neuropathy,Dulaglutide 0.75 mg,1,299
+semaglutide,NCT02648204,5,seriousEvents,Diabetic neuropathy,Dulaglutide 1.5 mg,0,299
+semaglutide,NCT02648204,5,seriousEvents,Paraesthesia,Semaglutide 0.5 mg,0,301
+semaglutide,NCT02648204,5,seriousEvents,Paraesthesia,Semaglutide 1.0 mg,0,300
+semaglutide,NCT02648204,5,seriousEvents,Paraesthesia,Dulaglutide 0.75 mg,1,299
+semaglutide,NCT02648204,5,seriousEvents,Paraesthesia,Dulaglutide 1.5 mg,0,299
+semaglutide,NCT02607865,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Oral Semaglutide 3 mg,0,466
+semaglutide,NCT02607865,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Oral Semaglutide 7 mg,0,464
+semaglutide,NCT02607865,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Oral Semaglutide 14 mg,1,465
+semaglutide,NCT02607865,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Sitagliptin 100 mg,0,466
+semaglutide,NCT02607865,5,seriousEvents,Neuropathy peripheral,Oral Semaglutide 3 mg,0,466
+semaglutide,NCT02607865,5,seriousEvents,Neuropathy peripheral,Oral Semaglutide 7 mg,0,464
+semaglutide,NCT02607865,5,seriousEvents,Neuropathy peripheral,Oral Semaglutide 14 mg,0,465
+semaglutide,NCT02607865,5,seriousEvents,Neuropathy peripheral,Sitagliptin 100 mg,1,466
+semaglutide,NCT05064735,5,seriousEvents,Carpal tunnel syndrome,Semaglutide 2.4 mg,0,269
+semaglutide,NCT05064735,5,seriousEvents,Carpal tunnel syndrome,Placebo,1,135
+semaglutide,NCT05259033,5,seriousEvents,Optic ischaemic neuropathy,IcoSema,0,341
+semaglutide,NCT05259033,5,seriousEvents,Optic ischaemic neuropathy,Semaglutide,1,340
+semaglutide,NCT03548987,5,seriousEvents,Hemiparaesthesia,Semaglutide: Run-in Period,1,902
+semaglutide,NCT03548987,5,seriousEvents,Hemiparaesthesia,Semaglutide 2.4: Treatment Period,0,535
+semaglutide,NCT03548987,5,seriousEvents,Hemiparaesthesia,Placebo: Treatment Period,0,268
+semaglutide,NCT03548987,5,seriousEvents,Paraesthesia,Semaglutide: Run-in Period,0,902
+semaglutide,NCT03548987,5,seriousEvents,Paraesthesia,Semaglutide 2.4: Treatment Period,1,535
+semaglutide,NCT03548987,5,seriousEvents,Paraesthesia,Placebo: Treatment Period,0,268
+semaglutide,NCT03552757,5,seriousEvents,Hyperaesthesia,Semaglutide 1.0 mg,0,402
+semaglutide,NCT03552757,5,seriousEvents,Hyperaesthesia,Semaglutide 2.4 mg,1,403
+semaglutide,NCT03552757,5,seriousEvents,Hyperaesthesia,Placebo,0,402
+semaglutide,NCT03552757,5,seriousEvents,Neuropathic arthropathy,Semaglutide 1.0 mg,0,402
+semaglutide,NCT03552757,5,seriousEvents,Neuropathic arthropathy,Semaglutide 2.4 mg,0,403
+semaglutide,NCT03552757,5,seriousEvents,Neuropathic arthropathy,Placebo,1,402
+semaglutide,NCT05564117,5,seriousEvents,Trigeminal neuralgia,Oral Semaglutide 25 mg,1,204
+semaglutide,NCT05564117,5,seriousEvents,Trigeminal neuralgia,Placebo,0,102
+tirzepatide,NCT03882970,5,seriousEvents,Diabetic neuropathy,5 mg Tirzepatide,1,358
+tirzepatide,NCT03882970,5,seriousEvents,Diabetic neuropathy,10 mg Tirzepatide,0,360
+tirzepatide,NCT03882970,5,seriousEvents,Diabetic neuropathy,15 mg Tirzepatide,0,359
+tirzepatide,NCT03882970,5,seriousEvents,Diabetic neuropathy,Insulin Degludec,1,360
+tirzepatide,NCT04255433,5,seriousEvents,Optic ischaemic neuropathy,Tirzepatide (MTD),1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Optic ischaemic neuropathy,1.5 mg Dulaglutide,1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Neuropathic arthropathy,Tirzepatide (MTD),0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Neuropathic arthropathy,1.5 mg Dulaglutide,1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Burning sensation,Tirzepatide (MTD),1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Burning sensation,1.5 mg Dulaglutide,0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Carpal tunnel syndrome,Tirzepatide (MTD),4,6647
+tirzepatide,NCT04255433,5,seriousEvents,Carpal tunnel syndrome,1.5 mg Dulaglutide,3,6647
+tirzepatide,NCT04255433,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Tirzepatide (MTD),1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,1.5 mg Dulaglutide,0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Diabetic neuropathy,Tirzepatide (MTD),5,6647
+tirzepatide,NCT04255433,5,seriousEvents,Diabetic neuropathy,1.5 mg Dulaglutide,6,6647
+tirzepatide,NCT04255433,5,seriousEvents,Hemiparaesthesia,Tirzepatide (MTD),1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Hemiparaesthesia,1.5 mg Dulaglutide,0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Hypoaesthesia,Tirzepatide (MTD),2,6647
+tirzepatide,NCT04255433,5,seriousEvents,Hypoaesthesia,1.5 mg Dulaglutide,1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Ischaemic neuropathy,Tirzepatide (MTD),1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Ischaemic neuropathy,1.5 mg Dulaglutide,1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Lumbosacral radiculoplexus neuropathy,Tirzepatide (MTD),1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Lumbosacral radiculoplexus neuropathy,1.5 mg Dulaglutide,0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Neuralgia,Tirzepatide (MTD),1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Neuralgia,1.5 mg Dulaglutide,1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Neuralgic amyotrophy,Tirzepatide (MTD),0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Neuralgic amyotrophy,1.5 mg Dulaglutide,1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Neuropathy peripheral,Tirzepatide (MTD),1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Neuropathy peripheral,1.5 mg Dulaglutide,1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Paraesthesia,Tirzepatide (MTD),1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Paraesthesia,1.5 mg Dulaglutide,0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Polyneuropathy,Tirzepatide (MTD),0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Polyneuropathy,1.5 mg Dulaglutide,2,6647
+tirzepatide,NCT04255433,5,seriousEvents,Trigeminal neuralgia,Tirzepatide (MTD),0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Trigeminal neuralgia,1.5 mg Dulaglutide,1,6647
+tirzepatide,NCT04255433,5,seriousEvents,Palmar-plantar erythrodysaesthesia syndrome,Tirzepatide (MTD),0,6647
+tirzepatide,NCT04255433,5,seriousEvents,Palmar-plantar erythrodysaesthesia syndrome,1.5 mg Dulaglutide,1,6647
+tirzepatide,NCT03861039,0,otherEvents,Dysaesthesia,5 mg Tirzepatide,0,148
+tirzepatide,NCT03861039,0,otherEvents,Dysaesthesia,10 mg Tirzepatide,0,147
+tirzepatide,NCT03861039,0,otherEvents,Dysaesthesia,15 mg Tirzepatide,1,148
+tirzepatide,NCT03861039,0,otherEvents,Hypoaesthesia,5 mg Tirzepatide,3,148
+tirzepatide,NCT03861039,0,otherEvents,Hypoaesthesia,10 mg Tirzepatide,0,147
+tirzepatide,NCT03861039,0,otherEvents,Hypoaesthesia,15 mg Tirzepatide,0,148
+tirzepatide,NCT03861039,0,otherEvents,Intercostal neuralgia,5 mg Tirzepatide,0,148
+tirzepatide,NCT03861039,0,otherEvents,Intercostal neuralgia,10 mg Tirzepatide,0,147
+tirzepatide,NCT03861039,0,otherEvents,Intercostal neuralgia,15 mg Tirzepatide,1,148
+tirzepatide,NCT03861039,0,otherEvents,Trigeminal neuralgia,5 mg Tirzepatide,1,148
+tirzepatide,NCT03861039,0,otherEvents,Trigeminal neuralgia,10 mg Tirzepatide,0,147
+tirzepatide,NCT03861039,0,otherEvents,Trigeminal neuralgia,15 mg Tirzepatide,0,148
+tirzepatide,NCT03861039,0,otherEvents,Pain of skin,5 mg Tirzepatide,0,148
+tirzepatide,NCT03861039,0,otherEvents,Pain of skin,10 mg Tirzepatide,1,147
+tirzepatide,NCT03861039,0,otherEvents,Pain of skin,15 mg Tirzepatide,0,148
+tirzepatide,NCT04844918,0,otherEvents,Hypoaesthesia oral,10 mg Tirzepatide,1,73
+tirzepatide,NCT04844918,0,otherEvents,Hypoaesthesia oral,15 mg Tirzepatide,0,77
+tirzepatide,NCT04844918,0,otherEvents,Hypoaesthesia oral,Placebo,0,75
+tirzepatide,NCT04844918,0,otherEvents,Dysaesthesia,10 mg Tirzepatide,1,73
+tirzepatide,NCT04844918,0,otherEvents,Dysaesthesia,15 mg Tirzepatide,1,77
+tirzepatide,NCT04844918,0,otherEvents,Dysaesthesia,Placebo,0,75
+tirzepatide,NCT04844918,0,otherEvents,Hypoaesthesia,10 mg Tirzepatide,1,73
+tirzepatide,NCT04844918,0,otherEvents,Hypoaesthesia,15 mg Tirzepatide,1,77
+tirzepatide,NCT04844918,0,otherEvents,Hypoaesthesia,Placebo,0,75
+tirzepatide,NCT04844918,0,otherEvents,Intercostal neuralgia,10 mg Tirzepatide,0,73
+tirzepatide,NCT04844918,0,otherEvents,Intercostal neuralgia,15 mg Tirzepatide,1,77
+tirzepatide,NCT04844918,0,otherEvents,Intercostal neuralgia,Placebo,0,75
+tirzepatide,NCT04844918,0,otherEvents,Paraesthesia,10 mg Tirzepatide,1,73
+tirzepatide,NCT04844918,0,otherEvents,Paraesthesia,15 mg Tirzepatide,1,77
+tirzepatide,NCT04844918,0,otherEvents,Paraesthesia,Placebo,0,75
+tirzepatide,NCT04844918,0,otherEvents,Trigeminal neuralgia,10 mg Tirzepatide,0,73
+tirzepatide,NCT04844918,0,otherEvents,Trigeminal neuralgia,15 mg Tirzepatide,0,77
+tirzepatide,NCT04844918,0,otherEvents,Trigeminal neuralgia,Placebo,1,75
+tirzepatide,NCT03730662,5,seriousEvents,Carpal tunnel syndrome,5 mg Tirzepatide,0,329
+tirzepatide,NCT03730662,5,seriousEvents,Carpal tunnel syndrome,10 mg Tirzepatide,0,328
+tirzepatide,NCT03730662,5,seriousEvents,Carpal tunnel syndrome,15 mg Tirzepatide,0,338
+tirzepatide,NCT03730662,5,seriousEvents,Carpal tunnel syndrome,Insulin Glargine,1,1000
+tirzepatide,NCT03730662,5,seriousEvents,Neuropathy peripheral,5 mg Tirzepatide,1,329
+tirzepatide,NCT03730662,5,seriousEvents,Neuropathy peripheral,10 mg Tirzepatide,0,328
+tirzepatide,NCT03730662,5,seriousEvents,Neuropathy peripheral,15 mg Tirzepatide,0,338
+tirzepatide,NCT03730662,5,seriousEvents,Neuropathy peripheral,Insulin Glargine,1,1000
+tirzepatide,NCT05963022,5,seriousEvents,Optic ischaemic neuropathy,5 mg Tirzepatide,0,52
+tirzepatide,NCT05963022,5,seriousEvents,Optic ischaemic neuropathy,10 mg Tirzepatide,1,51
+tirzepatide,NCT05963022,5,seriousEvents,Optic ischaemic neuropathy,15 mg Tirzepatide,0,52
+tirzepatide,NCT05963022,5,seriousEvents,Optic ischaemic neuropathy,Placebo,0,51
+tirzepatide,NCT05963022,5,otherEvents,Hypoaesthesia,5 mg Tirzepatide,0,52
+tirzepatide,NCT05963022,5,otherEvents,Hypoaesthesia,10 mg Tirzepatide,4,51
+tirzepatide,NCT05963022,5,otherEvents,Hypoaesthesia,15 mg Tirzepatide,0,52
+tirzepatide,NCT05963022,5,otherEvents,Hypoaesthesia,Placebo,0,51
+tirzepatide,NCT04166773,0,otherEvents,Hypoaesthesia,5 mg Tirzepatide,1,47
+tirzepatide,NCT04166773,0,otherEvents,Hypoaesthesia,10 mg Tirzepatide,0,47
+tirzepatide,NCT04166773,0,otherEvents,Hypoaesthesia,15 mg Tirzepatide,0,48
+tirzepatide,NCT04166773,0,otherEvents,Hypoaesthesia,Placebo,2,48
+tirzepatide,NCT04166773,0,otherEvents,Neuralgia,5 mg Tirzepatide,1,47
+tirzepatide,NCT04166773,0,otherEvents,Neuralgia,10 mg Tirzepatide,0,47
+tirzepatide,NCT04166773,0,otherEvents,Neuralgia,15 mg Tirzepatide,0,48
+tirzepatide,NCT04166773,0,otherEvents,Neuralgia,Placebo,0,48
+tirzepatide,NCT04166773,0,otherEvents,Paraesthesia,5 mg Tirzepatide,2,47
+tirzepatide,NCT04166773,0,otherEvents,Paraesthesia,10 mg Tirzepatide,0,47
+tirzepatide,NCT04166773,0,otherEvents,Paraesthesia,15 mg Tirzepatide,0,48
+tirzepatide,NCT04166773,0,otherEvents,Paraesthesia,Placebo,0,48
+tirzepatide,NCT03861052,0,otherEvents,Carpal tunnel syndrome,5 mg Tirzepatide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Carpal tunnel syndrome,10 mg Tirzepatide,1,158
+tirzepatide,NCT03861052,0,otherEvents,Carpal tunnel syndrome,15 mg Tirzepatide,0,160
+tirzepatide,NCT03861052,0,otherEvents,Carpal tunnel syndrome,0.75 mg Dulaglutide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Hypoaesthesia,5 mg Tirzepatide,2,159
+tirzepatide,NCT03861052,0,otherEvents,Hypoaesthesia,10 mg Tirzepatide,2,158
+tirzepatide,NCT03861052,0,otherEvents,Hypoaesthesia,15 mg Tirzepatide,1,160
+tirzepatide,NCT03861052,0,otherEvents,Hypoaesthesia,0.75 mg Dulaglutide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Neuralgia,5 mg Tirzepatide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Neuralgia,10 mg Tirzepatide,0,158
+tirzepatide,NCT03861052,0,otherEvents,Neuralgia,15 mg Tirzepatide,1,160
+tirzepatide,NCT03861052,0,otherEvents,Neuralgia,0.75 mg Dulaglutide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Paraesthesia,5 mg Tirzepatide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Paraesthesia,10 mg Tirzepatide,2,158
+tirzepatide,NCT03861052,0,otherEvents,Paraesthesia,15 mg Tirzepatide,1,160
+tirzepatide,NCT03861052,0,otherEvents,Paraesthesia,0.75 mg Dulaglutide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Trigeminal neuralgia,5 mg Tirzepatide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Trigeminal neuralgia,10 mg Tirzepatide,1,158
+tirzepatide,NCT03861052,0,otherEvents,Trigeminal neuralgia,15 mg Tirzepatide,1,160
+tirzepatide,NCT03861052,0,otherEvents,Trigeminal neuralgia,0.75 mg Dulaglutide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Sensitive skin,5 mg Tirzepatide,0,159
+tirzepatide,NCT03861052,0,otherEvents,Sensitive skin,10 mg Tirzepatide,0,158
+tirzepatide,NCT03861052,0,otherEvents,Sensitive skin,15 mg Tirzepatide,1,160
+tirzepatide,NCT03861052,0,otherEvents,Sensitive skin,0.75 mg Dulaglutide,0,159
+tirzepatide,NCT04407234,5,otherEvents,Hypoaesthesia,Non-diabetic,2,18
+tirzepatide,NCT04407234,5,otherEvents,Hypoaesthesia,T2DM,0,18
+tirzepatide,NCT04407234,5,otherEvents,Paraesthesia,Non-diabetic,0,18
+tirzepatide,NCT04407234,5,otherEvents,Paraesthesia,T2DM,1,18
+tirzepatide,NCT04184622,5,seriousEvents,Neuropathic arthropathy,Placebo,0,643
+tirzepatide,NCT04184622,5,seriousEvents,Neuropathic arthropathy,5 mg Tirzepatide,0,630
+tirzepatide,NCT04184622,5,seriousEvents,Neuropathic arthropathy,10 mg Tirzepatide,1,636
+tirzepatide,NCT04184622,5,seriousEvents,Neuropathic arthropathy,15 mg Tirzepatide,0,630
+tirzepatide,NCT04184622,5,seriousEvents,Hypoaesthesia,Placebo,1,643
+tirzepatide,NCT04184622,5,seriousEvents,Hypoaesthesia,5 mg Tirzepatide,0,630
+tirzepatide,NCT04184622,5,seriousEvents,Hypoaesthesia,10 mg Tirzepatide,0,636
+tirzepatide,NCT04184622,5,seriousEvents,Hypoaesthesia,15 mg Tirzepatide,0,630
+tirzepatide,NCT04184622,5,seriousEvents,Occipital neuralgia,Placebo,0,643
+tirzepatide,NCT04184622,5,seriousEvents,Occipital neuralgia,5 mg Tirzepatide,0,630
+tirzepatide,NCT04184622,5,seriousEvents,Occipital neuralgia,10 mg Tirzepatide,1,636
+tirzepatide,NCT04184622,5,seriousEvents,Occipital neuralgia,15 mg Tirzepatide,0,630
+tirzepatide,NCT05412004,0,otherEvents,Carpal tunnel syndrome,Tirzepatide MTD_GPI1,0,114
+tirzepatide,NCT05412004,0,otherEvents,Carpal tunnel syndrome,Placebo_GPI1,0,120
+tirzepatide,NCT05412004,0,otherEvents,Carpal tunnel syndrome,Tirzepatide MTD_GPI2,0,119
+tirzepatide,NCT05412004,0,otherEvents,Carpal tunnel syndrome,Placebo_GPI2,1,114
+tirzepatide,NCT05412004,0,otherEvents,Hypoaesthesia,Tirzepatide MTD_GPI1,0,114
+tirzepatide,NCT05412004,0,otherEvents,Hypoaesthesia,Placebo_GPI1,0,120
+tirzepatide,NCT05412004,0,otherEvents,Hypoaesthesia,Tirzepatide MTD_GPI2,0,119
+tirzepatide,NCT05412004,0,otherEvents,Hypoaesthesia,Placebo_GPI2,1,114
+tirzepatide,NCT05412004,0,otherEvents,Neuralgia,Tirzepatide MTD_GPI1,0,114
+tirzepatide,NCT05412004,0,otherEvents,Neuralgia,Placebo_GPI1,0,120
+tirzepatide,NCT05412004,0,otherEvents,Neuralgia,Tirzepatide MTD_GPI2,1,119
+tirzepatide,NCT05412004,0,otherEvents,Neuralgia,Placebo_GPI2,0,114
+liraglutide,NCT01558271,0,otherEvents,Autonomic neuropathy,LY2189265,0,280
+liraglutide,NCT01558271,0,otherEvents,Autonomic neuropathy,Placebo/LY2189265,1,70
+liraglutide,NCT01558271,0,otherEvents,Autonomic neuropathy,Liraglutide,0,137
+liraglutide,NCT01558271,0,otherEvents,Diabetic neuropathy,LY2189265,1,280
+liraglutide,NCT01558271,0,otherEvents,Diabetic neuropathy,Placebo/LY2189265,1,70
+liraglutide,NCT01558271,0,otherEvents,Diabetic neuropathy,Liraglutide,2,137
+liraglutide,NCT01558271,0,otherEvents,Hypoaesthesia,LY2189265,2,280
+liraglutide,NCT01558271,0,otherEvents,Hypoaesthesia,Placebo/LY2189265,5,70
+liraglutide,NCT01558271,0,otherEvents,Hypoaesthesia,Liraglutide,1,137
+liraglutide,NCT01558271,0,otherEvents,Intercostal neuralgia,LY2189265,1,280
+liraglutide,NCT01558271,0,otherEvents,Intercostal neuralgia,Placebo/LY2189265,0,70
+liraglutide,NCT01558271,0,otherEvents,Intercostal neuralgia,Liraglutide,0,137
+liraglutide,NCT01558271,0,otherEvents,Paraesthesia,LY2189265,0,280
+liraglutide,NCT01558271,0,otherEvents,Paraesthesia,Placebo/LY2189265,1,70
+liraglutide,NCT01558271,0,otherEvents,Paraesthesia,Liraglutide,0,137
+liraglutide,NCT02100475,5,otherEvents,Neuropathy peripheral,IDegLira,1,16
+liraglutide,NCT02100475,5,otherEvents,Neuropathy peripheral,IDegLira + IAsp,0,15
+liraglutide,NCT01779362,0,seriousEvents,Carpal tunnel,Metformin Alone,1,65
+liraglutide,NCT01779362,0,seriousEvents,Carpal tunnel,Glargine Followed by Metformin,0,67
+liraglutide,NCT01779362,0,seriousEvents,Carpal tunnel,Placebo,0,67
+liraglutide,NCT01779362,0,seriousEvents,Carpal tunnel,Liraglutide + Metformin,0,68
+liraglutide,NCT02098395,5,seriousEvents,Carpal tunnel syndrome,Liraglutide 0.6 mg,0,211
+liraglutide,NCT02098395,5,seriousEvents,Carpal tunnel syndrome,Liraglutide 1.2 mg,1,209
+liraglutide,NCT02098395,5,seriousEvents,Carpal tunnel syndrome,Liraglutide 1.8 mg,0,206
+liraglutide,NCT02098395,5,seriousEvents,Carpal tunnel syndrome,Liraglutide Placebo,0,206
+liraglutide,NCT00700817,5,seriousEvents,Hypoaesthesia,Lira 1.2 mg -> Lira 1.2 mg -> Lira 1.2 mg,1,221
+liraglutide,NCT00700817,5,seriousEvents,Hypoaesthesia,Lira 1.8 mg -> Lira 1.8 mg -> Lira 1.8 mg,0,218
+liraglutide,NCT00700817,5,seriousEvents,Hypoaesthesia,Sita -> Sita,0,219
+liraglutide,NCT01870297,5,otherEvents,Burning sensation,Placebo Part A,0,11
+liraglutide,NCT01870297,5,otherEvents,Burning sensation,0.5 mg LY3025876,0,15
+liraglutide,NCT01870297,5,otherEvents,Burning sensation,1.5 mg LY3025876,0,8
+liraglutide,NCT01870297,5,otherEvents,Burning sensation,5.0 mg LY3025876,0,9
+liraglutide,NCT01870297,5,otherEvents,Burning sensation,15 mg LY3025876,0,10
+liraglutide,NCT01870297,5,otherEvents,Burning sensation,Placebo Part B,0,9
+liraglutide,NCT01870297,5,otherEvents,Burning sensation,Placebo + Liraglutide,1,10
+liraglutide,NCT01870297,5,otherEvents,Hypoaesthesia,Placebo Part A,0,11
+liraglutide,NCT01870297,5,otherEvents,Hypoaesthesia,0.5 mg LY3025876,0,15
+liraglutide,NCT01870297,5,otherEvents,Hypoaesthesia,1.5 mg LY3025876,0,8
+liraglutide,NCT01870297,5,otherEvents,Hypoaesthesia,5.0 mg LY3025876,0,9
+liraglutide,NCT01870297,5,otherEvents,Hypoaesthesia,15 mg LY3025876,0,10
+liraglutide,NCT01870297,5,otherEvents,Hypoaesthesia,Placebo Part B,1,9
+liraglutide,NCT01870297,5,otherEvents,Hypoaesthesia,Placebo + Liraglutide,0,10
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 1: MK-8521 64 μg/Day,0,9
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 1: MK-8521 120 μg/Day,0,7
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 1: MK-8521 34 μg/Day,0,8
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 1: MK-8521 72 μg/Day,0,8
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 1: Liraglutide 0.6 mg/Day,0,11
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 1: Liraglutide 1.2 mg/Day,0,11
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 1: Liraglutide 1.8 mg/Day,0,8
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 1: Placebo for MK-8521,0,8
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: MK-8521 64 μg/Day T2DM,1,18
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: MK-8521 120 μg/Day T2DM,0,18
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: MK-8521 180 μg/Day T2DM,0,18
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: MK-8521 240 μg/Day T2DM,0,18
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: MK-8521 300 μg/Day T2DM,0,15
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: Liraglutide 0.6 mg/Day T2DM,0,14
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: Liraglutide 1.2 mg/Day T2DM,0,13
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: Liraglutide 1.8 mg/Day T2DM,0,13
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: Placebo for MK-8521-T2DM,0,6
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: MK-8521 64 μg/Day-Non-Diabetic Overweight/Obese,0,8
+liraglutide,NCT01982630,0,otherEvents,Hypoaesthesia,Part 2: MK-8521 120 μg/Day-Non-Diabetic Overweight/Obese,0,8
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 1: MK-8521 64 μg/Day,0,9
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 1: MK-8521 120 μg/Day,0,7
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 1: MK-8521 34 μg/Day,0,8
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 1: MK-8521 72 μg/Day,0,8
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 1: Liraglutide 0.6 mg/Day,0,11
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 1: Liraglutide 1.2 mg/Day,0,11
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 1: Liraglutide 1.8 mg/Day,0,8
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 1: Placebo for MK-8521,0,8
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: MK-8521 64 μg/Day T2DM,1,18
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: MK-8521 120 μg/Day T2DM,0,18
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: MK-8521 180 μg/Day T2DM,0,18
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: MK-8521 240 μg/Day T2DM,0,18
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: MK-8521 300 μg/Day T2DM,0,15
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: Liraglutide 0.6 mg/Day T2DM,0,14
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: Liraglutide 1.2 mg/Day T2DM,0,13
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: Liraglutide 1.8 mg/Day T2DM,0,13
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: Placebo for MK-8521-T2DM,0,6
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: MK-8521 64 μg/Day-Non-Diabetic Overweight/Obese,0,8
+liraglutide,NCT01982630,0,otherEvents,Paraesthesia,Part 2: MK-8521 120 μg/Day-Non-Diabetic Overweight/Obese,0,8
+liraglutide,NCT03048578,0,otherEvents,BURNING SENSATION AT INJECTION S,Saxenda,1,89
+liraglutide,NCT03048578,0,otherEvents,BURNING SENSATION AT INJECTION S,Placebo,0,43
+liraglutide,NCT01617434,5,seriousEvents,Intercostal neuralgia,Liraglutide,0,225
+liraglutide,NCT01617434,5,seriousEvents,Intercostal neuralgia,Placebo,1,225
+liraglutide,NCT01179048,5,seriousEvents,Carpal tunnel syndrome,Liraglutide,6,4668
+liraglutide,NCT01179048,5,seriousEvents,Carpal tunnel syndrome,Placebo,4,4672
+liraglutide,NCT01179048,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Liraglutide,0,4668
+liraglutide,NCT01179048,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Placebo,1,4672
+liraglutide,NCT01179048,5,seriousEvents,Diabetic mononeuropathy,Liraglutide,0,4668
+liraglutide,NCT01179048,5,seriousEvents,Diabetic mononeuropathy,Placebo,1,4672
+liraglutide,NCT01179048,5,seriousEvents,Diabetic neuropathic ulcer,Liraglutide,1,4668
+liraglutide,NCT01179048,5,seriousEvents,Diabetic neuropathic ulcer,Placebo,0,4672
+liraglutide,NCT01179048,5,seriousEvents,Diabetic neuropathy,Liraglutide,9,4668
+liraglutide,NCT01179048,5,seriousEvents,Diabetic neuropathy,Placebo,7,4672
+liraglutide,NCT01179048,5,seriousEvents,Hyperaesthesia,Liraglutide,1,4668
+liraglutide,NCT01179048,5,seriousEvents,Hyperaesthesia,Placebo,0,4672
+liraglutide,NCT01179048,5,seriousEvents,Hypoaesthesia,Liraglutide,1,4668
+liraglutide,NCT01179048,5,seriousEvents,Hypoaesthesia,Placebo,0,4672
+liraglutide,NCT01179048,5,seriousEvents,Intercostal neuralgia,Liraglutide,1,4668
+liraglutide,NCT01179048,5,seriousEvents,Intercostal neuralgia,Placebo,1,4672
+liraglutide,NCT01179048,5,seriousEvents,Mononeuropathy,Liraglutide,0,4668
+liraglutide,NCT01179048,5,seriousEvents,Mononeuropathy,Placebo,1,4672
+liraglutide,NCT01179048,5,seriousEvents,Neuralgia,Liraglutide,0,4668
+liraglutide,NCT01179048,5,seriousEvents,Neuralgia,Placebo,1,4672
+liraglutide,NCT01179048,5,seriousEvents,Neuropathic arthropathy,Liraglutide,1,4668
+liraglutide,NCT01179048,5,seriousEvents,Neuropathic arthropathy,Placebo,1,4672
+liraglutide,NCT01179048,5,seriousEvents,Neuropathic ulcer,Liraglutide,3,4668
+liraglutide,NCT01179048,5,seriousEvents,Neuropathic ulcer,Placebo,0,4672
+liraglutide,NCT01179048,5,seriousEvents,Neuropathy peripheral,Liraglutide,3,4668
+liraglutide,NCT01179048,5,seriousEvents,Neuropathy peripheral,Placebo,1,4672
+liraglutide,NCT01179048,5,seriousEvents,Optic ischaemic neuropathy,Liraglutide,1,4668
+liraglutide,NCT01179048,5,seriousEvents,Optic ischaemic neuropathy,Placebo,3,4672
+liraglutide,NCT01179048,5,seriousEvents,Peroneal nerve palsy,Liraglutide,0,4668
+liraglutide,NCT01179048,5,seriousEvents,Peroneal nerve palsy,Placebo,1,4672
+liraglutide,NCT01179048,5,seriousEvents,Polyneuropathy,Liraglutide,2,4668
+liraglutide,NCT01179048,5,seriousEvents,Polyneuropathy,Placebo,2,4672
+liraglutide,NCT01179048,5,seriousEvents,Post herpetic neuralgia,Liraglutide,0,4668
+liraglutide,NCT01179048,5,seriousEvents,Post herpetic neuralgia,Placebo,1,4672
+liraglutide,NCT01179048,5,seriousEvents,Ulnocarpal abutment syndrome,Liraglutide,0,4668
+liraglutide,NCT01179048,5,seriousEvents,Ulnocarpal abutment syndrome,Placebo,1,4672
+liraglutide,NCT02527200,5,otherEvents,Paraesthesia,Part A: Liraglutide,1,20
+liraglutide,NCT02527200,5,otherEvents,Paraesthesia,Part B: Liraglutide,0,17
+liraglutide,NCT02527200,5,otherEvents,Paraesthesia,Part A: Placebo,0,12
+liraglutide,NCT02527200,5,otherEvents,Paraesthesia,Part B: Placebo,0,7
+liraglutide,NCT03175120,5,seriousEvents,Hypoaesthesia,Insulin Degludec/Liraglutide,1,301
+liraglutide,NCT03175120,5,seriousEvents,Hypoaesthesia,Insulin Degludec,0,151
+liraglutide,NCT02863419,5,seriousEvents,Carpal tunnel syndrome,Oral Semaglutide 14 mg,1,285
+liraglutide,NCT02863419,5,seriousEvents,Carpal tunnel syndrome,Liraglutide 1.8 mg,0,284
+liraglutide,NCT02863419,5,seriousEvents,Carpal tunnel syndrome,Placebo,0,142
+liraglutide,NCT02863419,5,seriousEvents,Diabetic neuropathy,Oral Semaglutide 14 mg,1,285
+liraglutide,NCT02863419,5,seriousEvents,Diabetic neuropathy,Liraglutide 1.8 mg,0,284
+liraglutide,NCT02863419,5,seriousEvents,Diabetic neuropathy,Placebo,0,142
+liraglutide,NCT02863419,5,seriousEvents,Trigeminal neuralgia,Oral Semaglutide 14 mg,0,285
+liraglutide,NCT02863419,5,seriousEvents,Trigeminal neuralgia,Liraglutide 1.8 mg,1,284
+liraglutide,NCT02863419,5,seriousEvents,Trigeminal neuralgia,Placebo,0,142
+liraglutide,NCT01117350,5,seriousEvents,Carpal tunnel syndrome,Comparative Period: Insulin Glargine,0,484
+liraglutide,NCT01117350,5,seriousEvents,Carpal tunnel syndrome,Comparative Period: Liraglutide,1,481
+liraglutide,NCT01117350,5,seriousEvents,Carpal tunnel syndrome,Extension Period: Insulin Glargine,0,160
+liraglutide,NCT02607306,5,seriousEvents,Carpal tunnel syndrome,Insulin Degludec/Liraglutide,0,275
+liraglutide,NCT02607306,5,seriousEvents,Carpal tunnel syndrome,Insulin Degludec,1,271
+liraglutide,NCT02607306,5,seriousEvents,Carpal tunnel syndrome,Liraglutide,0,273
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia oral,4P-004 w mg,1,6
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia oral,4P-004 x mg,0,6
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia oral,4P-004 y mg,0,6
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia oral,4P-004 z mg,0,8
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia oral,Placebo,0,8
+liraglutide,NCT05419856,0,otherEvents,Hypoaesthesia,4P-004 w mg,0,6
+liraglutide,NCT05419856,0,otherEvents,Hypoaesthesia,4P-004 x mg,0,6
+liraglutide,NCT05419856,0,otherEvents,Hypoaesthesia,4P-004 y mg,0,6
+liraglutide,NCT05419856,0,otherEvents,Hypoaesthesia,4P-004 z mg,1,8
+liraglutide,NCT05419856,0,otherEvents,Hypoaesthesia,Placebo,1,8
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia,4P-004 w mg,0,6
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia,4P-004 x mg,0,6
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia,4P-004 y mg,0,6
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia,4P-004 z mg,0,8
+liraglutide,NCT05419856,0,otherEvents,Paraesthesia,Placebo,1,8
+liraglutide,NCT00318461,5,seriousEvents,Diabetic neuropathy,Lira 0.6 + Met,0,242
+liraglutide,NCT00318461,5,seriousEvents,Diabetic neuropathy,Lira 1.2 + Met,0,240
+liraglutide,NCT00318461,5,seriousEvents,Diabetic neuropathy,Lira 1.8 + Met,1,242
+liraglutide,NCT00318461,5,seriousEvents,Diabetic neuropathy,Met Mono,0,121
+liraglutide,NCT00318461,5,seriousEvents,Diabetic neuropathy,Met + Glim,0,242
+liraglutide,NCT01624259,5,seriousEvents,Polyneuropathy,1.5 mg LY2189265,0,299
+liraglutide,NCT01624259,5,seriousEvents,Polyneuropathy,1.8 mg Liraglutide,1,300
+liraglutide,NCT00395746,5,otherEvents,Hypoaesthesia,0.6 mg + SU,5,88
+liraglutide,NCT00395746,5,otherEvents,Hypoaesthesia,0.9 mg + SU,0,88
+liraglutide,NCT00395746,5,otherEvents,Hypoaesthesia,SU Mono,5,88
+liraglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.05 mg,0,103
+liraglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.1 mg,0,102
+liraglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.2 mg,0,103
+liraglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.3 mg,0,103
+liraglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.4 mg,0,102
+liraglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.3 mg (Fast Escalation),0,102
+liraglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Semaglutide 0.4 mg (Fast Escalation),0,103
+liraglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Liraglutide 3.0 mg,0,103
+liraglutide,NCT02453711,5,seriousEvents,Hypoaesthesia,Placebo Pool,1,136
+liraglutide,NCT01392573,5,seriousEvents,Mononeuropathy,IDegLira,0,199
+liraglutide,NCT01392573,5,seriousEvents,Mononeuropathy,IDeg,1,199
+liraglutide,NCT02730377,5,seriousEvents,Hypoaesthesia,Liraglutide 1.8 mg,1,980
+liraglutide,NCT02730377,5,seriousEvents,Hypoaesthesia,Oral Antidiabetic Drug,0,984
+liraglutide,NCT03235050,5,seriousEvents,Diabetic neuropathy,Placebo,0,112
+liraglutide,NCT03235050,5,seriousEvents,Diabetic neuropathy,Liraglutide,0,110
+liraglutide,NCT03235050,5,seriousEvents,Diabetic neuropathy,MEDI0382 100 mcg,0,100
+liraglutide,NCT03235050,5,seriousEvents,Diabetic neuropathy,MEDI0382 200 mcg,1,256
+liraglutide,NCT03235050,5,seriousEvents,Diabetic neuropathy,MEDI0382 300 mcg,0,256
+liraglutide,NCT02787551,5,seriousEvents,Diabetic Neuropathy,Fixed Ratio Combination,0,255
+liraglutide,NCT02787551,5,seriousEvents,Diabetic Neuropathy,GLP-1 Receptor Agonist,1,256
+liraglutide,NCT02787551,5,seriousEvents,Diabetic Neuropathy,Fixed Ratio Combination Whole Study Period,0,206
+liraglutide,NCT02324842,0,otherEvents,Vaginal itching or foreskin pain,Canagliflozin,2,15
+liraglutide,NCT02324842,0,otherEvents,Vaginal itching or foreskin pain,Liraglutide,0,15
+liraglutide,NCT02324842,0,otherEvents,Vaginal itching or foreskin pain,Canagliflozin Plus Liraglutide,0,15
+liraglutide,NCT01725126,0,otherEvents,Paraesthesia,Part A-Placebo,0,4
+liraglutide,NCT01725126,0,otherEvents,Paraesthesia,Part A-GSK2890457,0,11
+liraglutide,NCT01725126,0,otherEvents,Paraesthesia,Part B-Placebo+Liraglutide,0,6
+liraglutide,NCT01725126,0,otherEvents,Paraesthesia,Part B-GSK2890457+Liraglutide,0,14
+liraglutide,NCT01725126,0,otherEvents,Paraesthesia,Part C-Placebo+Metformin,0,6
+liraglutide,NCT01725126,0,otherEvents,Paraesthesia,Part C-GSK2890457+Metformin,0,12
+liraglutide,NCT01272219,5,seriousEvents,Hypoaesthesia,"Liraglutide 3.0 mg, Pre-diabetes",0,1524
+liraglutide,NCT01272219,5,seriousEvents,Hypoaesthesia,"Liraglutide Placebo, Pre-diabetes",0,755
+liraglutide,NCT01272219,5,seriousEvents,Hypoaesthesia,"Liraglutide 3.0 mg, no Pre-diabetes",0,957
+liraglutide,NCT01272219,5,seriousEvents,Hypoaesthesia,"Liraglutide Placebo, no Pre-diabetes",1,487
+liraglutide,NCT01272219,5,seriousEvents,Intercostal neuralgia,"Liraglutide 3.0 mg, Pre-diabetes",1,1524
+liraglutide,NCT01272219,5,seriousEvents,Intercostal neuralgia,"Liraglutide Placebo, Pre-diabetes",0,755
+liraglutide,NCT01272219,5,seriousEvents,Intercostal neuralgia,"Liraglutide 3.0 mg, no Pre-diabetes",0,957
+liraglutide,NCT01272219,5,seriousEvents,Intercostal neuralgia,"Liraglutide Placebo, no Pre-diabetes",0,487
+dulaglutide,NCT01558271,0,otherEvents,Autonomic neuropathy,LY2189265,0,280
+dulaglutide,NCT01558271,0,otherEvents,Autonomic neuropathy,Placebo/LY2189265,1,70
+dulaglutide,NCT01558271,0,otherEvents,Autonomic neuropathy,Liraglutide,0,137
+dulaglutide,NCT01558271,0,otherEvents,Diabetic neuropathy,LY2189265,1,280
+dulaglutide,NCT01558271,0,otherEvents,Diabetic neuropathy,Placebo/LY2189265,1,70
+dulaglutide,NCT01558271,0,otherEvents,Diabetic neuropathy,Liraglutide,2,137
+dulaglutide,NCT01558271,0,otherEvents,Hypoaesthesia,LY2189265,2,280
+dulaglutide,NCT01558271,0,otherEvents,Hypoaesthesia,Placebo/LY2189265,5,70
+dulaglutide,NCT01558271,0,otherEvents,Hypoaesthesia,Liraglutide,1,137
+dulaglutide,NCT01558271,0,otherEvents,Intercostal neuralgia,LY2189265,1,280
+dulaglutide,NCT01558271,0,otherEvents,Intercostal neuralgia,Placebo/LY2189265,0,70
+dulaglutide,NCT01558271,0,otherEvents,Intercostal neuralgia,Liraglutide,0,137
+dulaglutide,NCT01558271,0,otherEvents,Paraesthesia,LY2189265,0,280
+dulaglutide,NCT01558271,0,otherEvents,Paraesthesia,Placebo/LY2189265,1,70
+dulaglutide,NCT01558271,0,otherEvents,Paraesthesia,Liraglutide,0,137
+dulaglutide,NCT01394952,5,seriousEvents,Hereditary motor and sensory neuropathy,Placebo,0,4949
+dulaglutide,NCT01394952,5,seriousEvents,Hereditary motor and sensory neuropathy,Dulaglutide,1,4943
+dulaglutide,NCT01394952,5,seriousEvents,Optic ischaemic neuropathy,Placebo,0,4949
+dulaglutide,NCT01394952,5,seriousEvents,Optic ischaemic neuropathy,Dulaglutide,1,4943
+dulaglutide,NCT01394952,5,seriousEvents,Neuropathic arthropathy,Placebo,2,4949
+dulaglutide,NCT01394952,5,seriousEvents,Neuropathic arthropathy,Dulaglutide,0,4943
+dulaglutide,NCT01394952,5,seriousEvents,Carpal tunnel syndrome,Placebo,5,4949
+dulaglutide,NCT01394952,5,seriousEvents,Carpal tunnel syndrome,Dulaglutide,1,4943
+dulaglutide,NCT01394952,5,seriousEvents,Demyelinating polyneuropathy,Placebo,0,4949
+dulaglutide,NCT01394952,5,seriousEvents,Demyelinating polyneuropathy,Dulaglutide,1,4943
+dulaglutide,NCT01394952,5,seriousEvents,Diabetic mononeuropathy,Placebo,1,4949
+dulaglutide,NCT01394952,5,seriousEvents,Diabetic mononeuropathy,Dulaglutide,0,4943
+dulaglutide,NCT01394952,5,seriousEvents,Diabetic neuropathy,Placebo,8,4949
+dulaglutide,NCT01394952,5,seriousEvents,Diabetic neuropathy,Dulaglutide,3,4943
+dulaglutide,NCT01394952,5,seriousEvents,Hypoaesthesia,Placebo,1,4949
+dulaglutide,NCT01394952,5,seriousEvents,Hypoaesthesia,Dulaglutide,0,4943
+dulaglutide,NCT01394952,5,seriousEvents,Ischaemic neuropathy,Placebo,1,4949
+dulaglutide,NCT01394952,5,seriousEvents,Ischaemic neuropathy,Dulaglutide,2,4943
+dulaglutide,NCT01394952,5,seriousEvents,Neuropathy peripheral,Placebo,2,4949
+dulaglutide,NCT01394952,5,seriousEvents,Neuropathy peripheral,Dulaglutide,5,4943
+dulaglutide,NCT01394952,5,seriousEvents,Peripheral sensorimotor neuropathy,Placebo,1,4949
+dulaglutide,NCT01394952,5,seriousEvents,Peripheral sensorimotor neuropathy,Dulaglutide,0,4943
+dulaglutide,NCT01394952,5,seriousEvents,Peroneal nerve palsy,Placebo,2,4949
+dulaglutide,NCT01394952,5,seriousEvents,Peroneal nerve palsy,Dulaglutide,1,4943
+dulaglutide,NCT01394952,5,seriousEvents,Polyneuropathy,Placebo,1,4949
+dulaglutide,NCT01394952,5,seriousEvents,Polyneuropathy,Dulaglutide,1,4943
+dulaglutide,NCT01394952,5,seriousEvents,Post herpetic neuralgia,Placebo,2,4949
+dulaglutide,NCT01394952,5,seriousEvents,Post herpetic neuralgia,Dulaglutide,0,4943
+dulaglutide,NCT01394952,5,seriousEvents,Trigeminal neuralgia,Placebo,0,4949
+dulaglutide,NCT01394952,5,seriousEvents,Trigeminal neuralgia,Dulaglutide,1,4943
+dulaglutide,NCT01394952,5,seriousEvents,Diabetic neuropathic ulcer,Placebo,0,4949
+dulaglutide,NCT01394952,5,seriousEvents,Diabetic neuropathic ulcer,Dulaglutide,1,4943
+dulaglutide,NCT01394952,5,seriousEvents,Neuropathic ulcer,Placebo,0,4949
+dulaglutide,NCT01394952,5,seriousEvents,Neuropathic ulcer,Dulaglutide,1,4943
+dulaglutide,NCT01064687,5,seriousEvents,Peroneal nerve palsy,0.75 mg LY2189265 (Baseline Through 26 Weeks),0,280
+dulaglutide,NCT01064687,5,seriousEvents,Peroneal nerve palsy,1.5 mg LY2189265 (Baseline Through 26 Weeks),0,279
+dulaglutide,NCT01064687,5,seriousEvents,Peroneal nerve palsy,Exenatide (Baseline Through 26 Weeks),1,278
+dulaglutide,NCT01064687,5,seriousEvents,Peroneal nerve palsy,Placebo (Baseline Through 26 Weeks),0,141
+dulaglutide,NCT01064687,5,seriousEvents,Peroneal nerve palsy,0.75 mg LY2189265 (Baseline Through 56 Weeks),0,280
+dulaglutide,NCT01064687,5,seriousEvents,Peroneal nerve palsy,1.5 mg LY2189265 (Baseline Through 56 Weeks),0,279
+dulaglutide,NCT01064687,5,seriousEvents,Peroneal nerve palsy,Exenatide (Baseline Through 56 Weeks),1,278
+dulaglutide,NCT01064687,5,seriousEvents,Peroneal nerve palsy,Placebo/0.75 mg LY2189265 (26 Weeks Through 56 Weeks),0,62
+dulaglutide,NCT01064687,5,seriousEvents,Peroneal nerve palsy,Placebo/1.5 mg LY2189265 (26 Weeks Through 56 Weeks),0,62
+dulaglutide,NCT05048719,5,otherEvents,Paraesthesia,Placebo,1,55
+dulaglutide,NCT05048719,5,otherEvents,Paraesthesia,3 mg LY3502970,0,51
+dulaglutide,NCT05048719,5,otherEvents,Paraesthesia,12 mg LY3502970,0,56
+dulaglutide,NCT05048719,5,otherEvents,Paraesthesia,24 mg LY3502970,1,47
+dulaglutide,NCT05048719,5,otherEvents,Paraesthesia,36 mg LY3502970 - 1,0,27
+dulaglutide,NCT05048719,5,otherEvents,Paraesthesia,36 mg LY3502970 - 2,0,34
+dulaglutide,NCT05048719,5,otherEvents,Paraesthesia,45 mg LY3502970 - 1,0,31
+dulaglutide,NCT05048719,5,otherEvents,Paraesthesia,45 mg LY3502970 - 2,2,32
+dulaglutide,NCT05048719,5,otherEvents,Paraesthesia,1.5 mg Dulaglutide,0,50
+dulaglutide,NCT04255433,5,seriousEvents,Optic ischaemic neuropathy,Tirzepatide (MTD),1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Optic ischaemic neuropathy,1.5 mg Dulaglutide,1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Neuropathic arthropathy,Tirzepatide (MTD),0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Neuropathic arthropathy,1.5 mg Dulaglutide,1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Burning sensation,Tirzepatide (MTD),1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Burning sensation,1.5 mg Dulaglutide,0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Carpal tunnel syndrome,Tirzepatide (MTD),4,6647
+dulaglutide,NCT04255433,5,seriousEvents,Carpal tunnel syndrome,1.5 mg Dulaglutide,3,6647
+dulaglutide,NCT04255433,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,Tirzepatide (MTD),1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Chronic inflammatory demyelinating polyradiculoneuropathy,1.5 mg Dulaglutide,0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Diabetic neuropathy,Tirzepatide (MTD),5,6647
+dulaglutide,NCT04255433,5,seriousEvents,Diabetic neuropathy,1.5 mg Dulaglutide,6,6647
+dulaglutide,NCT04255433,5,seriousEvents,Hemiparaesthesia,Tirzepatide (MTD),1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Hemiparaesthesia,1.5 mg Dulaglutide,0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Hypoaesthesia,Tirzepatide (MTD),2,6647
+dulaglutide,NCT04255433,5,seriousEvents,Hypoaesthesia,1.5 mg Dulaglutide,1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Ischaemic neuropathy,Tirzepatide (MTD),1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Ischaemic neuropathy,1.5 mg Dulaglutide,1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Lumbosacral radiculoplexus neuropathy,Tirzepatide (MTD),1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Lumbosacral radiculoplexus neuropathy,1.5 mg Dulaglutide,0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Neuralgia,Tirzepatide (MTD),1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Neuralgia,1.5 mg Dulaglutide,1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Neuralgic amyotrophy,Tirzepatide (MTD),0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Neuralgic amyotrophy,1.5 mg Dulaglutide,1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Neuropathy peripheral,Tirzepatide (MTD),1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Neuropathy peripheral,1.5 mg Dulaglutide,1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Paraesthesia,Tirzepatide (MTD),1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Paraesthesia,1.5 mg Dulaglutide,0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Polyneuropathy,Tirzepatide (MTD),0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Polyneuropathy,1.5 mg Dulaglutide,2,6647
+dulaglutide,NCT04255433,5,seriousEvents,Trigeminal neuralgia,Tirzepatide (MTD),0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Trigeminal neuralgia,1.5 mg Dulaglutide,1,6647
+dulaglutide,NCT04255433,5,seriousEvents,Palmar-plantar erythrodysaesthesia syndrome,Tirzepatide (MTD),0,6647
+dulaglutide,NCT04255433,5,seriousEvents,Palmar-plantar erythrodysaesthesia syndrome,1.5 mg Dulaglutide,1,6647
+dulaglutide,NCT01301092,5,otherEvents,Dysaesthesia,Part A: 0.1 mg IV LY2189265,0,6
+dulaglutide,NCT01301092,5,otherEvents,Dysaesthesia,Part B: 0.1 mg IV LY2189265,0,16
+dulaglutide,NCT01301092,5,otherEvents,Dysaesthesia,Part B: 1.5 mg SC LY2189265,1,16
+dulaglutide,NCT01301092,5,otherEvents,Dysaesthesia,Part C: 0.75 mg IM LY2189265,0,8
+dulaglutide,NCT01301092,5,otherEvents,Dysaesthesia,Part C: 0.75 mg SC LY2189265,0,8
+dulaglutide,NCT00734474,5,seriousEvents,Demyelinating polyneuropathy,3.0 mg LY2189265,0,15
+dulaglutide,NCT00734474,5,seriousEvents,Demyelinating polyneuropathy,2.0 mg LY2189265,0,30
+dulaglutide,NCT00734474,5,seriousEvents,Demyelinating polyneuropathy,1.5 mg LY2189265,1,304
+dulaglutide,NCT00734474,5,seriousEvents,Demyelinating polyneuropathy,1.0 mg LY2189265,0,10
+dulaglutide,NCT00734474,5,seriousEvents,Demyelinating polyneuropathy,0.75 mg LY2189265,0,302
+dulaglutide,NCT00734474,5,seriousEvents,Demyelinating polyneuropathy,0.5 mg LY2189265,0,25
+dulaglutide,NCT00734474,5,seriousEvents,Demyelinating polyneuropathy,0.25 mg LY2189265,0,24
+dulaglutide,NCT00734474,5,seriousEvents,Demyelinating polyneuropathy,Sitagliptin,0,315
+dulaglutide,NCT00734474,5,seriousEvents,Demyelinating polyneuropathy,Placebo/Sitagliptin (Baseline Through 104 Weeks),0,177
+dulaglutide,NCT01191268,3,seriousEvents,Carpal tunnel syndrome,1.5 mg LY2189265,0,295
+dulaglutide,NCT01191268,3,seriousEvents,Carpal tunnel syndrome,0.75 mg LY2189265,0,293
+dulaglutide,NCT01191268,3,seriousEvents,Carpal tunnel syndrome,Insulin Glargine,1,296
+dulaglutide,NCT01191268,3,seriousEvents,Unilateral carpal tunnel syndrome,1.5 mg LY2189265,0,295
+dulaglutide,NCT01191268,3,seriousEvents,Unilateral carpal tunnel syndrome,0.75 mg LY2189265,0,293
+dulaglutide,NCT01191268,3,seriousEvents,Unilateral carpal tunnel syndrome,Insulin Glargine,1,296
+dulaglutide,NCT01624259,5,seriousEvents,Polyneuropathy,1.5 mg LY2189265,0,299
+dulaglutide,NCT01624259,5,seriousEvents,Polyneuropathy,1.8 mg Liraglutide,1,300
+dulaglutide,NCT01584232,0,otherEvents,Diabetic neuropathy,LY2189265 + OAM,0,181
+dulaglutide,NCT01584232,0,otherEvents,Diabetic neuropathy,Insulin Glargine + OAM,1,180
+dulaglutide,NCT01584232,0,otherEvents,Hypoaesthesia,LY2189265 + OAM,0,181
+dulaglutide,NCT01584232,0,otherEvents,Hypoaesthesia,Insulin Glargine + OAM,2,180
+dulaglutide,NCT03495102,5,seriousEvents,Diabetic mononeuropathy,Dulaglutide 1.5 mg,0,612
+dulaglutide,NCT03495102,5,seriousEvents,Diabetic mononeuropathy,Dulaglutide 3 mg,0,616
+dulaglutide,NCT03495102,5,seriousEvents,Diabetic mononeuropathy,Dulaglutide 4.5 mg,1,614
+dulaglutide,NCT03495102,5,seriousEvents,Neuralgia,Dulaglutide 1.5 mg,1,612
+dulaglutide,NCT03495102,5,seriousEvents,Neuralgia,Dulaglutide 3 mg,0,616
+dulaglutide,NCT03495102,5,seriousEvents,Neuralgia,Dulaglutide 4.5 mg,0,614
+dulaglutide,NCT01126580,4,seriousEvents,Hypoaesthesia,1.5 mg LY2189265,0,269
+dulaglutide,NCT01126580,4,seriousEvents,Hypoaesthesia,0.75 mg LY2189265,1,270
+dulaglutide,NCT01126580,4,seriousEvents,Hypoaesthesia,Metformin,0,268
+dulaglutide,NCT01408888,3,otherEvents,Paraesthesia,LY2189265,0,26
+dulaglutide,NCT01408888,3,otherEvents,Paraesthesia,Sitagliptin,0,29
+dulaglutide,NCT01408888,3,otherEvents,Paraesthesia,Sitagliptin + LY2189265,1,29
+dulaglutide,NCT00791479,3,otherEvents,Hypoaesthesia,0.1 Milligrams (mg) LY2189265,2,35
+dulaglutide,NCT00791479,3,otherEvents,Hypoaesthesia,0.5 Milligrams (mg) LY2189265,0,34
+dulaglutide,NCT00791479,3,otherEvents,Hypoaesthesia,1.0 Milligrams (mg) LY2189265,0,34
+dulaglutide,NCT00791479,3,otherEvents,Hypoaesthesia,1.5 Milligrams (mg) LY2189265,0,29
+dulaglutide,NCT00791479,3,otherEvents,Hypoaesthesia,3.0 Milligrams (mg) LY2189265,0,3
+dulaglutide,NCT00791479,3,otherEvents,Hypoaesthesia,Placebo,0,32
+dulaglutide,NCT00791479,3,otherEvents,Neuropathy peripheral,0.1 Milligrams (mg) LY2189265,0,35
+dulaglutide,NCT00791479,3,otherEvents,Neuropathy peripheral,0.5 Milligrams (mg) LY2189265,0,34
+dulaglutide,NCT00791479,3,otherEvents,Neuropathy peripheral,1.0 Milligrams (mg) LY2189265,0,34
+dulaglutide,NCT00791479,3,otherEvents,Neuropathy peripheral,1.5 Milligrams (mg) LY2189265,0,29
+dulaglutide,NCT00791479,3,otherEvents,Neuropathy peripheral,3.0 Milligrams (mg) LY2189265,0,3
+dulaglutide,NCT00791479,3,otherEvents,Neuropathy peripheral,Placebo,1,32
+dulaglutide,NCT01432938,3,otherEvents,Paraesthesia,Warfarin Alone,0,28
+dulaglutide,NCT01432938,3,otherEvents,Paraesthesia,Dulaglutide Alone,1,26
+dulaglutide,NCT01432938,3,otherEvents,Paraesthesia,Dulaglutide + Warfarin,0,25
+dulaglutide,NCT01644500,0,seriousEvents,Diabetic neuropathy,1.5 mg Dulaglutide,0,244
+dulaglutide,NCT01644500,0,seriousEvents,Diabetic neuropathy,0.75 mg Dulaglutide,0,248
+dulaglutide,NCT01644500,0,seriousEvents,Diabetic neuropathy,Glimepiride,1,243
+dulaglutide,NCT01644500,0,otherEvents,Diabetic neuropathy,1.5 mg Dulaglutide,0,244
+dulaglutide,NCT01644500,0,otherEvents,Diabetic neuropathy,0.75 mg Dulaglutide,0,248
+dulaglutide,NCT01644500,0,otherEvents,Diabetic neuropathy,Glimepiride,1,243
+dulaglutide,NCT01644500,0,otherEvents,Hypoaesthesia,1.5 mg Dulaglutide,0,244
+dulaglutide,NCT01644500,0,otherEvents,Hypoaesthesia,0.75 mg Dulaglutide,1,248
+dulaglutide,NCT01644500,0,otherEvents,Hypoaesthesia,Glimepiride,2,243
+dulaglutide,NCT01644500,0,otherEvents,Neuropathy peripheral,1.5 mg Dulaglutide,1,244
+dulaglutide,NCT01644500,0,otherEvents,Neuropathy peripheral,0.75 mg Dulaglutide,0,248
+dulaglutide,NCT01644500,0,otherEvents,Neuropathy peripheral,Glimepiride,0,243
+dulaglutide,NCT01001104,2,otherEvents,Intercostal neuralgia,Placebo,0,37
+dulaglutide,NCT01001104,2,otherEvents,Intercostal neuralgia,0.25 mg LY2189265,0,36
+dulaglutide,NCT01001104,2,otherEvents,Intercostal neuralgia,0.5 mg LY2189265,1,37
+dulaglutide,NCT01001104,2,otherEvents,Intercostal neuralgia,0.75 mg LY2189265,0,35
+dulaglutide,NCT02648204,5,seriousEvents,Carpal tunnel syndrome,Semaglutide 0.5 mg,0,301
+dulaglutide,NCT02648204,5,seriousEvents,Carpal tunnel syndrome,Semaglutide 1.0 mg,0,300
+dulaglutide,NCT02648204,5,seriousEvents,Carpal tunnel syndrome,Dulaglutide 0.75 mg,2,299
+dulaglutide,NCT02648204,5,seriousEvents,Carpal tunnel syndrome,Dulaglutide 1.5 mg,0,299
+dulaglutide,NCT02648204,5,seriousEvents,Diabetic neuropathy,Semaglutide 0.5 mg,0,301
+dulaglutide,NCT02648204,5,seriousEvents,Diabetic neuropathy,Semaglutide 1.0 mg,0,300
+dulaglutide,NCT02648204,5,seriousEvents,Diabetic neuropathy,Dulaglutide 0.75 mg,1,299
+dulaglutide,NCT02648204,5,seriousEvents,Diabetic neuropathy,Dulaglutide 1.5 mg,0,299
+dulaglutide,NCT02648204,5,seriousEvents,Paraesthesia,Semaglutide 0.5 mg,0,301
+dulaglutide,NCT02648204,5,seriousEvents,Paraesthesia,Semaglutide 1.0 mg,0,300
+dulaglutide,NCT02648204,5,seriousEvents,Paraesthesia,Dulaglutide 0.75 mg,1,299
+dulaglutide,NCT02648204,5,seriousEvents,Paraesthesia,Dulaglutide 1.5 mg,0,299
+dulaglutide,NCT01468181,0,otherEvents,Optic ischaemic neuropathy,LY2189265 + SU,0,131
+dulaglutide,NCT01468181,0,otherEvents,Optic ischaemic neuropathy,LY2189265 + BG,0,61
+dulaglutide,NCT01468181,0,otherEvents,Optic ischaemic neuropathy,LY2189265 + a-GI,0,65
+dulaglutide,NCT01468181,0,otherEvents,Optic ischaemic neuropathy,LY2189265 + TZD,1,66
+dulaglutide,NCT01468181,0,otherEvents,Optic ischaemic neuropathy,LY2189265 + Glinides,0,71
+dulaglutide,NCT01468181,0,otherEvents,Diabetic neuropathy,LY2189265 + SU,0,131
+dulaglutide,NCT01468181,0,otherEvents,Diabetic neuropathy,LY2189265 + BG,0,61
+dulaglutide,NCT01468181,0,otherEvents,Diabetic neuropathy,LY2189265 + a-GI,1,65
+dulaglutide,NCT01468181,0,otherEvents,Diabetic neuropathy,LY2189265 + TZD,1,66
+dulaglutide,NCT01468181,0,otherEvents,Diabetic neuropathy,LY2189265 + Glinides,0,71
+dulaglutide,NCT01468181,0,otherEvents,Hypoaesthesia,LY2189265 + SU,1,131
+dulaglutide,NCT01468181,0,otherEvents,Hypoaesthesia,LY2189265 + BG,0,61
+dulaglutide,NCT01468181,0,otherEvents,Hypoaesthesia,LY2189265 + a-GI,0,65
+dulaglutide,NCT01468181,0,otherEvents,Hypoaesthesia,LY2189265 + TZD,0,66
+dulaglutide,NCT01468181,0,otherEvents,Hypoaesthesia,LY2189265 + Glinides,0,71
+dulaglutide,NCT01468181,0,otherEvents,Neuralgia,LY2189265 + SU,1,131
+dulaglutide,NCT01468181,0,otherEvents,Neuralgia,LY2189265 + BG,0,61
+dulaglutide,NCT01468181,0,otherEvents,Neuralgia,LY2189265 + a-GI,0,65
+dulaglutide,NCT01468181,0,otherEvents,Neuralgia,LY2189265 + TZD,0,66
+dulaglutide,NCT01468181,0,otherEvents,Neuralgia,LY2189265 + Glinides,0,71
+dulaglutide,NCT01468181,0,otherEvents,Trigeminal neuralgia,LY2189265 + SU,0,131
+dulaglutide,NCT01468181,0,otherEvents,Trigeminal neuralgia,LY2189265 + BG,0,61
+dulaglutide,NCT01468181,0,otherEvents,Trigeminal neuralgia,LY2189265 + a-GI,0,65
+dulaglutide,NCT01468181,0,otherEvents,Trigeminal neuralgia,LY2189265 + TZD,1,66
+dulaglutide,NCT01468181,0,otherEvents,Trigeminal neuralgia,LY2189265 + Glinides,0,71
+dulaglutide,NCT04515576,5,otherEvents,Paraesthesia,Placebo,0,7
+dulaglutide,NCT04515576,5,otherEvents,Paraesthesia,1.5 mg Dulaglutide QW,0,8
+dulaglutide,NCT04515576,5,otherEvents,Paraesthesia,0.3 mg LY3493269 QW,0,8
+dulaglutide,NCT04515576,5,otherEvents,Paraesthesia,1 mg LY3493269 QW,0,8
+dulaglutide,NCT04515576,5,otherEvents,Paraesthesia,0.75/1.5/3 mg LY3493269 QW,0,11
+dulaglutide,NCT04515576,5,otherEvents,Paraesthesia,1.5/3/4/5 mg LY3493269 QW,1,14
+dulaglutide,NCT04515576,5,otherEvents,Sensitive skin,Placebo,0,7
+dulaglutide,NCT04515576,5,otherEvents,Sensitive skin,1.5 mg Dulaglutide QW,0,8
+dulaglutide,NCT04515576,5,otherEvents,Sensitive skin,0.3 mg LY3493269 QW,0,8
+dulaglutide,NCT04515576,5,otherEvents,Sensitive skin,1 mg LY3493269 QW,0,8
+dulaglutide,NCT04515576,5,otherEvents,Sensitive skin,0.75/1.5/3 mg LY3493269 QW,0,11
+dulaglutide,NCT04515576,5,otherEvents,Sensitive skin,1.5/3/4/5 mg LY3493269 QW,4,14
+dulaglutide,NCT04515576,5,otherEvents,Skin burning sensation,Placebo,0,7
+dulaglutide,NCT04515576,5,otherEvents,Skin burning sensation,1.5 mg Dulaglutide QW,0,8
+dulaglutide,NCT04515576,5,otherEvents,Skin burning sensation,0.3 mg LY3493269 QW,0,8
+dulaglutide,NCT04515576,5,otherEvents,Skin burning sensation,1 mg LY3493269 QW,3,8
+dulaglutide,NCT04515576,5,otherEvents,Skin burning sensation,0.75/1.5/3 mg LY3493269 QW,7,11
+dulaglutide,NCT04515576,5,otherEvents,Skin burning sensation,1.5/3/4/5 mg LY3493269 QW,7,14
+dulaglutide,NCT04591626,1,otherEvents,Diabetic neuropathy,1.5 mg Dulaglutide,0,144
+dulaglutide,NCT04591626,1,otherEvents,Diabetic neuropathy,Placebo,2,147
+dulaglutide,NCT04591626,1,otherEvents,Hypoaesthesia,1.5 mg Dulaglutide,1,144
+dulaglutide,NCT04591626,1,otherEvents,Hypoaesthesia,Placebo,2,147
+dulaglutide,NCT01648582,0,otherEvents,Diabetic autonomic neuropathy,1.5 mg Dulaglutide,0,258
+dulaglutide,NCT01648582,0,otherEvents,Diabetic autonomic neuropathy,0.75 mg Dulaglutide,1,257
+dulaglutide,NCT01648582,0,otherEvents,Diabetic autonomic neuropathy,Insulin Glargine,0,253
+dulaglutide,NCT01648582,0,otherEvents,Diabetic neuropathy,1.5 mg Dulaglutide,1,258
+dulaglutide,NCT01648582,0,otherEvents,Diabetic neuropathy,0.75 mg Dulaglutide,2,257
+dulaglutide,NCT01648582,0,otherEvents,Diabetic neuropathy,Insulin Glargine,2,253
+dulaglutide,NCT01648582,0,otherEvents,Hypoaesthesia,1.5 mg Dulaglutide,3,258
+dulaglutide,NCT01648582,0,otherEvents,Hypoaesthesia,0.75 mg Dulaglutide,1,257
+dulaglutide,NCT01648582,0,otherEvents,Hypoaesthesia,Insulin Glargine,5,253
+dulaglutide,NCT01648582,0,otherEvents,Neuropathy peripheral,1.5 mg Dulaglutide,1,258
+dulaglutide,NCT01648582,0,otherEvents,Neuropathy peripheral,0.75 mg Dulaglutide,0,257
+dulaglutide,NCT01648582,0,otherEvents,Neuropathy peripheral,Insulin Glargine,0,253
+dulaglutide,NCT01648582,0,otherEvents,Paraesthesia,1.5 mg Dulaglutide,1,258
+dulaglutide,NCT01648582,0,otherEvents,Paraesthesia,0.75 mg Dulaglutide,0,257
+dulaglutide,NCT01648582,0,otherEvents,Paraesthesia,Insulin Glargine,0,253
+dulaglutide,NCT04809220,0,otherEvents,Diabetic neuropathy,Dulaglutide 1.5 mg,4,391
+dulaglutide,NCT04809220,0,otherEvents,Diabetic neuropathy,Dulaglutide 0.75 mg,0,195
+dulaglutide,NCT04809220,0,otherEvents,Hypoaesthesia,Dulaglutide 1.5 mg,6,391
+dulaglutide,NCT04809220,0,otherEvents,Hypoaesthesia,Dulaglutide 0.75 mg,0,195
+dulaglutide,NCT04809220,0,otherEvents,Intercostal neuralgia,Dulaglutide 1.5 mg,1,391
+dulaglutide,NCT04809220,0,otherEvents,Intercostal neuralgia,Dulaglutide 0.75 mg,0,195
+dulaglutide,NCT04809220,0,otherEvents,Post herpetic neuralgia,Dulaglutide 1.5 mg,1,391
+dulaglutide,NCT04809220,0,otherEvents,Post herpetic neuralgia,Dulaglutide 0.75 mg,0,195
+dulaglutide,NCT03861052,0,otherEvents,Carpal tunnel syndrome,5 mg Tirzepatide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Carpal tunnel syndrome,10 mg Tirzepatide,1,158
+dulaglutide,NCT03861052,0,otherEvents,Carpal tunnel syndrome,15 mg Tirzepatide,0,160
+dulaglutide,NCT03861052,0,otherEvents,Carpal tunnel syndrome,0.75 mg Dulaglutide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Hypoaesthesia,5 mg Tirzepatide,2,159
+dulaglutide,NCT03861052,0,otherEvents,Hypoaesthesia,10 mg Tirzepatide,2,158
+dulaglutide,NCT03861052,0,otherEvents,Hypoaesthesia,15 mg Tirzepatide,1,160
+dulaglutide,NCT03861052,0,otherEvents,Hypoaesthesia,0.75 mg Dulaglutide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Neuralgia,5 mg Tirzepatide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Neuralgia,10 mg Tirzepatide,0,158
+dulaglutide,NCT03861052,0,otherEvents,Neuralgia,15 mg Tirzepatide,1,160
+dulaglutide,NCT03861052,0,otherEvents,Neuralgia,0.75 mg Dulaglutide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Paraesthesia,5 mg Tirzepatide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Paraesthesia,10 mg Tirzepatide,2,158
+dulaglutide,NCT03861052,0,otherEvents,Paraesthesia,15 mg Tirzepatide,1,160
+dulaglutide,NCT03861052,0,otherEvents,Paraesthesia,0.75 mg Dulaglutide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Trigeminal neuralgia,5 mg Tirzepatide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Trigeminal neuralgia,10 mg Tirzepatide,1,158
+dulaglutide,NCT03861052,0,otherEvents,Trigeminal neuralgia,15 mg Tirzepatide,1,160
+dulaglutide,NCT03861052,0,otherEvents,Trigeminal neuralgia,0.75 mg Dulaglutide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Sensitive skin,5 mg Tirzepatide,0,159
+dulaglutide,NCT03861052,0,otherEvents,Sensitive skin,10 mg Tirzepatide,0,158
+dulaglutide,NCT03861052,0,otherEvents,Sensitive skin,15 mg Tirzepatide,1,160
+dulaglutide,NCT03861052,0,otherEvents,Sensitive skin,0.75 mg Dulaglutide,0,159
+dulaglutide,NCT01250834,3,otherEvents,Paraesthesia,40 mg Atorvastatin Alone,0,27
+dulaglutide,NCT01250834,3,otherEvents,Paraesthesia,1.5 mg LY2189265,0,27
+dulaglutide,NCT01250834,3,otherEvents,Paraesthesia,1.5 mg LY2189265 + 40 mg Atorvastatin,1,27
+dulaglutide,NCT02787551,5,seriousEvents,Diabetic Neuropathy,Fixed Ratio Combination,0,255
+dulaglutide,NCT02787551,5,seriousEvents,Diabetic Neuropathy,GLP-1 Receptor Agonist,1,256
+dulaglutide,NCT02787551,5,seriousEvents,Diabetic Neuropathy,Fixed Ratio Combination Whole Study Period,0,206
+retatrutide,NCT04881760,5,otherEvents,Allodynia,Placebo,0,70
+retatrutide,NCT04881760,5,otherEvents,Allodynia,1 mg LY3437943,0,69
+retatrutide,NCT04881760,5,otherEvents,Allodynia,4 mg LY3437943 (2 mg),0,33
+retatrutide,NCT04881760,5,otherEvents,Allodynia,4 mg LY3437943,0,33
+retatrutide,NCT04881760,5,otherEvents,Allodynia,8 mg LY3437943 (2 mg),0,35
+retatrutide,NCT04881760,5,otherEvents,Allodynia,8 mg LY3437943 (4 mg),0,35
+retatrutide,NCT04881760,5,otherEvents,Allodynia,12 mg LY3437943 (2 mg),4,62
+retatrutide,NCT04881760,5,otherEvents,Hyperaesthesia,Placebo,1,70
+retatrutide,NCT04881760,5,otherEvents,Hyperaesthesia,1 mg LY3437943,0,69
+retatrutide,NCT04881760,5,otherEvents,Hyperaesthesia,4 mg LY3437943 (2 mg),2,33
+retatrutide,NCT04881760,5,otherEvents,Hyperaesthesia,4 mg LY3437943,1,33
+retatrutide,NCT04881760,5,otherEvents,Hyperaesthesia,8 mg LY3437943 (2 mg),1,35
+retatrutide,NCT04881760,5,otherEvents,Hyperaesthesia,8 mg LY3437943 (4 mg),1,35
+retatrutide,NCT04881760,5,otherEvents,Hyperaesthesia,12 mg LY3437943 (2 mg),2,62
+retatrutide,NCT04881760,5,otherEvents,Sensitive skin,Placebo,0,70
+retatrutide,NCT04881760,5,otherEvents,Sensitive skin,1 mg LY3437943,0,69
+retatrutide,NCT04881760,5,otherEvents,Sensitive skin,4 mg LY3437943 (2 mg),0,33
+retatrutide,NCT04881760,5,otherEvents,Sensitive skin,4 mg LY3437943,1,33
+retatrutide,NCT04881760,5,otherEvents,Sensitive skin,8 mg LY3437943 (2 mg),0,35
+retatrutide,NCT04881760,5,otherEvents,Sensitive skin,8 mg LY3437943 (4 mg),2,35
+retatrutide,NCT04881760,5,otherEvents,Sensitive skin,12 mg LY3437943 (2 mg),2,62
+orforglipron,NCT05931380,0,otherEvents,Dysaesthesia,Placebo QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Dysaesthesia,6 mg Orforglipron QD,0,61
+orforglipron,NCT05931380,0,otherEvents,Dysaesthesia,12 mg Orforglipron QD,0,57
+orforglipron,NCT05931380,0,otherEvents,Dysaesthesia,36 mg Orforglipron QD,1,60
+orforglipron,NCT05931380,0,otherEvents,Hypoaesthesia,Placebo QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Hypoaesthesia,6 mg Orforglipron QD,2,61
+orforglipron,NCT05931380,0,otherEvents,Hypoaesthesia,12 mg Orforglipron QD,0,57
+orforglipron,NCT05931380,0,otherEvents,Hypoaesthesia,36 mg Orforglipron QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Neuralgia,Placebo QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Neuralgia,6 mg Orforglipron QD,0,61
+orforglipron,NCT05931380,0,otherEvents,Neuralgia,12 mg Orforglipron QD,0,57
+orforglipron,NCT05931380,0,otherEvents,Neuralgia,36 mg Orforglipron QD,1,60
+orforglipron,NCT05931380,0,otherEvents,Neuropathy peripheral,Placebo QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Neuropathy peripheral,6 mg Orforglipron QD,0,61
+orforglipron,NCT05931380,0,otherEvents,Neuropathy peripheral,12 mg Orforglipron QD,0,57
+orforglipron,NCT05931380,0,otherEvents,Neuropathy peripheral,36 mg Orforglipron QD,2,60
+orforglipron,NCT05931380,0,otherEvents,Occipital neuralgia,Placebo QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Occipital neuralgia,6 mg Orforglipron QD,1,61
+orforglipron,NCT05931380,0,otherEvents,Occipital neuralgia,12 mg Orforglipron QD,0,57
+orforglipron,NCT05931380,0,otherEvents,Occipital neuralgia,36 mg Orforglipron QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Trigeminal neuralgia,Placebo QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Trigeminal neuralgia,6 mg Orforglipron QD,0,61
+orforglipron,NCT05931380,0,otherEvents,Trigeminal neuralgia,12 mg Orforglipron QD,1,57
+orforglipron,NCT05931380,0,otherEvents,Trigeminal neuralgia,36 mg Orforglipron QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Skin burning sensation,Placebo QD,0,60
+orforglipron,NCT05931380,0,otherEvents,Skin burning sensation,6 mg Orforglipron QD,0,61
+orforglipron,NCT05931380,0,otherEvents,Skin burning sensation,12 mg Orforglipron QD,0,57
+orforglipron,NCT05931380,0,otherEvents,Skin burning sensation,36 mg Orforglipron QD,1,60
+orforglipron,NCT05048719,5,otherEvents,Paraesthesia,Placebo,1,55
+orforglipron,NCT05048719,5,otherEvents,Paraesthesia,3 mg LY3502970,0,51
+orforglipron,NCT05048719,5,otherEvents,Paraesthesia,12 mg LY3502970,0,56
+orforglipron,NCT05048719,5,otherEvents,Paraesthesia,24 mg LY3502970,1,47
+orforglipron,NCT05048719,5,otherEvents,Paraesthesia,36 mg LY3502970 - 1,0,27
+orforglipron,NCT05048719,5,otherEvents,Paraesthesia,36 mg LY3502970 - 2,0,34
+orforglipron,NCT05048719,5,otherEvents,Paraesthesia,45 mg LY3502970 - 1,0,31
+orforglipron,NCT05048719,5,otherEvents,Paraesthesia,45 mg LY3502970 - 2,2,32
+orforglipron,NCT05048719,5,otherEvents,Paraesthesia,1.5 mg Dulaglutide,0,50
+orforglipron,NCT06023095,5,otherEvents,Paraesthesia,LY3502970 (Cohort 1),0,10
+orforglipron,NCT06023095,5,otherEvents,Paraesthesia,LY3502970 (Cohort 2),1,10
+orforglipron,NCT06023095,5,otherEvents,Paraesthesia,Placebo,0,4
+orforglipron,NCT06010004,0,otherEvents,Diabetic neuropathy,3 mg Orforglipron,1,132
+orforglipron,NCT06010004,0,otherEvents,Diabetic neuropathy,12 mg Orforglipron,0,135
+orforglipron,NCT06010004,0,otherEvents,Diabetic neuropathy,36 mg Orforglipron,1,134
+orforglipron,NCT06010004,0,otherEvents,Hyperaesthesia,3 mg Orforglipron,0,132
+orforglipron,NCT06010004,0,otherEvents,Hyperaesthesia,12 mg Orforglipron,0,135
+orforglipron,NCT06010004,0,otherEvents,Hyperaesthesia,36 mg Orforglipron,2,134
+orforglipron,NCT06010004,0,otherEvents,Hypoaesthesia,3 mg Orforglipron,0,132
+orforglipron,NCT06010004,0,otherEvents,Hypoaesthesia,12 mg Orforglipron,0,135
+orforglipron,NCT06010004,0,otherEvents,Hypoaesthesia,36 mg Orforglipron,1,134
+orforglipron,NCT06010004,0,otherEvents,Neuropathy peripheral,3 mg Orforglipron,0,132
+orforglipron,NCT06010004,0,otherEvents,Neuropathy peripheral,12 mg Orforglipron,1,135
+orforglipron,NCT06010004,0,otherEvents,Neuropathy peripheral,36 mg Orforglipron,0,134
+orforglipron,NCT06010004,0,otherEvents,Paraesthesia,3 mg Orforglipron,0,132
+orforglipron,NCT06010004,0,otherEvents,Paraesthesia,12 mg Orforglipron,0,135
+orforglipron,NCT06010004,0,otherEvents,Paraesthesia,36 mg Orforglipron,1,134
+orforglipron,NCT06010004,0,otherEvents,Sensitive skin,3 mg Orforglipron,0,132
+orforglipron,NCT06010004,0,otherEvents,Sensitive skin,12 mg Orforglipron,0,135
+orforglipron,NCT06010004,0,otherEvents,Sensitive skin,36 mg Orforglipron,2,134
+orforglipron,NCT06192108,0,seriousEvents,Optic ischaemic neuropathy,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,seriousEvents,Optic ischaemic neuropathy,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,seriousEvents,Optic ischaemic neuropathy,Orforglipron 36 mg,1,241
+orforglipron,NCT06192108,0,seriousEvents,Optic ischaemic neuropathy,Dapagliflozin 10 mg,0,240
+orforglipron,NCT06192108,0,seriousEvents,Diabetic neuropathy,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,seriousEvents,Diabetic neuropathy,Orforglipron 12 mg,1,241
+orforglipron,NCT06192108,0,seriousEvents,Diabetic neuropathy,Orforglipron 36 mg,0,241
+orforglipron,NCT06192108,0,seriousEvents,Diabetic neuropathy,Dapagliflozin 10 mg,0,240
+orforglipron,NCT06192108,0,seriousEvents,Hypoaesthesia,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,seriousEvents,Hypoaesthesia,Orforglipron 12 mg,1,241
+orforglipron,NCT06192108,0,seriousEvents,Hypoaesthesia,Orforglipron 36 mg,0,241
+orforglipron,NCT06192108,0,seriousEvents,Hypoaesthesia,Dapagliflozin 10 mg,0,240
+orforglipron,NCT06192108,0,seriousEvents,Neuralgia,Orforglipron 3 mg,1,240
+orforglipron,NCT06192108,0,seriousEvents,Neuralgia,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,seriousEvents,Neuralgia,Orforglipron 36 mg,0,241
+orforglipron,NCT06192108,0,seriousEvents,Neuralgia,Dapagliflozin 10 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Neuropathic arthropathy,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Neuropathic arthropathy,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Neuropathic arthropathy,Orforglipron 36 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Neuropathic arthropathy,Dapagliflozin 10 mg,1,240
+orforglipron,NCT06192108,0,otherEvents,Burning sensation,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Burning sensation,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Burning sensation,Orforglipron 36 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Burning sensation,Dapagliflozin 10 mg,1,240
+orforglipron,NCT06192108,0,otherEvents,Carpal tunnel syndrome,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Carpal tunnel syndrome,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Carpal tunnel syndrome,Orforglipron 36 mg,1,241
+orforglipron,NCT06192108,0,otherEvents,Carpal tunnel syndrome,Dapagliflozin 10 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Diabetic neuropathy,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Diabetic neuropathy,Orforglipron 12 mg,2,241
+orforglipron,NCT06192108,0,otherEvents,Diabetic neuropathy,Orforglipron 36 mg,1,241
+orforglipron,NCT06192108,0,otherEvents,Diabetic neuropathy,Dapagliflozin 10 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Hyperaesthesia,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Hyperaesthesia,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Hyperaesthesia,Orforglipron 36 mg,3,241
+orforglipron,NCT06192108,0,otherEvents,Hyperaesthesia,Dapagliflozin 10 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Hypoaesthesia,Orforglipron 3 mg,1,240
+orforglipron,NCT06192108,0,otherEvents,Hypoaesthesia,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Hypoaesthesia,Orforglipron 36 mg,2,241
+orforglipron,NCT06192108,0,otherEvents,Hypoaesthesia,Dapagliflozin 10 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Neuropathy peripheral,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Neuropathy peripheral,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Neuropathy peripheral,Orforglipron 36 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Neuropathy peripheral,Dapagliflozin 10 mg,1,240
+orforglipron,NCT06192108,0,otherEvents,Paraesthesia,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Paraesthesia,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Paraesthesia,Orforglipron 36 mg,3,241
+orforglipron,NCT06192108,0,otherEvents,Paraesthesia,Dapagliflozin 10 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Trigeminal neuralgia,Orforglipron 3 mg,0,240
+orforglipron,NCT06192108,0,otherEvents,Trigeminal neuralgia,Orforglipron 12 mg,0,241
+orforglipron,NCT06192108,0,otherEvents,Trigeminal neuralgia,Orforglipron 36 mg,1,241
+orforglipron,NCT06192108,0,otherEvents,Trigeminal neuralgia,Dapagliflozin 10 mg,0,240
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part A - 2 mg Capsule,0,12
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part A - 4 mg Capsule,0,12
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part A - 8 mg Capsule,0,12
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part A - 16 mg Capsule,1,11
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part A - 16 mg Prototype 1 Tablet,0,10
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part A - 16 mg Prototype 2 Tablet,1,10
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part B - 2 mg Capsule,0,14
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part B - 4 mg Capsule,0,14
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part B - 8 mg Capsule,0,14
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part B -16 mg Prototype 2 Tablet/Fasted,0,14
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part B - 16 mg Prototype 2 Tablet/Fed,0,12
+orforglipron,NCT05051566,0,otherEvents,Paraesthesia oral,Part B - 16 mg Prototype 2 Tablet + PPI,0,12
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part A - 2 mg Capsule,0,12
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part A - 4 mg Capsule,0,12
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part A - 8 mg Capsule,0,12
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part A - 16 mg Capsule,0,11
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part A - 16 mg Prototype 1 Tablet,0,10
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part A - 16 mg Prototype 2 Tablet,0,10
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part B - 2 mg Capsule,1,14
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part B - 4 mg Capsule,0,14
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part B - 8 mg Capsule,0,14
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part B -16 mg Prototype 2 Tablet/Fasted,1,14
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part B - 16 mg Prototype 2 Tablet/Fed,0,12
+orforglipron,NCT05051566,0,otherEvents,Hyperaesthesia,Part B - 16 mg Prototype 2 Tablet + PPI,0,12
+orforglipron,NCT05971940,0,otherEvents,Paraesthesia oral,Placebo,0,138
+orforglipron,NCT05971940,0,otherEvents,Paraesthesia oral,3 mg Orforglipron,0,143
+orforglipron,NCT05971940,0,otherEvents,Paraesthesia oral,12 mg Orforglipron,1,137
+orforglipron,NCT05971940,0,otherEvents,Paraesthesia oral,36 mg Orforglipron,0,141
+orforglipron,NCT05971940,0,otherEvents,Burning sensation,Placebo,0,138
+orforglipron,NCT05971940,0,otherEvents,Burning sensation,3 mg Orforglipron,1,143
+orforglipron,NCT05971940,0,otherEvents,Burning sensation,12 mg Orforglipron,0,137
+orforglipron,NCT05971940,0,otherEvents,Burning sensation,36 mg Orforglipron,1,141
+orforglipron,NCT05971940,0,otherEvents,Diabetic neuropathy,Placebo,1,138
+orforglipron,NCT05971940,0,otherEvents,Diabetic neuropathy,3 mg Orforglipron,0,143
+orforglipron,NCT05971940,0,otherEvents,Diabetic neuropathy,12 mg Orforglipron,0,137
+orforglipron,NCT05971940,0,otherEvents,Diabetic neuropathy,36 mg Orforglipron,0,141
+orforglipron,NCT05971940,0,otherEvents,Hypoaesthesia,Placebo,0,138
+orforglipron,NCT05971940,0,otherEvents,Hypoaesthesia,3 mg Orforglipron,0,143
+orforglipron,NCT05971940,0,otherEvents,Hypoaesthesia,12 mg Orforglipron,1,137
+orforglipron,NCT05971940,0,otherEvents,Hypoaesthesia,36 mg Orforglipron,3,141
+orforglipron,NCT05971940,0,otherEvents,Neuralgia,Placebo,0,138
+orforglipron,NCT05971940,0,otherEvents,Neuralgia,3 mg Orforglipron,0,143
+orforglipron,NCT05971940,0,otherEvents,Neuralgia,12 mg Orforglipron,1,137
+orforglipron,NCT05971940,0,otherEvents,Neuralgia,36 mg Orforglipron,0,141
+orforglipron,NCT05971940,0,otherEvents,Paraesthesia,Placebo,0,138
+orforglipron,NCT05971940,0,otherEvents,Paraesthesia,3 mg Orforglipron,1,143
+orforglipron,NCT05971940,0,otherEvents,Paraesthesia,12 mg Orforglipron,0,137
+orforglipron,NCT05971940,0,otherEvents,Paraesthesia,36 mg Orforglipron,0,141
+orforglipron,NCT05971940,0,otherEvents,Skin burning sensation,Placebo,0,138
+orforglipron,NCT05971940,0,otherEvents,Skin burning sensation,3 mg Orforglipron,1,143
+orforglipron,NCT05971940,0,otherEvents,Skin burning sensation,12 mg Orforglipron,0,137
+orforglipron,NCT05971940,0,otherEvents,Skin burning sensation,36 mg Orforglipron,0,141
+orforglipron,NCT06704763,0,otherEvents,Paraesthesia,0.2 mg Midazolam (Day -1),0,27
+orforglipron,NCT06704763,0,otherEvents,Paraesthesia,1 mg Orforglipron (Days 1 to 4),1,27
+orforglipron,NCT06704763,0,otherEvents,Paraesthesia,200 mg Quinidine BID (Days 5 to 6),0,27
+orforglipron,NCT06704763,0,otherEvents,Paraesthesia,200 mg Quinidine BID + 0.2mg Midazolam (Day 7),0,27
+orforglipron,NCT06704763,0,otherEvents,Paraesthesia,200mg Quinidine BID + 1mg Orforglipron (Day 8 to End of Study),0,27
+orforglipron,NCT06109311,0,seriousEvents,Hypoaesthesia,Placebo,0,140
+orforglipron,NCT06109311,0,seriousEvents,Hypoaesthesia,3 mg Orforglipron QD,0,137
+orforglipron,NCT06109311,0,seriousEvents,Hypoaesthesia,12 mg Orforglipron QD,1,132
+orforglipron,NCT06109311,0,seriousEvents,Hypoaesthesia,36 mg Orforglipron QD,0,135
+orforglipron,NCT06109311,0,otherEvents,Carpal tunnel syndrome,Placebo,0,140
+orforglipron,NCT06109311,0,otherEvents,Carpal tunnel syndrome,3 mg Orforglipron QD,0,137
+orforglipron,NCT06109311,0,otherEvents,Carpal tunnel syndrome,12 mg Orforglipron QD,1,132
+orforglipron,NCT06109311,0,otherEvents,Carpal tunnel syndrome,36 mg Orforglipron QD,1,135
+orforglipron,NCT06109311,0,otherEvents,Diabetic neuropathy,Placebo,1,140
+orforglipron,NCT06109311,0,otherEvents,Diabetic neuropathy,3 mg Orforglipron QD,0,137
+orforglipron,NCT06109311,0,otherEvents,Diabetic neuropathy,12 mg Orforglipron QD,0,132
+orforglipron,NCT06109311,0,otherEvents,Diabetic neuropathy,36 mg Orforglipron QD,1,135
+orforglipron,NCT06109311,0,otherEvents,Dysaesthesia,Placebo,0,140
+orforglipron,NCT06109311,0,otherEvents,Dysaesthesia,3 mg Orforglipron QD,0,137
+orforglipron,NCT06109311,0,otherEvents,Dysaesthesia,12 mg Orforglipron QD,0,132
+orforglipron,NCT06109311,0,otherEvents,Dysaesthesia,36 mg Orforglipron QD,1,135
+orforglipron,NCT06109311,0,otherEvents,Hypoaesthesia,Placebo,1,140
+orforglipron,NCT06109311,0,otherEvents,Hypoaesthesia,3 mg Orforglipron QD,1,137
+orforglipron,NCT06109311,0,otherEvents,Hypoaesthesia,12 mg Orforglipron QD,2,132
+orforglipron,NCT06109311,0,otherEvents,Hypoaesthesia,36 mg Orforglipron QD,0,135
+orforglipron,NCT06109311,0,otherEvents,Neuropathy peripheral,Placebo,0,140
+orforglipron,NCT06109311,0,otherEvents,Neuropathy peripheral,3 mg Orforglipron QD,0,137
+orforglipron,NCT06109311,0,otherEvents,Neuropathy peripheral,12 mg Orforglipron QD,2,132
+orforglipron,NCT06109311,0,otherEvents,Neuropathy peripheral,36 mg Orforglipron QD,0,135
+orforglipron,NCT06109311,0,otherEvents,Paraesthesia,Placebo,2,140
+orforglipron,NCT06109311,0,otherEvents,Paraesthesia,3 mg Orforglipron QD,1,137
+orforglipron,NCT06109311,0,otherEvents,Paraesthesia,12 mg Orforglipron QD,0,132
+orforglipron,NCT06109311,0,otherEvents,Paraesthesia,36 mg Orforglipron QD,2,135
+orforglipron,NCT06109311,0,otherEvents,Peripheral sensorimotor neuropathy,Placebo,0,140
+orforglipron,NCT06109311,0,otherEvents,Peripheral sensorimotor neuropathy,3 mg Orforglipron QD,0,137
+orforglipron,NCT06109311,0,otherEvents,Peripheral sensorimotor neuropathy,12 mg Orforglipron QD,0,132
+orforglipron,NCT06109311,0,otherEvents,Peripheral sensorimotor neuropathy,36 mg Orforglipron QD,1,135
+orforglipron,NCT06109311,0,otherEvents,Post herpetic neuralgia,Placebo,0,140
+orforglipron,NCT06109311,0,otherEvents,Post herpetic neuralgia,3 mg Orforglipron QD,0,137
+orforglipron,NCT06109311,0,otherEvents,Post herpetic neuralgia,12 mg Orforglipron QD,2,132
+orforglipron,NCT06109311,0,otherEvents,Post herpetic neuralgia,36 mg Orforglipron QD,0,135
+orforglipron,NCT05086445,5,otherEvents,Hyperaesthesia,Placebo - Part A,0,4
+orforglipron,NCT05086445,5,otherEvents,Hyperaesthesia,2 mg LY3502970 - Part A,0,10
+orforglipron,NCT05086445,5,otherEvents,Hyperaesthesia,3 mg LY3502970 - Part A,0,9
+orforglipron,NCT05086445,5,otherEvents,Hyperaesthesia,Placebo QD - Part B,0,11
+orforglipron,NCT05086445,5,otherEvents,Hyperaesthesia,2(or 3)/3/6/12 mg LY3502970 QD - Part B,0,14
+orforglipron,NCT05086445,5,otherEvents,Hyperaesthesia,2/3/6/8/12/24 mg LY3502970 QD - Part B,2,17
+orforglipron,NCT05086445,5,otherEvents,Hyperaesthesia,2(or 3)/3/6/12/24/36/45 mg LY3502970 QD - Part B,2,18
+mazdutide,NCT06124807,5,otherEvents,Sensitive skin,Placebo,0,47
+mazdutide,NCT06124807,5,otherEvents,Sensitive skin,3/6 Milligrams (mg) Mazdutide,1,32
+mazdutide,NCT06124807,5,otherEvents,Sensitive skin,10 mg Mazdutide,3,47
+mazdutide,NCT06124807,5,otherEvents,Sensitive skin,16 mg Mazdutide,0,51

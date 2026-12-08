@@ -1,0 +1,130 @@
+LINK /files/000213668.png | 各テーブルのER図はこちら
+LINK https://www.info.pmda.go.jp/fukusayoudb/CsvDownload.jsp |  
+LINK /index.html |  
+LINK /safety/index.html |  安全対策業務 
+LINK /safety/outline/0001.html |  安全対策業務の概要 
+LINK /safety/reports/0001.html |  副作用・不具合等情報の収集・整理業務 
+LINK /safety/reports/hcp/0002.html |  医薬関係者からの報告 
+LINK /safety/reports/hcp/pmd-act/0003.html |  医薬品医療機器等法に関する報告の制度について 
+LINK /safety/reports/hcp/prev-vacc-act/0003.html |  予防接種法に関する報告の制度について（報告対象など） 
+LINK /safety/reports/hcp/clinical-trial-act/0001.html |  臨床研究法に関する報告の制度について 
+LINK /safety/reports/mah/0008.html |  企業からの報告 
+LINK /safety/reports/mah/0005.html |  医薬品（体外診断用医薬品含む）・医薬部外品・化粧品 
+LINK /safety/reports/mah/0006.html |  医療機器 
+LINK /safety/reports/mah/0015.html |  再生医療等製品 
+LINK /safety/reports/patients/0024.html |  患者の皆様からの医薬品副作用報告 
+LINK /safety/reports/patients/0020.html |  Q&A 
+LINK /safety/reports/patients/0030.html |  患者副作用報告の取組の概要 
+LINK /safety/reports/patients/0005.html |  報告いただいた患者副作用報告に関する情報 
+LINK /safety/0004.html |  患者会との連携に関する取り組み 
+LINK /safety/consultation-for-mah/0007.html |  安全対策の検討・実施に関する相談（企業向け） 
+LINK /safety/consultation-for-mah/0006.html |  医薬品 
+LINK /safety/consultation-for-mah/0005.html |  医療機器・体外診断用医薬品 
+LINK /safety/consultation-for-mah/0003.html |  再生医療等製品 
+LINK /safety/consultation-for-mah/0004.html |  医薬部外品・化粧品 
+LINK /safety/consultation-for-mah/0001.html |  申込様式 
+LINK /safety/consultation-for-mah/0002.html |  関連通知等 
+LINK /safety/surveillance-analysis/0001.html |  調査・分析業務（疫学調査等） 
+LINK /safety/surveillance-analysis/0044.html |  MIHARI Project 
+LINK /safety/surveillance-analysis/0045.html |  PMDAが実施している調査 
+LINK /safety/surveillance-analysis/0049.html |  早期安全性シグナルモニタリング 
+LINK /safety/surveillance-analysis/0046.html |  関連するガイドライン・通知等 
+LINK /safety/surveillance-analysis/0020.html |  医薬品安全対策の事業・調査 
+LINK /safety/surveillance-analysis/0029.html |  医療機器安全対策の事業・調査 
+LINK /safety/surveillance-analysis/0036.html |  再生医療等製品安全対策の事業・調査 
+LINK /safety/mid-net/0001.html |  MID-NET 
+LINK /safety/mid-net/0002.html |  利活用を検討又は利活用中の方向け情報 
+LINK /safety/mid-net/0013.html |  利活用契約前の手続き及び研修 
+LINK /safety/mid-net/0004.html |  調査計画を検討するための参考情報 
+LINK /safety/mid-net/0014.html |  利活用契約後の手続き 
+LINK /safety/mid-net/0015.html |  オンサイトセンター及びMID-NET接続環境の利用方法 
+LINK /safety/mid-net/0016.html |  関連通知等 
+LINK /safety/mid-net/0010.html |  MID-NETの利活用状況 
+LINK /safety/mid-net/0011.html |  MID-NETの利活用に関する有識者会議 
+LINK /safety/mid-net/0017.html |  講演・文献等 
+LINK /safety/info-services/0001.html |  情報提供業務 
+LINK /safety/info-services/drugs/0001.html |  医薬品 
+LINK /safety/info-services/drugs/items-information/0001.html |  品目基本情報 
+LINK /safety/info-services/drugs/items-information/p-drug-pack-ins/0001.html |  医療用医薬品添付文書 
+LINK /safety/info-services/drugs/items-information/rmp/0002.html |  医薬品リスク管理計画（RMP） 
+LINK /safety/info-services/drugs/items-information/rmp/0001.html |  RMP提出品目一覧 
+LINK /safety/info-services/drugs/items-information/guide-for-patients/0001.html |  患者向医薬品ガイド 
+LINK /safety/info-services/drugs/items-information/vacc-guide/0001.html |  ワクチン接種を受ける人へのガイド 
+LINK /safety/info-services/drugs/items-information/otc-pack-ins/0001.html |  一般用医薬品・要指導医薬品添付文書 
+LINK /safety/info-services/drugs/calling-attention/0001.html |  注意喚起情報 
+LINK /safety/info-services/drugs/calling-attention/esc-rsc/0001.html |  緊急安全性情報・安全性速報 
+LINK /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html |  緊急安全性情報・安全性速報（患者向け） 
+LINK /safety/info-services/drugs/calling-attention/mhlw-released/0001.html |  厚生労働省発表資料 
+LINK /safety/info-services/drugs/calling-attention/recall-info/0002.html |  回収情報 
+LINK /safety/info-services/drugs/calling-attention/risk-communications/0001.html |  評価中のリスク等の情報について 
+LINK /safety/info-services/drugs/calling-attention/revision-of-precautions/0001.html |  使用上の注意の改訂指示通知（医薬品） 
+LINK /safety/info-services/drugs/calling-attention/revision-based-on-the-consultation/0001.html |  医薬品添付文書改訂相談に基づく添付文書改訂 
+LINK /safety/info-services/drugs/calling-attention/safety-info/0043.html |  医薬品・医療機器等安全性情報（厚生労働省発行） 
+LINK /safety/info-services/drugs/calling-attention/dsu/0001.html |  DSU（日本製薬団体連合会発行） 
+LINK /safety/info-services/drugs/calling-attention/otc-dsu/0001.html |  OTC版DSU（日本一般用医薬品連合会発行） 
+LINK /safety/info-services/drugs/calling-attention/properly-use-alert/0003.html |  医薬品の適正使用等に関するお知らせ 
+LINK /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html |  PMDAからの医薬品適正使用のお願い（患者向け） 
+LINK /safety/info-services/drugs/0010.html |  安全対策に関する通知等 
+LINK /safety/info-services/drugs/adr-info/0001.html |  副作用等情報 
+LINK /safety/info-services/drugs/adr-info/manuals-for-public/0001.html |  重篤副作用疾患別対応マニュアル（患者・一般の方向け） 
+LINK /safety/info-services/drugs/adr-info/manuals-for-hc-pro/0001.html |  重篤副作用疾患別対応マニュアル（医療関係者向け） 
+LINK /safety/info-services/drugs/adr-info/suspected-adr/0005.html |  副作用が疑われる症例報告に関する情報 
+LINK /safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html |  コンビネーション医薬品の機械器具部分の不具合等が疑われる症例報告に関する情報 
+LINK /safety/info-services/drugs/generics-info/0001.html |  ジェネリック医薬品の品質情報 
+LINK /safety/info-services/drugs/generics-info/0002.html |  後発医薬品品質情報 
+LINK /safety/info-services/drugs/generics-info/0003.html |  ジェネリック医薬品品質情報検討会 
+LINK /safety/info-services/drugs/generics-info/0004.html |  医療用医薬品最新品質情報集（ブルーブック） 
+LINK /safety/info-services/devices/0091.html |  医療機器 
+LINK /safety/info-services/devices/0010.html |  添付文書 
+LINK /safety/info-services/devices/0125.html |  医療機器製造販売後リスク管理計画（RMP） 
+LINK /safety/info-services/devices/0052.html |  注意喚起情報 
+LINK /safety/info-services/devices/0092.html |  緊急安全性情報・安全性速報 
+LINK /safety/info-services/devices/0096.html |  厚生労働省発表資料 
+LINK /safety/info-services/devices/0054.html |  回収情報 
+LINK /safety/info-services/devices/0121.html |  評価中のリスク等の情報について 
+LINK /safety/info-services/devices/0035.html |  使用上の注意の改訂指示通知（医療機器） 
+LINK /safety/info-services/devices/0097.html |  医薬品・医療機器等安全性情報（厚生労働省発行） 
+LINK /safety/info-services/devices/0068.html |  自主点検の情報 
+LINK /safety/info-services/devices/0119.html |  医療機器の適正使用等に関するお知らせ 
+LINK /safety/info-services/devices/0122.html |  PMDAからの医療機器適正使用のお願い（患者向け） 
+LINK /safety/info-services/devices/0001.html |  安全対策に関する通知等 
+LINK /safety/info-services/devices/0090.html |  不具合が疑われる症例報告に関する情報 
+LINK /safety/info-services/ctp/0005.html |  再生医療等製品 
+LINK /safety/info-services/ctp/0014.html |  添付文書 
+LINK /safety/info-services/ctp/0010.html |  注意喚起情報 
+LINK /safety/info-services/ctp/0011.html |  回収情報 
+LINK /safety/info-services/ctp/0016.html |  評価中のリスク等の情報について 
+LINK /safety/info-services/ctp/0012.html |  使用上の注意の改訂指示通知（再生医療等製品） 
+LINK /safety/info-services/ctp/0009.html |  安全対策に関する通知等 
+LINK /safety/info-services/ctp/0006.html |  不具合が疑われる症例報告に関する情報 
+LINK /safety/info-services/ivd/0001.html |  体外診断用医薬品 
+LINK /safety/info-services/ivd/0004.html |  添付文書 
+LINK /safety/info-services/ivd/0002.html |  注意喚起情報 
+LINK /safety/info-services/ivd/0006.html |  緊急安全性情報（イエローレター）・安全性速報（ブルーレター） 
+LINK /safety/info-services/ivd/0003.html |  回収情報 
+LINK /safety/info-services/ivd/0008.html |  自主点検の情報 
+LINK /safety/info-services/ivd/0007.html |  体外診断用医薬品の適正使用等に関するお知らせ 
+LINK /safety/info-services/ivd/0010.html |  安全対策に関する通知等 
+LINK /safety/info-services/qdrugs-cosmetics/0004.html |  医薬部外品・化粧品（注意喚起情報） 
+LINK /safety/info-services/qdrugs-cosmetics/0003.html |  厚生労働省発表資料 
+LINK /safety/info-services/qdrugs-cosmetics/0002.html |  回収情報 
+LINK /safety/info-services/qdrugs-cosmetics/0001.html |  安全対策に関する通知等 
+LINK /safety/info-services/medical-safety-info/0009.html |  医療安全情報 
+LINK /safety/info-services/medical-safety-info/0005.html |  医薬品・医療機器に関連する医療安全対策 
+LINK /safety/info-services/medical-safety-info/0001.html |  PMDA医療安全情報 
+LINK /safety/info-services/medical-safety-info/0185.html |  誤接続防止コネクタの国内導入について 
+LINK /safety/info-services/medical-safety-info/0011.html |  関係団体からのお知らせ 
+LINK /safety/info-services/medical-safety-info/0178.html |  製薬企業からのお知らせ 
+LINK /safety/info-services/medical-safety-info/0006.html |  医薬品・医療機器ヒヤリ・ハット事例等 
+LINK /safety/info-services/medical-safety-info/0004.html |  医薬品・医療機器・再生医療等製品の安全使用に関する調査結果 
+LINK /safety/info-services/medi-navi/0006.html |  PMDAメディナビ・マイ医薬品集作成サービス 
+       副作用が疑われる症例報告に関する情報について（2004年度以降の報告）   医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律（昭和35年法律第145号）に基づき2004年度以降に製薬企業または医療機関から報告のあった症例及び予防接種法に基づき2013年度以降に医療機関から報告のあった症例をcsv形式により情報提供します。    各症例のデータは、以下の4つのテーブルに分けてcsvファイルで提供します。データセットは、一括又は分割してダウンロードが可能です。分割したファイルには、ファイル名に通し番号が付されています。  &nbsp;    各テーブルのER図はこちら をご覧ください。  &nbsp;      （1）症例一覧テーブル（ファイル名：demoCCYYMM-n）         No.   CSVフィールド名   参考       E2B（R3）データ項目   E2B（R2）データ項目       1   識別番号   J2.1   J.4       2   報告回数   －   J.5       3   性別   D.5   B.1.5       4   年齢   D.2.2/D.2.3/D.2.2.1   B.1.2.2/B.1.2.3/B.1.2.2.1       5   体重   D.3   B.1.3       6   身長   D.4   B.1.4       7   報告年度・四半期   －   －       8   状況   J2.7.1   J.6       9   報告の種類   C.1.3   A.1.4       10   報告者の資格   C.2.r.4   A.2.1.4       11   E2B   －   －        &nbsp;      （2）医薬品情報テーブル（ファイル名：drugCCYYMM-n）         No.   CSVフィールド名   参考       E2B（R3）データ項目   E2B（R2）データ項目       1   識別番号   J2.1   J.4       2   報告回数   －   J.5       3   医薬品連番   －   －       4   医薬品の関与   G.k.1   B.4.k.1       5   医薬品（一般名）   G.k.2.3.r.1   B.4.k.2.2       6   医薬品（販売名）   G.k.2.2   B.4.k.2.1       7   経路   G.k.4.r.10.1/G.k.4.r.10.2b   B.4.k.8       8   投与開始日   G.k.4.r.4   B.4.k.12       9   投与終了日   G.k.4.r.5   B.4.k.14       10   投与量   G.k.4.r.1a   B.4.k.5.1       11   投与単位   G.k.4.r.1b   B.4.k.5.2       12   分割投与回数   G.k.4.r.1に投与量がある場合のみ&quot;1&quot;を設定   B.4.k.5.3       13   使用理由   G.k.7.r.1/G.k.7.r.2b   B.4.k.11b       14   医薬品の処置   G.k.8   B.4.k.16       15   再投与再発有無   G.k.9.i.4   B.4.k.17.1       16   リスク区分等（R3のみ）   J2.5.k   －        &nbsp;      （3）副作用情報テーブル（ファイル名：reacCCYYMM-n）         No.   CSVフィールド名   参考       E2B（R3）データ項目   E2B（R2）データ項目       1   識別番号   J2.1   J.4       2   報告回数   －   J.5       3   有害事象連番   －   －       4   有害事象   E.i.2.1b   B.2.i.2b       5   転帰   E.i.7   B.2.i.8       6   有害事象の発現日   E.i.4   B.2.i.4b        &nbsp;      （4）原疾患テーブル（ファイル名：hist CCYYMM-n）         No.   CSVフィールド名   参考       E2B（R3）データ項目   E2B（R2）データ項目       1   識別番号   J2.1   J.4       2   報告回数   －   J.5       3   原疾患等連番   －   －       4   原疾患等   D.7.1.r.1b   B.1.7.1a.2        &nbsp;  注意事項 －ダウンロードについて－     csvファイルは対象期間内の全てのデータを毎回更新して提供します。前回掲載分からの差分データではありませんのでご注意ください。   画像認証  &nbsp;不正アクセスを防止するため、画像認証システムを採用しています。表示された文字列と同じ文字列を半角で正確に入力してから、ダウンロードボタンを押してください。    &nbsp;  注意事項 －データの内容について－     提供するcsvファイルの各項目の内容については、評価欄を除き、製薬企業から独立行政法人医薬品医療機器総合機構（以下、PMDA）に報告された情報を提供しています。PMDAが個別に医薬品と副作用/有害事象との関連性を評価したものではない点に十分に御留意下さい。   厚生労働省は副作用が疑われる症例を広く報告するよう求めているため、それぞれの報告が当該医薬品或いは関連する医療行為と副作用欄に記された症状、異常所見との間に因果関係があると判断された上で行われているということを意味するものではありません。   医薬品が投与された患者数や医薬品の特性等により、医薬品毎に報告される件数は異なります。また、同一の成分（一般名）を有する医薬品であっても、投与された患者数や、各製品の製造販売業者等の情報の入手状況によって、製品毎に報告される件数は異なります。このようなことから、csvファイルに含まれる報告症例数又は件数をもって、単純に医薬品の安全性を評価又は比較することはできません。   同一の症例が複数の報告者から、それぞれ報告されることがあります。その場合、csvファイルには症例が重複して掲載されます。例えば、文献から得られた情報等で、販売名等が特定されていなくても、一般名のみが判明している場合には、その一般名の医薬品を製造販売している製造販売業者等は自社の製品として報告する必要があります。該当する製造販売業者等が複数存在する場合は、それぞれの製造販売業者から同一の症例が重複して報告されることがあります。また、公開しているcsvファイルの中には、この例のように販売名が不明であっても自社の製品として報告された症例が含まれていることをご理解ください。   医薬品副作用救済給付請求症例については「副作用救済給付の決定に関する情報」ページで公表していますので、csvファイルには含まれていません。また、csvファイルに含まれている症例と同一の症例が、医薬品副作用救済給付請求症例として重複して掲載されることがあります。   販売名については、表示可能なもののみを表示します。   用語の統一のため、疾患名はICH国際医薬用語集日本語版（MedDRA/J）に収載されている用語（Preferred Term：基本語）で表示します。   2016年度より新たな報告形式での受付が開始されたため、報告年度・四半期が2016年・第一以降の報告は従来の報告方法（以下、R2）と新しい報告方法（以下、R3）が混在します。いずれの報告方法であるのかを「症例一覧テーブル」にて提供します。   既に公開しているcsvファイルについて、追加情報・訂正の報告等があった場合には、該当する情報を更新します。   csvファイルには、公開の4ヶ月前までに機構が製薬企業又は医療機関等から受理した症例が含まれています。例えば、2016年8月に公開したファイルには、2016年4月までに受理した副作用報告が含まれています。     お問い合わせ先   独立行政法人医薬品医療機器総合機構（PMDA）安全性情報・企画管理部  リスクコミュニケーション推進課  （E-mail：fukusayou-database[at]pmda.go.jp）  （注）迷惑メール防止対策をしているため、送信の際は[at]を半角のアットマークに置き換えてください。    ＜注意事項＞  報告症例に関する追加情報については、プライバシー等の問題がありますので、お問い合わせいただいても回答できません。あらかじめご了承下さい。   &nbsp;   以上について、ご了解いただけましたか？                              安全対策業務          安全対策業務の概要         副作用・不具合等情報の収集・整理業務         医薬関係者からの報告         医薬品医療機器等法に関する報告の制度について         予防接種法に関する報告の制度について（報告対象など）         臨床研究法に関する報告の制度について    
+ï»¿                    Canada Vigilance (CVP) API                                                     document.write(wet.builder.refTop({ cdnEnv: "prod" }));      dataLayer1 = [];                   (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement (s),dl=l!='dataLayer1'?'&l='+l:'';j.async=true;j.src='//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}) (window,document,'script','dataLayer1','GTM-TLGQ9K');                   var defTop = document.getElementById("def-top"); var jsonbread = []; //console.log(jsonbread); defTop.outerHTML = wet.builder.top({ cdnEnv: "prod", search: true, lngLinks: [{ lang: "en", href: "cvp-documentation-fr.html", text: "FranÃ§ais", }], showPreContent: true, breadcrumbs:jsonbread, });            Canada Vigilance Product (CVP) API Guide     Table of contents      Introduction      Drug Product Ingredient      Parameters     Contents of the response     Sample response     jQuery example          Drug Product      Parameters     Contents of the response     Sample response     jQuery example          Gender      Parameters     Contents of the response     Sample response     jQuery example           Outcome      Parameters     Contents of the response     Sample response     jQuery example           Reaction      Parameters     Contents of the response     Sample response     jQuery example           Report Drug      Parameters     Contents of the response     Sample response     jQuery example           Report Link      Parameters     Contents of the response     Sample response     jQuery example           Report Type      Parameters     Contents of the response     Sample response     jQuery example           Report      Parameters     Contents of the response     Sample response     jQuery example           Seriousness      Parameters     Contents of the response     Sample response     jQuery example           Source      Parameters     Contents of the response     Sample response     jQuery example               Introduction   The Canada Vigilance Adverse Reaction Online Database contains information about suspected adverse reactions (also known as side effects) to health products.   This Application Programming Interface (API) allows developers to access that information in JSON and XML format for reuse in their own applications. The base URI for the Canada Vigilance Product (CVP) is  https://health-products.canada.ca/api/canada-vigilance/  and you can add parameters to it. Any requests are made relative to this URI.         Drug Product Ingredient   Provides the information about the active ingredients associated with all drugs.       Parameters   There are three parameters in the request: id, lang and type.      Request parameters      Parameter   Meaning   Value   Required?   Note        api/canada-vigilance/drugproductingredient/?id=    Returns drug product ingredient according to the drug product active ingredient identifier specified in the request.      #####&nbsp;- Drug Product - Active Ingredient Identifier       Yes            api/canada-vigilance/drugproductingredient/?lang=en    Changes the language of the response.        en &nbsp;- English    fr &nbsp;- French        No , but defaults to English if not specified.   Determines whether the response is in English or French.        api/canada-vigilance/drugproductingredient/?type=json    Changes the format of the result.        json &nbsp;- JSON    xml &nbsp;- XML        No , but defaults to JSON if not specified.   Determines whether the format of the result will be in JSON or XML.       Drug Product Ingredients can be accessed via these URIs:      https://health-products.canada.ca/api/canada-vigilance/drugproductingredient/?lang=en&type=json     https://health-products.canada.ca/api/canada-vigilance/drugproductingredient/?lang=fr&type=json          Contents of the response   The response consists of a&nbsp; result &nbsp;that contains one or multiple objects.   Each&nbsp; drug product ingredient &nbsp;object consists of the following values:      Drug Product Ingredient object values      Key   Value        drug_product_ingredient_id    Drug Product - Active Ingredient Identifier.        drug_product_id    Drug Product Identifier.        product_id    The ...    -->     drug_name    Brand Name.        active_ingredient_id    Active Ingredient Identifier.        active_ingredient_name    Active Ingredient Name.           Sample response   {"drug_product_ingredient_id":242002322,"drug_product_id":2420,"product_id":14208,"drug_name":"INTROPIN INJECTION 40MG/ML","active_ingredient_id":2322,"active_ingredient_name":"dopamine hydrochloride"}       jQuery example   Example of a function that search for drug product ingredient given a drug product active ingredient identifier and language selection:   function getDrugProductIngredient(id, lang) { Â Â Â var base = 'https://health-products.canada.ca';
+https://health-products.canada.ca/api/canada-vigilance/report/?lang=en&type=json&id=1 200 856 {"report_id":1,"report_no":"000000001","version_no":0,"date_received":"1973-06-05","date_int_received":"1973-06-05","mah_no":"","report_type_code":"7","report_type_name":"Spontaneous","gender_code":"2","gender_name":"Female","age":62.0,"age_y":62.0,"age_unit":"Years","outcome_code":"06","outcome":"Unknown","weight":66.0,"weight_unit":"Kilogram","height":155.0,"height_unit":"Centimeter","seriousness_code":"02","seriousness":"Not Serious","death":"","disability":"","congenital_anomaly":"","life_threatening":"","hosp_required":"","other_medically_imp_cond":"","reporter_type_code":"1","reporter_type":"Physician","source_code":"","source_name":"","pt_name":"Oedema, Pruritus","soc_name":"General disorders and administration site conditions, Skin and subcutaneous tissue disorders","duration":0.0,
+https://health-products.canada.ca/api/canada-vigilance/reportdrug/?lang=en&type=json&id=1 200 371 [{"report_drug_id":802083,"report_id":1,"drug_product_id":30304,"drug_name":"GANTRISIN","drug_involv_name":"Suspect","route_admin_name":"Oral","unit_dose_qty":5.0,"dose_unit_name":null,"frequency":4,"freq_time":1.0,"frequency_time":"4 every 1 Days","freq_time_unit":"Days","therapy_duration":0.0,"therapy_duration_unit":"","dosage_form":"Tablets","indication_name":null}]
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 278630 bytes to __results__.html

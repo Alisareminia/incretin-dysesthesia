@@ -1,0 +1,100 @@
+GSE197289 human meta (38028, 10) ['V1', 'nCount_RNA', 'nFeature_RNA', 'percent.mt', 'donor', 'ganglia', 'library', 'class', 'cellID', 'subtype']
+    ganglia {'l': 23736, 'r': 14292}
+    class {'non-neuron': 34155, 'neuron': 3873}
+    cellID {'Fibroblast': 16392, 'Satglia': 10293, 'Schwann': 3338, 'Vascular': 2328, 'NF': 2313, 'Immune': 1804, 'PEP': 1017, 'NP': 174, 'TRPM8': 144, 'SST': 137, 'cLTMR': 88}
+    subtype {'Satglia': 10293, 'Fibroblast_Mgp': 5605, 'Fibroblast_Dcn': 5429, 'Fibroblast_Apod': 5358, 'Schwann_M': 2636, 'Vascular': 2328, 'Immune': 1804, 'NF2': 1089, 'PEP': 1017, 'Schwann_N': 702, 'NF1': 672, 'NF3': 552, 'NP': 174, 'TRPM8': 144, 'SST': 137, 'cLTMR': 88}
+ Error in readRDS(gzfile("/kaggle/working/tg_human.RDS.gz")) : 
+  unknown input format
+Execution halted
+
+GSE197289 mouse meta (96933, 12) ['V1', 'nCount_RNA', 'nFeature_RNA', 'percent.mt', 'sample_name', 'sex', 'library', 'class', 'cellID', 'subtype', 'model', 'realtime']
+    sample_name {'PBS_1h_male_rep1': 10392, 'Naive_female_rep2': 9453, 'PBS_1h_female_rep1': 8898, 'IS_1h_female_rep1': 8856, 'IS_1h_female_rep2': 8114, 'IS_1h_male_rep3': 7573, 'Naive_female_rep1': 7325, 'Naive_male_rep10': 6879, 'Naive_male_rep8': 5816, 'CSD_1.5h_male_rep2': 3322, 'Naive_male_rep2': 2016, 'Naive_male_rep1': 1923, 'Naive_male_rep3': 1846, 'IS_6h_male_rep2': 1808, 'Naive_male_rep6': 1396, 'Naive_male_rep4': 1379, 'CSD_6h_male_rep2': 1254, 'IS_24h_male_rep1': 1225, 'Naive_male_rep9': 1116, 'IS_1h_male_rep1': 1052, 'IS_24h_male_rep2': 1028, 'CSD_6h_male_rep1': 922, 'Naive_male_rep5': 917, 'IS_6h_male_rep1': 857, 'CSD_1.5h_male_rep1': 716, 'Naive_male_rep7': 565, 'IS_1h_male_rep2': 285}
+    sex {'Female': 42646, 'male': 29443, 'Male': 24844}
+    class {'non-neuron': 72702, 'neuron': 24231}
+    cellID {'Schwann': 26583, 'Satglia': 22889, 'Fibroblast': 18636, 'NF': 12116, 'Vascular': 4224, 'TRPM8': 3798, 'NP': 2988, 'PEP': 2367, 'cLTMR': 1481, 'Injured': 826, 'SST': 655, 'Immune': 370}
+    subtype {'Satglia': 22889, 'Schwann_M': 21684, 'Fibroblast_Dcn': 13203, 'NF2': 5825, 'NF1': 5468, 'Fibroblast_Mgp': 5433, 'Schwann_N': 4899, 'Vascular': 4224, 'TRPM8': 3798, 'NP': 2988, 'PEP': 2367, 'cLTMR': 1481, 'Injured': 826, 'NF3': 823, 'SST': 655, 'Immune': 370}
+    model {'Naive': 30821, 'IS': 30798, 'PBS': 19290, 'Control': 9810, 'CSD': 6214}
+ Error in readRDS(gzfile("/kaggle/working/tg_mouse.RDS.gz")) : 
+  unknown input format
+Execution halted
+
+GSE124312 annotation (1825, 5) ['nGene', 'nUMI', 'Sample', 'percent.mito', 'Cluster']
+    Sample {'v103': 930, 'v003': 328, 'v005': 297, 'v102': 270}
+    Cluster {'NG14': 259, 'NG16': 156, 'NG15': 147, 'NG8': 124, 'NG17': 110, 'NG11': 104, 'NG13': 95, 'NG18': 74, 'NG12': 72, 'JG2': 70, 'JG4': 66, 'NG7': 57, 'Satellite glia': 51, 'Endothelial': 51, 'NG9': 48, 'NG1': 43, 'NG4': 39, 'JG3': 30, 'NG2': 30, 'JG6': 30, 'NG3': 29, 'NG6': 27, 'NG5': 27, 'JG5': 25, 'JG1': 24, 'Sympathetic': 19, 'NG10': 18}
+GSE124312 expression (17289, 1825) index head ['Xkr4', 'Mrpl15', 'Lypla1'] cols head ['X003_AAACGGGCACGGCGTT', 'X003_AAACGGGCATCTCCCA', 'X003_AAAGTAGCATGCCTTC']
+  [GSE124312] genes=17289 ensembl_fraction=0.00 receptors_present=['GIPR', 'GCGR', 'RAMP1', 'RAMP2', 'RAMP3']
+  integer: False median depth 4180.2866037346075
+GSE190442 meta (55289, 7) ['Unnamed: 0', 'nCount_RNA', 'nFeature_RNA', 'percent.mt', 'top_level_annotation', 'subtype_annotation', 'sample']
+    top_level_annotation {'Oligodendrocytes': 30907, 'Microglia': 9863, 'Astrcytes': 6682, 'Neurons': 3153, 'OPC': 2411, 'Meninges': 1095, 'Endothelial': 475, 'Schwann': 221, 'Lymphocytes': 214, 'Pericytes': 145, 'Ependymal Cells': 123}
+    subtype_annotation {'Oligo-4': 9908, 'Oligo-5': 7236, 'Oligo-2': 6595, 'Oligo-1': 5342, 'Microglia-3': 4465, 'WM Astrocytes': 3651, 'GM Astrocytes-2': 2663, 'OPC': 2411, 'Microglia-1': 1883, 'Motoneurons': 1331, 'Oligo-3': 939, 'Proliferating Microglia': 877, 'Microglia-4': 875, 'Oligo-6': 861, 'Perivascular Microglia': 695, 'Macrophages': 560, 'Microglia-2': 508, 'Meninges-4': 499, 'Ven/Cap Endothelial': 381, 'GM Astrocytes-1': 368, 'Meninges-1': 223, 'Lymphocytes': 214, 'Meninges-3': 214, 'Schwann-1': 164, 'Meninges-2': 159, 'Pericytes/SM': 145, 'Ependymal Cells': 123, 'Arterial Endothelial': 94, 'Inh-Dorsal-2': 91, 'Inh-V-1': 90, 'Ex-Dorsal-6': 85, 'Ex-Dorsal-4': 71, 'Inh-V-3': 70, 'Inh-Dorsal-9': 69, 'Inh-Dorsal-8': 67, 'IEG': 67, 'Ex-M-2': 67, 'Ex-Dorsal-3': 66, 'Inh-V-2': 64, 'Ex-M-3': 62}
+  counts header n= 55290 first ['""', '"ACATGCAAGAAGGGAT.1_2"', '"ATTCGTTTCAGTGTCA.1_2"', '"CATGCGGTCTGCTTTA.1_2"']
+  first row ids ['"MIR1302-2HG"', '"FAM138A"', '"OR4F5"', '"OR4F29"', '"OR4F16"']
+GSE130973 genes (32738, 2) [['ENSG00000243485', 'MIR1302-10'], ['ENSG00000237613', 'FAM138A']] barcodes (16062, 1) ['AAACCTGAGTTAAGTG-1', 'AAACCTGGTGCAACTT-1']
+  [GSE130973] genes=32643 ensembl_fraction=0.00 receptors_present=['GLP1R', 'GIPR', 'GCGR', 'CALCR', 'RAMP1', 'RAMP2', 'RAMP3']
+GSE201653 filelist:
+ #Archive/File	Name	Time	Size	Type
+Archive	GSE201653_RAW.tar	02/01/2024 11:52:39	802949120	TAR
+File	GSM6069069_SAM24385747_filtered_feature_bc_matrix.h5	04/25/2022 04:45:29	20556552	H5
+File	GSM6069069_SAM24385747_raw_feature_bc_matrix.h5	04/25/2022 05:13:53	98474641	H5
+File	GSM6069070_SAM24385748_filtered_feature_bc_matrix.h5	04/25/2022 05:17:19	39218741	H5
+File	GSM6069070_SAM24385748_raw_feature_bc_matrix.h5	04/25/2022 05:14:04	122594905	H5
+File	GSM6069071_SAM24395829_filtered_feature_bc_matrix.h5	04/25/2022 04:15:28	11547815	H5
+File	GSM6069071_SAM24395829_raw_feature_bc_matrix.h5	04/25/2022 04:56:41	48240758	H5
+File	GSM6069072_SAM24395830_filtered_feature_bc_matrix.h5	04/25/2022 04:15:21	8795897	H5
+File	GSM6069072_SAM24395830_raw_feature_bc_matrix.h5	04/25/2022 04:45:32	59985688	H5
+File	GSM6069073_SAM24395831_filtered_feature_bc_matrix.h5	04/25/2022 05:20:30	6976480	H5
+File	GSM6069073_SAM24395831_raw_feature_bc_matrix.h5	04/25/2022 04:02:11	38928589	H5
+File	GSM6069074_SAM24395832_filtered_feature_bc_matrix.h5	04/25/2022 04:02:08	10586308	H5
+File	GSM6069074_SAM24395832_raw_feature_bc_matrix.h5	04/25/2022 05:17:24	73942038	H5
+File	GSM6069075_SAM24395833_filtered_feature_bc_matrix.h5	04/25/2022 04:11:58	9388480	H5
+File	GSM6069075_SAM24395833_raw_feature_bc_matrix.h5	04/25/2022 04:15:24	43610588	H5
+File	GSM6069076_SAM24395834_filtered_feature_bc_matrix.h5	04/25/2022 04:49:15	7690897	H5
+File	GSM6069076_SAM24395834_raw_feature_bc_matrix.h5	04/25/2022 04:15:27	54505969	H5
+File	GSM6
+GSE201585 filelist:
+ #Archive/File	Name	Time	Size	Type
+Archive	GSE201585_RAW.tar	02/01/2024 11:52:37	1284270080	TAR
+File	GSM6068077_SAM24382034_filtered_feature_bc_matrix.h5	04/25/2022 14:27:52	19805300	H5
+File	GSM6068077_SAM24382034_raw_feature_bc_matrix.h5	04/26/2022 00:09:01	117552313	H5
+File	GSM6068078_SAM24382035_filtered_feature_bc_matrix.h5	04/25/2022 14:27:54	11872312	H5
+File	GSM6068078_SAM24382035_raw_feature_bc_matrix.h5	04/25/2022 15:09:01	94441747	H5
+File	GSM6068079_SAM24382036_filtered_feature_bc_matrix.h5	04/26/2022 00:08:29	5367238	H5
+File	GSM6068079_SAM24382036_raw_feature_bc_matrix.h5	04/26/2022 00:08:43	59440795	H5
+File	GSM6068080_SAM24382037_filtered_feature_bc_matrix.h5	04/26/2022 00:07:50	30214897	H5
+File	GSM6068080_SAM24382037_raw_feature_bc_matrix.h5	04/25/2022 14:28:11	141308412	H5
+File	GSM6068081_SAM24382038_filtered_feature_bc_matrix.h5	04/25/2022 15:33:31	9860267	H5
+File	GSM6068081_SAM24382038_raw_feature_bc_matrix.h5	04/25/2022 15:33:29	26327142	H5
+File	GSM6068082_SAM24382039_filtered_feature_bc_matrix.h5	04/25/2022 12:57:34	7088423	H5
+File	GSM6068082_SAM24382039_raw_feature_bc_matrix.h5	04/25/2022 15:46:00	19173493	H5
+File	GSM6068083_SAM24382040_filtered_feature_bc_matrix.h5	04/26/2022 00:07:32	5595288	H5
+File	GSM6068083_SAM24382040_raw_feature_bc_matrix.h5	04/26/2022 00:07:19	15697451	H5
+File	GSM6068084_SAM24382041_filtered_feature_bc_matrix.h5	04/25/2022 16:25:08	6410742	H5
+File	GSM6068084_SAM24382041_raw_feature_bc_matrix.h5	04/25/2022 16:24:45	20541241	H5
+File	GSM
+GSE201546 filelist:
+ #Archive/File	Name	Time	Size	Type
+Archive	GSE201546_RAW.tar	02/01/2024 11:52:34	627415040	TAR
+File	GSM6067401_SAM24392087_filtered_feature_bc_matrix.h5	04/25/2022 14:48:42	12870497	H5
+File	GSM6067401_SAM24392087_raw_feature_bc_matrix.h5	04/25/2022 17:25:41	73284203	H5
+File	GSM6067402_SAM24392088_filtered_feature_bc_matrix.h5	04/25/2022 17:00:51	11590555	H5
+File	GSM6067402_SAM24392088_raw_feature_bc_matrix.h5	04/25/2022 14:23:33	42796832	H5
+File	GSM6067403_SAM24392089_filtered_feature_bc_matrix.h5	04/25/2022 17:25:42	9199036	H5
+File	GSM6067403_SAM24392089_raw_feature_bc_matrix.h5	04/25/2022 17:41:58	37547175	H5
+File	GSM6067404_SAM24392090_filtered_feature_bc_matrix.h5	04/25/2022 16:05:07	21974442	H5
+File	GSM6067404_SAM24392090_raw_feature_bc_matrix.h5	04/25/2022 16:19:29	97449078	H5
+File	GSM6067405_SAM24392091_filtered_feature_bc_matrix.h5	04/25/2022 17:31:35	13142950	H5
+File	GSM6067405_SAM24392091_raw_feature_bc_matrix.h5	04/25/2022 12:54:08	45714920	H5
+File	GSM6067406_SAM24392092_filtered_feature_bc_matrix.h5	04/25/2022 15:59:32	39209395	H5
+File	GSM6067406_SAM24392092_raw_feature_bc_matrix.h5	04/25/2022 16:48:02	109414806	H5
+File	GSM6067407_SAM24399191_filtered_feature_bc_matrix.h5	04/25/2022 12:54:03	4924717	H5
+File	GSM6067407_SAM24399191_raw_feature_bc_matrix.h5	04/25/2022 16:05:10	31994344	H5
+File	GSM6067408_SAM24399192_filtered_feature_bc_matrix.h5	04/25/2022 14:29:35	6512964	H5
+File	GSM6067408_SAM24399192_raw_feature_bc_matrix.h5	04/25/2022 13:25:56	69771510	H5
+
+SMOKE DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 305520 bytes to __results__.html

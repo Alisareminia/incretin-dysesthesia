@@ -1,0 +1,122 @@
+2018 1 412702 13514
+2018 2 457169 14358
+2018 3 420915 15678
+2018 4 394066 13618
+2019 1 413734 14847
+2019 2 441108 14414
+2019 3 452873 15700
+2019 4 419581 13590
+2020 1 460327 17758
+2020 2 429227 14056
+2020 3 431667 15352
+2020 4 436148 16524
+2021 1 463741 16746
+2021 2 479945 15923
+2021 3 504160 18721
+2021 4 412542 14722
+2022 1 461623 17587
+2022 2 435618 16659
+2022 3 446511 20171
+2022 4 483643 21114
+2023 1 432144 28442
+2023 2 418592 27937
+2023 3 407522 32467
+2023 4 415379 26687
+2024 1 406184 98541
+2024 2 397119 59581
+2024 3 405513 73663
+2024 4 410849 67178
+2025 1 400514 75320
+2025 2 393130 82648
+2025 3 438512 112833
+2025 4 385288 76800
+2026 1 397224 73752
+2026 2 422459 65947
+2026 3 421404 62451
+stop at 2026 4 404
+deduplicated reports: 12667151
+outcome                dys   nau   neu   par   per   vom
+drug                                                    
+DPP4i                 0.32  0.92  0.84  0.81   NaN  1.21
+SGLT2i                0.28  0.70  0.38  0.41  0.35  1.02
+dulaglutide           0.21  3.69  0.41  0.39  0.43  3.46
+exenatide             0.37  1.41  0.62  0.48   NaN  1.19
+liraglutide           0.29  3.85  0.49  0.62  0.34  3.86
+naltrexone_bupropion  0.23  8.36  0.33  1.39   NaN  3.89
+orlistat              0.26  0.78  0.05  0.23   NaN  0.91
+phentermine           0.35  0.84  0.48  4.63   NaN  0.46
+semaglutide           1.71  4.88  0.69  0.79  1.02  5.05
+tirzepatide           0.62  3.54  0.26  0.41  1.45  2.67
+outcome                dys    nau  neu  par  per   vom
+drug                                                  
+DPP4i                   49    500   91  138    0   386
+SGLT2i                 215   1888  206  349    6  1607
+dulaglutide            132   7307  181  271    6  4207
+exenatide               65    868   77   94    0   435
+liraglutide             38   1603   45   90    1   983
+naltrexone_bupropion    12   1208   12   79    0   393
+orlistat                 8     87    1    8    0    59
+phentermine             21    176   20  290    0    57
+semaglutide           1401  12401  405  729   19  7899
+tirzepatide           1035  18690  313  766   54  8810
+
+[dys] adjusted OR vs semaglutide (n=179561, events=1725)
+                           OR     lo     hi    p
+C(drug)[T.tirzepatide]  0.230  0.207  0.256  0.0
+C(drug)[T.liraglutide]  0.186  0.122  0.283  0.0
+C(drug)[T.dulaglutide]  0.130  0.100  0.169  0.0
+C(drug)[T.exenatide]    0.335  0.196  0.570  0.0
+
+[par] adjusted OR vs semaglutide (n=179561, events=1139)
+                           OR     lo     hi      p
+C(drug)[T.tirzepatide]  0.465  0.404  0.536  0.000
+C(drug)[T.liraglutide]  0.615  0.455  0.831  0.002
+C(drug)[T.dulaglutide]  0.509  0.409  0.633  0.000
+C(drug)[T.exenatide]    0.791  0.506  1.236  0.304
+
+[neu] adjusted OR vs semaglutide (n=179561, events=575)
+                           OR     lo     hi      p
+C(drug)[T.tirzepatide]  0.292  0.239  0.356  0.000
+C(drug)[T.liraglutide]  0.536  0.339  0.848  0.008
+C(drug)[T.dulaglutide]  0.598  0.457  0.782  0.000
+C(drug)[T.exenatide]    1.157  0.682  1.962  0.589
+
+[nau] adjusted OR vs semaglutide (n=179561, events=23338)
+                           OR     lo     hi    p
+C(drug)[T.tirzepatide]  0.514  0.497  0.532  0.0
+C(drug)[T.liraglutide]  0.724  0.672  0.779  0.0
+C(drug)[T.dulaglutide]  0.598  0.569  0.628  0.0
+C(drug)[T.exenatide]    0.248  0.212  0.290  0.0
+
+[vom] adjusted OR vs semaglutide (n=179561, events=13692)
+                           OR     lo     hi    p
+C(drug)[T.tirzepatide]  0.388  0.372  0.405  0.0
+C(drug)[T.liraglutide]  0.754  0.691  0.823  0.0
+C(drug)[T.dulaglutide]  0.770  0.726  0.817  0.0
+C(drug)[T.exenatide]    0.299  0.244  0.365  0.0
+
+Time to onset (days), dysesthesia cluster:
+             count  mean    std  min  25%   50%   75%     max
+drug                                                         
+semaglutide  549.0  66.5  100.8  0.0  2.0  31.0  92.0  1214.0
+tirzepatide  271.0  41.0   83.0  0.0  0.0   1.0  35.5   470.0
+liraglutide    7.0  98.6  213.8  0.0  1.0  21.0  43.0   581.0
+dulaglutide   20.0   8.8   20.8  0.0  0.0   0.5   5.5    78.0
+exenatide     10.0  20.0   43.6  0.0  0.0   3.5  15.0   142.0
+
+Semaglutide dysesthesia by reported dose:
+             sum  count      mean
+tier                             
+0.25          63  11911  0.005289
+0.5           62   9423  0.006580
+1            103   7327  0.014058
+1.7          112   2490  0.044980
+2.4          168   5356  0.031367
+7.2/oral<=7   72   3326  0.021648
+oral>7       118   1092  0.108059
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 325662 bytes to __results__.html

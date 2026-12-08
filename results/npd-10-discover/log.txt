@@ -1,0 +1,219 @@
+CV resource: Adverse Reactions Data | ZIP | https://open.canada.ca/data/dataset/9cbaef00-b52c-4a70-9fed-d9aa8263ab74/resource/2e736909-ef1f-4d60-bfb6-f15b3be3b1fa/download/extract_extrait.zip
+CV resource: Data Dictionary | other | https://www.hc-sc.gc.ca/dhp-mps/medeff/databasdon/index-eng.php
+CV resource: Data Dictionary | other | https://www.hc-sc.gc.ca/dhp-mps/medeff/databasdon/index-eng.php
+CV resource: Drug Product Ingredient | JSON | https://health-products.canada.ca/api/canada-vigilance/drugproductingredient/?lang=en&type=json
+CV resource: Drug Product Ingredient | XML | https://health-products.canada.ca/api/canada-vigilance/drugproductingredient/?lang=en&type=xml
+CV resource: Drug Product | JSON | https://health-products.canada.ca/api/canada-vigilance/drugproduct/?lang=en&type=json
+CV resource: Drug Product | XML | https://health-products.canada.ca/api/canada-vigilance/drugproduct/?lang=en&type=xml
+CV resource: Gender | JSON | https://health-products.canada.ca/api/canada-vigilance/gender/?lang=en&type=json
+CV resource: Gender | JSON | https://health-products.canada.ca/api/canada-vigilance/gender/?lang=fr&type=json
+CV resource: Gender | XML | https://health-products.canada.ca/api/canada-vigilance/gender/?lang=en&type=xml
+CV resource: Gender | XML | https://health-products.canada.ca/api/canada-vigilance/gender/?lang=fr&type=xml
+CV resource: Outcome | JSON | https://health-products.canada.ca/api/canada-vigilance/outcome/?lang=en&type=json
+CV resource: Outcome | JSON | https://health-products.canada.ca/api/canada-vigilance/outcome/?lang=fr&type=json
+CV resource: Outcome | XML | https://health-products.canada.ca/api/canada-vigilance/outcome/?lang=en&type=xml
+CV resource: Outcome | XML | https://health-products.canada.ca/api/canada-vigilance/outcome/?lang=fr&type=xml
+CV resource: Reaction | JSON | https://health-products.canada.ca/api/canada-vigilance/reaction/?lang=en&type=json
+CV resource: Reaction | JSON | https://health-products.canada.ca/api/canada-vigilance/reaction/?lang=fr&type=json
+CV resource: Reaction | XML | https://health-products.canada.ca/api/canada-vigilance/reaction/?lang=en&type=xml
+CV resource: Reaction | XML | https://health-products.canada.ca/api/canada-vigilance/reaction/?lang=fr&type=xml
+CV resource: Report Drug | JSON | https://health-products.canada.ca/api/canada-vigilance/reportdrug/?lang=en&type=json
+CV resource: Report Drug | JSON | https://health-products.canada.ca/api/canada-vigilance/reportdrug/?lang=fr&type=json
+CV resource: Report Drug | XML | https://health-products.canada.ca/api/canada-vigilance/reportdrug/?lang=en&type=xml
+CV resource: Report Drug | XML | https://health-products.canada.ca/api/canada-vigilance/reportdrug/?lang=fr&type=xml
+CV resource: Report Link | JSON | https://health-products.canada.ca/api/canada-vigilance/reportlink/?lang=en&type=json
+CV resource: Report Link | JSON | https://health-products.canada.ca/api/canada-vigilance/reportlink/?lang=fr&type=json
+CV resource: Report Link | XML | https://health-products.canada.ca/api/canada-vigilance/reportlink/?lang=en&type=xml
+CV resource: Report Link | XML | https://health-products.canada.ca/api/canada-vigilance/reportlink/?lang=fr&type=xml
+CV resource: Report Type | JSON | https://health-products.canada.ca/api/canada-vigilance/reporttype/?lang=en&type=json
+CV resource: Report Type | JSON | https://health-products.canada.ca/api/canada-vigilance/reporttype/?lang=fr&type=json
+CV resource: Report Type | XML | https://health-products.canada.ca/api/canada-vigilance/reporttype/?lang=en&type=xml
+CV resource: Report Type | XML | https://health-products.canada.ca/api/canada-vigilance/reporttype/?lang=fr&type=xml
+CV resource: Report | JSON | https://health-products.canada.ca/api/canada-vigilance/report/?lang=en&type=json
+CV resource: Report | JSON | https://health-products.canada.ca/api/canada-vigilance/report/?lang=fr&type=json
+CV resource: Report | XML | https://health-products.canada.ca/api/canada-vigilance/report/?lang=en&type=xml
+CV resource: Report | XML | https://health-products.canada.ca/api/canada-vigilance/report/?lang=fr&type=xml
+CV resource: Seriousness | JSON | https://health-products.canada.ca/api/canada-vigilance/seriousness/?lang=en&type=json
+CV resource: Seriousness | JSON | https://health-products.canada.ca/api/canada-vigilance/seriousness/?lang=fr&type=json
+CV resource: Seriousness | XML | https://health-products.canada.ca/api/canada-vigilance/seriousness/?lang=en&type=xml
+CV resource: Seriousness | XML | https://health-products.canada.ca/api/canada-vigilance/seriousness/?lang=fr&type=xml
+CV resource: Source | JSON | https://health-products.canada.ca/api/canada-vigilance/source/?lang=en&type=json
+CV resource: Source | JSON | https://health-products.canada.ca/api/canada-vigilance/source/?lang=fr&type=json
+CV resource: Source | XML | https://health-products.canada.ca/api/canada-vigilance/source/?lang=en&type=xml
+CV resource: Source | XML | https://health-products.canada.ca/api/canada-vigilance/source/?lang=fr&type=xml
+CV resource: Canada Vigilance Project API Documentation | HTML | https://health-products.canada.ca/api/documentation/cvp-documentation-en.html
+CV resource: Canada Vigilance Project API Documentation | HTML | https://health-products.canada.ca/api/documentation/cvp-documentation-fr.html
+CV resource: Canada Vigilance adverse reaction online database | HTML | https://www.hc-sc.gc.ca/dhp-mps/medeff/databasdon/index-eng.php
+CV resource: Canada Vigilance adverse reaction online database | HTML | https://www.hc-sc.gc.ca/dhp-mps/medeff/databasdon/index-fra.php
+zip candidates: ['https://open.canada.ca/data/dataset/9cbaef00-b52c-4a70-9fed-d9aa8263ab74/resource/2e736909-ef1f-4d60-bfb6-f15b3be3b1fa/download/extract_extrait.zip']
+
+== CV file cvponline_extract_20241130/drug_product_ingredients.txt 34017992
+   "113507991"$"1135"$"PROCHLORPERAZINE MESYLATE INJ 5MG/ML"$"7991"$"prochlorperazine"
+   "3806807996"$"38068"$"STELAZINE"$"7996"$"trifluoperazine"
+   "3806907996"$"38069"$"STELABID"$"7996"$"trifluoperazine"
+
+== CV file cvponline_extract_20241130/drug_products.txt 1930980
+   "1"$"DELATESTRYL"
+   "2"$"DELATESTRYL INJ 200MG/ML"
+   "3"$"TEMPRA CEMENT POWDER AND TEMPRA POLY LIQUID"
+
+== CV file cvponline_extract_20241130/gender_lx.txt 56
+   "41"$"1"$"Male"$"Masculin"
+   "42"$"2"$"Female"$"FÃ©minin"
+
+== CV file cvponline_extract_20241130/literature_reference.txt 15470173
+   "1"$"000000001"$"0"$"1"$"N"
+   "2"$"000000002"$"0"$"1"$"N"
+   "3"$"000000003"$"0"$"1"$"N"
+
+== CV file cvponline_extract_20241130/outcome_lx.txt 306
+   "1906"$"06"$"Unknown"$"Inconnue"
+   "1907"$"07"$"Recovered/resolved"$"GuÃ©rison"
+   "1908"$"08"$"Recovering/resolving"$"GuÃ©rison en cours"
+
+== CV file cvponline_extract_20241130/reactions.txt 742284976
+   "5601"$"56"$""$""$""$"Rash"$"Rash"$"Skin and subcutaneous tissue disorders"$"Affections de la peau et du tissu sous-cutanÃ©"$"v.27.1"
+   "5701"$"57"$""$""$""$"Irritability"$"IrritabilitÃ©"$"Psychiatric disorders"$"Affections psychiatriques"$"v.27.1"
+   "5801"$"58"$""$""$""$"Conjunctivitis"$"Conjonctivite"$"Infections and infestations"$"Infections et infestations"$"v.27.1"
+
+== CV file cvponline_extract_20241130/report_drug_indication.txt 340006407
+   "3891781"$"300248"$"8248"$"REMICADE"$"Crohn's disease"$"Maladie de Crohn"
+   "4016384"$"300172"$"6353"$"APO-PAROXETINE"$"Depression"$"DÃ©pression"
+   "3977480"$"300451"$"4743"$"BETASERON"$"Secondary progressive multiple sclerosis"$"SclÃ©rose en plaques secondairement progressive"
+
+== CV file cvponline_extract_20241130/report_drug.txt 953170175
+   "177"$"183405"$"44130"$"PRIMROSE OIL"$"Concomitant"$"Concomitant"$"Unknown"$"Inconnu"$""$""$""$""$""$""$""$""$""$""$""$""$"NOT SPECIFIED"$"NON PRÃCISÃE"
+   "178"$"183405"$"21895"$"IRON"$"Concomitant"$"Concomitant"$"Unknown"$"Inconnu"$""$""$""$""$""$""$""$""$""$""$""$""$"NOT SPECIFIED"$"NON PRÃCISÃE"
+   "179"$"183405"$"39717"$"NIZATIDINE"$"Concomitant"$"Concomitant"$"Unknown"$"Inconnu"$""$""$""$""$""$""$""$""$""$""$""$""$"Capsules"$"GÃ©lules"
+
+== CV file cvponline_extract_20241130/report_links.txt 66858662
+   "1432411"$"143241"$"Duplicate"$"Doublon"$"000307652"
+   "1433901"$"143390"$"Duplicate"$"Doublon"$"000143930"
+   "1436082"$"143608"$"Duplicate"$"Doublon"$"000323900"
+
+== CV file cvponline_extract_20241130/reports.txt 422306974
+   "1"$"000000001"$"0"$"05-JUN-73"$"05-JUN-73"$""$"7"$"Spontaneous"$"DÃ©claration spontanÃ©e"$"2"$"Female"$"FÃ©minin"$"62"$"62"$"Years"$"AnnÃ©es"$"06"$"Unknown"$"Inconnue"$"66"$"Kilogram"$"Kilogramme"$"155"$"Centimeter"$"CentimÃ¨tres"$"02"$"Not Serious"$"Non grave"$""$""$""$""$""$""$"Physician"$"Physic
+   "2"$"000000002"$"0"$"05-JUN-73"$"05-JUN-73"$""$"7"$"Spontaneous"$"DÃ©claration spontanÃ©e"$"2"$"Female"$"FÃ©minin"$"70"$"70"$"Years"$"AnnÃ©es"$"06"$"Unknown"$"Inconnue"$""$""$""$""$""$""$"02"$"Not Serious"$"Non grave"$""$""$""$""$""$""$""$""$"03"$"Hospital"$"HÃ´pital"$""$""$""
+   "3"$"000000003"$"0"$"05-JUN-73"$"05-JUN-73"$""$"7"$"Spontaneous"$"DÃ©claration spontanÃ©e"$"1"$"Male"$"Masculin"$"83"$"83"$"Years"$"AnnÃ©es"$"06"$"Unknown"$"Inconnue"$"44"$"Kilogram"$"Kilogramme"$"173"$"Centimeter"$"CentimÃ¨tres"$"01"$"Serious"$"Grave"$""$""$""$""$""$""$""$""$"03"$"Hospital"$"HÃ´pit
+
+== CV file cvponline_extract_20241130/report_type_lx.txt 754
+   "70095001"$"5001"$"CMDSNet"$"ResSCMM"
+   "70095002"$"5002"$"Investigational Testing"$"Essai expÃ©rimental"
+   "70095007"$"5"$"Published"$"PubliÃ©e"
+
+== CV file cvponline_extract_20241130/seriousness_lx.txt 68
+   "2001"$"01"$"Serious"$"Grave"
+   "2002"$"02"$"Not Serious"$"Non grave"
+
+== CV file cvponline_extract_20241130/source_lx.txt 456
+   "1001"$"01"$"Community"$"CommunautÃ©"
+   "1002"$"02"$"Clinical Study"$"Essai Clinique"
+   "1003"$"03"$"Hospital"$"HÃ´pital"
+
+== PMDA https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html 200
+   /yoshiki_index.html | 各種様式ダウンロード
+   /yoshiki_index.html | 各種様式ダウンロード
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html | PMDAからの医薬品適正使用のお願い
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html | 緊急安全性情報／安全性速報（患者向け）
+   /safety/reports/patients/0005.html | 報告いただいた患者副作用報告に関する情報
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 副作用が疑われる症例報告に関する情報
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html | 緊急安全性情報・安全性速報（患者向け）
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html | PMDAからの医薬品適正使用のお願い（患者向け）
+   /review-services/f2f-pre/consultations/0005.html | 簡易相談（一般用医薬品・要指導医薬品、医薬部外品等）
+   /review-services/f2f-pre/consultations/0005.html | 簡易相談
+   /safety/reports/mah/0005.html | 医薬部外品・化粧品の副作用等の報告（企業向け）
+   /rs-std-jp/subcomm-2nd/cpc/0005.html | 科学委員会：CPC（Cell Processing Center）専門部会
+   /safety/info-services/drugs/adr-info/suspected-adr/0003.html | データセットのダウンロードページ
+   /safety/reports/mah/0005.html | 
+   /safety/reports/patients/0005.html | 
+   /safety/consultation-for-mah/0005.html | 
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html | 
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html | 
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 
+   /safety/info-services/ctp/0005.html | 
+   /safety/info-services/medical-safety-info/0005.html | 
+   /safety/info-services/safety-contributions/0005.html | 
+  FORM: <form method="POST" action="" title="言語選択"> <div class="language__btn ja" tabindex="0"> <span class="language__icon"> <img src="/files/000253167.svg" alt="language"> <span class="language__text">Language</span> </span> <div class="language__dropdown"> <label for="lang" class="language__label-text"><span class="language__switch--ja">言語選択</span><span class="language__switch--en">Language switch</span></label> <select name="language" id="lang" class="language__select" title="言語選択" onchange="selectLang(value)"> <option value="ja" data-stt-changelang="ja" data-stt-ignore data-stt-active>日本語</option
+  FORM: <form method="POST" action="" title="言語選択"> <div class="language__btn ja" tabindex="0"> <span class="language__icon"> <img src="/files/000253167.svg" alt="language"> <span class="language__text">Language</span> </span> <div class="language__dropdown"> <label for="lang-sp" class="language__label-text"><span class="language__switch--ja">言語選択</span><span class="language__switch--en">Language switch</span></label> <select name="language" id="lang-sp" class="language__select" title="言語選択" onchange="selectLang(value)"> <option value="ja" data-stt-changelang="ja" data-stt-ignore="" data-stt-active=""
+  FORM: <form action="https://ss.pmda.go.jp/ja_all/search.x" method="get" name="search" target="new_window"> <label for="MF_form_phrase"></label> <input type="hidden" name="nccharset" value="FEF28A70"> <input autocomplete="off" id="MF_form_phrase" name="q" title="サイト内検索" type="text" placeholder="サイト内検索"> <button title="新規ウィンドウで検索結果を表示">検索</button> <input id="hidden1" name="ie" type="hidden" value="UTF-8"> <input id="hidden2" name="page" type="hidden" value="1"> </form>
+
+== PMDA https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0003.html 200
+   /yoshiki_index.html | 各種様式ダウンロード
+   /yoshiki_index.html | 各種様式ダウンロード
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html | PMDAからの医薬品適正使用のお願い
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html | 緊急安全性情報／安全性速報（患者向け）
+   /safety/reports/patients/0005.html | 報告いただいた患者副作用報告に関する情報
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 副作用が疑われる症例報告に関する情報
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html | 緊急安全性情報・安全性速報（患者向け）
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html | PMDAからの医薬品適正使用のお願い（患者向け）
+   /review-services/f2f-pre/consultations/0005.html | 簡易相談（一般用医薬品・要指導医薬品、医薬部外品等）
+   /review-services/f2f-pre/consultations/0005.html | 簡易相談
+   /safety/reports/mah/0005.html | 医薬部外品・化粧品の副作用等の報告（企業向け）
+   /rs-std-jp/subcomm-2nd/cpc/0005.html | 科学委員会：CPC（Cell Processing Center）専門部会
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 副作用が疑われる症例報告に関する情報
+   /safety/info-services/drugs/adr-info/suspected-adr/0004.html | 同意する
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 同意しない
+   /safety/reports/mah/0005.html | 
+   /safety/reports/patients/0005.html | 
+   /safety/consultation-for-mah/0005.html | 
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html | 
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html | 
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 
+   /safety/info-services/ctp/0005.html | 
+   /safety/info-services/medical-safety-info/0005.html | 
+   /safety/info-services/safety-contributions/0005.html | 
+  FORM: <form method="POST" action="" title="言語選択"> <div class="language__btn ja" tabindex="0"> <span class="language__icon"> <img src="/files/000253167.svg" alt="language"> <span class="language__text">Language</span> </span> <div class="language__dropdown"> <label for="lang" class="language__label-text"><span class="language__switch--ja">言語選択</span><span class="language__switch--en">Language switch</span></label> <select name="language" id="lang" class="language__select" title="言語選択" onchange="selectLang(value)"> <option value="ja" data-stt-changelang="ja" data-stt-ignore data-stt-active>日本語</option
+  FORM: <form method="POST" action="" title="言語選択"> <div class="language__btn ja" tabindex="0"> <span class="language__icon"> <img src="/files/000253167.svg" alt="language"> <span class="language__text">Language</span> </span> <div class="language__dropdown"> <label for="lang-sp" class="language__label-text"><span class="language__switch--ja">言語選択</span><span class="language__switch--en">Language switch</span></label> <select name="language" id="lang-sp" class="language__select" title="言語選択" onchange="selectLang(value)"> <option value="ja" data-stt-changelang="ja" data-stt-ignore="" data-stt-active=""
+  FORM: <form action="https://ss.pmda.go.jp/ja_all/search.x" method="get" name="search" target="new_window"> <label for="MF_form_phrase"></label> <input type="hidden" name="nccharset" value="FEF28A70"> <input autocomplete="off" id="MF_form_phrase" name="q" title="サイト内検索" type="text" placeholder="サイト内検索"> <button title="新規ウィンドウで検索結果を表示">検索</button> <input id="hidden1" name="ie" type="hidden" value="UTF-8"> <input id="hidden2" name="page" type="hidden" value="1"> </form>
+
+== PMDA https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0006.html 200
+   /yoshiki_index.html | 各種様式ダウンロード
+   /yoshiki_index.html | 各種様式ダウンロード
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html | PMDAからの医薬品適正使用のお願い
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html | 緊急安全性情報／安全性速報（患者向け）
+   /safety/reports/patients/0005.html | 報告いただいた患者副作用報告に関する情報
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 副作用が疑われる症例報告に関する情報
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html | 緊急安全性情報・安全性速報（患者向け）
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html | PMDAからの医薬品適正使用のお願い（患者向け）
+   /review-services/f2f-pre/consultations/0005.html | 簡易相談（一般用医薬品・要指導医薬品、医薬部外品等）
+   /review-services/f2f-pre/consultations/0005.html | 簡易相談
+   /safety/reports/mah/0005.html | 医薬部外品・化粧品の副作用等の報告（企業向け）
+   /rs-std-jp/subcomm-2nd/cpc/0005.html | 科学委員会：CPC（Cell Processing Center）専門部会
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 副作用が疑われる症例報告に関する情報
+   https://www.info.pmda.go.jp/fsearchnew/jsp/menu_fukusayou_base.jsp | 同意する
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 同意しない
+   /safety/reports/mah/0005.html | 
+   /safety/reports/patients/0005.html | 
+   /safety/consultation-for-mah/0005.html | 
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005_c.html | 
+   /safety/info-services/drugs/calling-attention/properly-use-alert/0005.html | 
+   /safety/info-services/drugs/adr-info/suspected-adr/0005.html | 
+   /safety/info-services/ctp/0005.html | 
+   /safety/info-services/medical-safety-info/0005.html | 
+   /safety/info-services/safety-contributions/0005.html | 
+  FORM: <form method="POST" action="" title="言語選択"> <div class="language__btn ja" tabindex="0"> <span class="language__icon"> <img src="/files/000253167.svg" alt="language"> <span class="language__text">Language</span> </span> <div class="language__dropdown"> <label for="lang" class="language__label-text"><span class="language__switch--ja">言語選択</span><span class="language__switch--en">Language switch</span></label> <select name="language" id="lang" class="language__select" title="言語選択" onchange="selectLang(value)"> <option value="ja" data-stt-changelang="ja" data-stt-ignore data-stt-active>日本語</option
+  FORM: <form method="POST" action="" title="言語選択"> <div class="language__btn ja" tabindex="0"> <span class="language__icon"> <img src="/files/000253167.svg" alt="language"> <span class="language__text">Language</span> </span> <div class="language__dropdown"> <label for="lang-sp" class="language__label-text"><span class="language__switch--ja">言語選択</span><span class="language__switch--en">Language switch</span></label> <select name="language" id="lang-sp" class="language__select" title="言語選択" onchange="selectLang(value)"> <option value="ja" data-stt-changelang="ja" data-stt-ignore="" data-stt-active=""
+  FORM: <form action="https://ss.pmda.go.jp/ja_all/search.x" method="get" name="search" target="new_window"> <label for="MF_form_phrase"></label> <input type="hidden" name="nccharset" value="FEF28A70"> <input autocomplete="off" id="MF_form_phrase" name="q" title="サイト内検索" type="text" placeholder="サイト内検索"> <button title="新規ウィンドウで検索結果を表示">検索</button> <input id="hidden1" name="ie" type="hidden" value="UTF-8"> <input id="hidden2" name="page" type="hidden" value="1"> </form>
+
+H8 interaction model:
+               OR      lo      hi       p
+Intercept  0.0485  0.0371  0.0635  0.0000
+tirz       0.1683  0.1467  0.1931  0.0000
+yc         0.8816  0.8372  0.9284  0.0000
+tirz:yc    1.4320  1.3005  1.5768  0.0000
+age_y      0.9806  0.9773  0.9840  0.0000
+female     1.2269  1.0879  1.3837  0.0009
+hcp        0.9086  0.7777  1.0616  0.2276
+us         1.6872  1.4215  2.0026  0.0000
+   year      n  ev_sema  n_sema  ev_tirz  n_tirz      OR      lo      hi  sema_rate
+0  2022   4151       33    2562       10    1589  0.4478  0.2026  0.9897     0.0129
+1  2023  10962      124    3776       42    7186  0.1097  0.0754  0.1595     0.0328
+2  2024  34413      291    6304      144   28109  0.0657  0.0531  0.0814     0.0462
+3  2025  46914      158   10046      250   36868  0.3742  0.3018  0.4640     0.0157
+4  2026  42942      279   13137      246   29805  0.3920  0.3288  0.4672     0.0212
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 294647 bytes to __results__.html

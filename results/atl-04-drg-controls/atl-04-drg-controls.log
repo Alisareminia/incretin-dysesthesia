@@ -1,0 +1,94 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+/kaggle/src/script.py:127: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  with tarfile.open(t) as tf: tf.extractall(d,members=[m for m in tf.getmembers() if "raw_feature" not in m.name])
+GSE168243 (1837, 58188)
+/kaggle/src/script.py:99: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key="sample" if A.obs["sample"].nunique()>1 else None)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796569454.114551       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796569469.188455       7 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+/kaggle/src/script.py:100: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:104: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=pd.DataFrame({g:s.groupby(A.obs.cl).mean() for g,s in D.items()})
+cluster marker fractions:
+     SCN10A  SCN9A  NEFH  PRDM12  CALCA  APOE  FABP7   DCN  PTPRC   MPZ  neuronal    noc
+cl                                                                                     
+0     0.37   0.62  0.93    0.13   0.53  0.64   0.07  0.08   0.04  0.14      True  False
+1     0.86   0.92  0.85    0.36   0.81  0.67   0.09  0.11   0.03  0.14      True   True
+2     0.32   0.46  0.76    0.12   0.64  0.54   0.04  0.02   0.01  0.07      True  False
+3     0.41   0.70  0.95    0.25   0.77  0.99   0.50  0.36   0.06  0.84     False  False
+4     0.07   0.43  0.99    0.02   0.26  0.44   0.07  0.05   0.01  0.03      True  False
+5     0.13   0.52  0.76    0.02   0.17  0.50   0.05  0.09   0.02  0.13      True  False
+6     0.67   0.86  0.87    0.44   0.38  0.62   0.12  0.22   0.05  0.08      True   True
+7     0.78   0.89  0.72    0.43   0.74  0.46   0.07  0.12   0.27  0.10      True   True
+8     0.87   0.93  0.97    0.51   0.78  0.64   0.05  0.07   0.02  0.15      True   True
+9     0.70   0.71  0.69    0.35   0.26  0.18   0.01  0.02   0.00  0.05      True   True
+10    0.55   0.69  0.62    0.16   0.22  0.20   0.03  0.05   0.01  0.01      True   True
+11    0.77   0.60  0.57    0.26   0.24  0.07   0.00  0.01   0.00  0.02      True   True
+12    0.72   0.74  0.85    0.16   0.84  0.43   0.03  0.00   0.01  0.01      True   True
+13    0.22   0.80  0.92    0.04   0.22  0.51   0.10  0.08   0.02  0.12      True  False
+14    0.32   0.65  0.48    0.18   0.78  0.65   0.02  0.00   0.05  0.08      True  False
+15    0.03   0.73  0.86    0.35   0.08  0.46   0.14  0.08   0.00  0.14      True  False
+16    0.77   1.00  0.97    0.63   1.00  1.00   0.53  0.50   0.17  0.93     False  False
+SAVED panel_GSE168243_human_DRG.csv.gz: 1837 cells; compartments {'nociceptor': 912, 'other neuron': 744, 'non-neuronal': 181}; targets missing []; null genes found 50/50; median total 4074
+/kaggle/src/script.py:127: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  with tarfile.open(t) as tf: tf.extractall(d,members=[m for m in tf.getmembers() if "raw_feature" not in m.name])
+/kaggle/src/script.py:145: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_mtx(sd); a.var_names_make_unique(); a.obs["sample"]=p[:10]; ads.append(a)
+/kaggle/src/script.py:145: FutureWarning: Import from `scanpy.io` instead
+  a=sc.read_10x_mtx(sd); a.var_names_make_unique(); a.obs["sample"]=p[:10]; ads.append(a)
+GSE310000 (11670, 36601)
+/kaggle/src/script.py:99: FutureWarning: The argument batch_key is deprecated and will be removed in the future. Use `batch` instead, e.g. `batch=A.obs['b']` for `batch_key='b'`.
+  sc.pp.highly_variable_genes(A,n_top_genes=2000,batch_key="sample" if A.obs["sample"].nunique()>1 else None)
+/kaggle/src/script.py:100: FutureWarning: The argument key_added is deprecated and will be removed in the future. Use `out` instead.
+  sc.pp.pca(A,n_comps=30); sc.pp.neighbors(A); sc.tl.leiden(A,resolution=1.0,key_added="cl")
+/usr/local/lib/python3.13/dist-packages/scverse_misc/_deprecated/__init__.py:117: FutureWarning: The `igraph` and `networkit` implementations of leiden clustering are *orders of magnitude faster*. Set the flavor argument to (and install if needed) 'igraph' or 'networkit' to use them.
+In the future, the default backend for leiden will be igraph instead of leidenalg. To achieve the future defaults please pass: `flavor='igraph'` and `n_iterations=2`.
+  return func(*args, **kwargs)
+/kaggle/src/script.py:104: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  fr=pd.DataFrame({g:s.groupby(A.obs.cl).mean() for g,s in D.items()})
+cluster marker fractions:
+     SCN10A  SCN9A  NEFH  PRDM12  CALCA  APOE  FABP7   DCN  PTPRC   MPZ  neuronal    noc
+cl                                                                                     
+0     0.25   0.76  0.81    0.02   0.10  0.50   0.20  0.04   0.06  0.07      True  False
+1     0.05   0.24  0.26    0.01   0.03  0.30   0.09  0.09   0.14  0.03     False  False
+2     0.28   0.63  0.86    0.02   0.10  0.47   0.11  0.05   0.05  0.05      True  False
+3     0.31   0.68  0.87    0.03   0.12  0.39   0.12  0.08   0.08  0.05      True  False
+4     0.06   0.28  0.27    0.01   0.04  0.36   0.10  0.18   0.17  0.03     False  False
+5     0.30   0.90  0.86    0.04   0.12  0.69   0.41  0.19   0.24  0.20      True  False
+6     0.60   0.70  0.67    0.20   0.25  0.34   0.09  0.07   0.08  0.05      True   True
+7     0.29   0.67  0.87    0.03   0.11  0.43   0.12  0.08   0.19  0.05      True  False
+8     0.26   0.58  0.84    0.03   0.09  0.36   0.08  0.19   0.07  0.03      True  False
+9     0.34   0.77  0.94    0.08   0.30  0.56   0.13  0.08   0.10  0.09      True  False
+10    0.89   0.98  0.84    0.70   0.64  0.49   0.16  0.13   0.21  0.11      True   True
+11    0.94   0.92  0.84    0.49   0.25  0.51   0.18  0.19   0.11  0.10      True   True
+12    0.30   0.63  0.84    0.02   0.09  0.37   0.08  0.06   0.08  0.25      True  False
+13    0.07   0.29  0.40    0.01   0.03  0.55   0.11  0.14   0.54  0.05     False  False
+14    0.29   0.77  0.87    0.02   0.14  0.46   0.29  0.03   0.10  0.11      True  False
+15    0.05   0.12  0.25    0.00   0.03  0.17   0.03  0.07   0.03  0.30     False  False
+16    0.40   1.00  0.98    0.05   0.16  0.55   0.19  0.14   0.12  0.07      True  False
+SAVED panel_GSE310000_human_DRG.csv.gz: 11669 cells; compartments {'other neuron': 7437, 'non-neuronal': 2850, 'nociceptor': 1382}; targets missing []; null genes found 50/50; median total 1857
+SAVED panel_GSE249746_human_DRG_single_soma.csv.gz: 1136 cells; compartments {'nociceptor': 713, 'other neuron': 423}; targets missing []; null genes found 50/50; median total 145998
+nodose matched 5507 of 5507
+SAVED panel_GSE185173_mouse_nodose.csv.gz: 5507 cells; compartments {'vagal sensory neuron': 4543, 'non-neuronal': 880, 'sympathetic neuron': 84}; targets missing []; null genes found 46/50; median total 6556
+/kaggle/src/script.py:185: FutureWarning: Import from `scanpy.io` instead
+  lab=sc.read_h5ad(h5(url("GSE202491","GSE202491_final_cluster.h5ad.gz"),"lab"),backed="r"); L=lab.obs[["anno","donor"]].copy(); del lab
+/kaggle/src/script.py:186: FutureWarning: Import from `scanpy.io` instead
+  A=sc.read_h5ad(h5(url("GSE202491","GSE202491_raw.h5ad.gz"),"raw")); A=A[A.obs_names.intersection(L.index)].copy()
+SAVED panel_GSE202491_human_islet.csv.gz: 27111 cells; compartments {'alpha': 14217, 'beta': 10585, 'delta': 1614, 'gamma': 695}; targets missing []; null genes found 50/50; median total 13763
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 353510 bytes to __results__.html

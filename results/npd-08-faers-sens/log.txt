@@ -1,0 +1,90 @@
+incretin PS reports: 349448
+2018 1
+2018 2
+2018 3
+2018 4
+2019 1
+2019 2
+2019 3
+2019 4
+2020 1
+2020 2
+2020 3
+2020 4
+2021 1
+2021 2
+2021 3
+2021 4
+2022 1
+2022 2
+2022 3
+2022 4
+2023 1
+2023 2
+2023 3
+2023 4
+2024 1
+2024 2
+2024 3
+2024 4
+2025 1
+2025 2
+2025 3
+2025 4
+2026 1
+2026 2
+2026 3
+drug                    semaglutide  tirzepatide  liraglutide  dulaglutide  exenatide
+pt                                                                                   
+ALLODYNIA                       282          174            1            0          0
+BURNING SENSATION               305          235           28           89         38
+DYSAESTHESIA                    112           59            0            0          1
+HYPERAESTHESIA                  122           68            1            3          2
+PAIN OF SKIN                    221          236            5            9          4
+SENSITIVE SKIN                  329          249            0           17         16
+SKIN BURNING SENSATION          228          175            3           16          4
+N reports                     84795       170263        13230        63146      18014
+{'analysis': 'Primary (all 7 terms)', 'n': 144721, 'events_sema': 931, 'n_sema': 41164, 'events_tirz': 692, 'n_tirz': 103557, 'OR': np.float64(0.22181750967504368), 'lo': np.float64(0.1992761199342378), 'hi': np.float64(0.24690869942005775), 'p': np.float64(5.50379792346197e-167)}
+{'analysis': "Exclude generic 'burning sensation'", 'n': 144721, 'events_sema': 779, 'n_sema': 41164, 'events_tirz': 561, 'n_tirz': 103557, 'OR': np.float64(0.20652544643965923), 'lo': np.float64(0.18362259342335166), 'hi': np.float64(0.23228492328698544), 'p': np.float64(1.8409968868847201e-152)}
+{'analysis': 'Core 5 terms (no burning terms)', 'n': 144721, 'events_sema': 673, 'n_sema': 41164, 'events_tirz': 473, 'n_tirz': 103557, 'OR': np.float64(0.19840726566422734), 'lo': np.float64(0.17471499910393895), 'hi': np.float64(0.22531232733450984), 'p': np.float64(3.6107159231675975e-137)}
+{'analysis': 'Core, no injection-site co-report', 'n': 117877, 'events_sema': 663, 'n_sema': 39321, 'events_tirz': 437, 'n_tirz': 78556, 'OR': np.float64(0.23469917441021068), 'lo': np.float64(0.20629546949422883), 'hi': np.float64(0.26701363148634477), 'p': np.float64(1.730558266706776e-107)}
+{'analysis': 'Core, health-professional reporters', 'n': 17724, 'events_sema': 155, 'n_sema': 11895, 'events_tirz': 40, 'n_tirz': 5829, 'OR': np.float64(0.3357855729830849), 'lo': np.float64(0.23518597658510562), 'hi': np.float64(0.47941613127081), 'p': np.float64(1.896279900402721e-09)}
+{'analysis': 'Core, obesity indication', 'n': 46337, 'events_sema': 387, 'n_sema': 12196, 'events_tirz': 262, 'n_tirz': 34141, 'OR': np.float64(0.2196222746104029), 'lo': np.float64(0.18628385278513918), 'hi': np.float64(0.25892713074106605), 'p': np.float64(8.52372707480016e-73)}
+{'analysis': 'Core, diabetes indication', 'n': 34511, 'events_sema': 94, 'n_sema': 16536, 'events_tirz': 68, 'n_tirz': 17975, 'OR': np.float64(0.47941431823820174), 'lo': np.float64(0.33657087215185966), 'hi': np.float64(0.6828816975822484), 'p': np.float64(4.635730331048663e-05)}
+{'analysis': 'Core, reports from 2022Q3 on', 'n': 137978, 'events_sema': 648, 'n_sema': 34422, 'events_tirz': 473, 'n_tirz': 103556, 'OR': np.float64(0.19749318005150412), 'lo': np.float64(0.17387466099435028), 'hi': np.float64(0.22431995521258366), 'p': np.float64(1.6556369578008487e-137)}
+{'analysis': 'Core, US reports', 'n': 127258, 'events_sema': 624, 'n_sema': 32245, 'events_tirz': 387, 'n_tirz': 95013, 'OR': np.float64(0.15769531746735382), 'lo': np.float64(0.13764536559018778), 'hi': np.float64(0.18066582223457178), 'p': np.float64(3.7338568229594783e-156)}
+                              analysis       n  events_sema  n_sema  events_tirz  n_tirz      OR      lo      hi    p
+0                Primary (all 7 terms)  144721          931   41164          692  103557  0.2218  0.1993  0.2469  0.0
+1  Exclude generic 'burning sensation'  144721          779   41164          561  103557  0.2065  0.1836  0.2323  0.0
+2      Core 5 terms (no burning terms)  144721          673   41164          473  103557  0.1984  0.1747  0.2253  0.0
+3    Core, no injection-site co-report  117877          663   39321          437   78556  0.2347  0.2063  0.2670  0.0
+4  Core, health-professional reporters   17724          155   11895           40    5829  0.3358  0.2352  0.4794  0.0
+5             Core, obesity indication   46337          387   12196          262   34141  0.2196  0.1863  0.2589  0.0
+6            Core, diabetes indication   34511           94   16536           68   17975  0.4794  0.3366  0.6829  0.0
+7         Core, reports from 2022Q3 on  137978          648   34422          473  103556  0.1975  0.1739  0.2243  0.0
+8                     Core, US reports  127258          624   32245          387   95013  0.1577  0.1376  0.1807  0.0
+             count   mean    std  min    25%    50%    75%     max
+drug                                                              
+semaglutide  410.0   71.1  104.1  0.0    3.0   43.5  100.8  1214.0
+tirzepatide  198.0   42.2   85.8  0.0    0.0    1.0   35.8   404.0
+liraglutide    2.0  291.0  410.1  1.0  146.0  291.0  436.0   581.0
+dulaglutide    1.0    0.0    NaN  0.0    0.0    0.0    0.0     0.0
+          events      n  events_full
+tier                                
+0.25          32  11909           63
+0.5           38   9414           62
+1             68   7319          103
+1.7           83   2142          106
+2.4          127   5354          168
+>2.4          99   1559          113
+nan            0     11            0
+oral 14       12    472           16
+oral 3         5   1569           14
+oral 7        13   1072           20
+oral >14      26    115           33
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 316885 bytes to __results__.html

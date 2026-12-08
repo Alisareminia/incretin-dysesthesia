@@ -1,0 +1,960 @@
+== GSE197289 human TG: 38028 cells; null genes used 37 (dropped as expressed: ['CYP2E1', 'NPPB'])
+== GSE197289 mouse TG: 40199 cells; null genes used 42 (dropped as expressed: ['ACTA1', 'PRL', 'GH1'])
+== GSE130973 human skin: 16062 cells; null genes used 49 (dropped as expressed: ['SFTPC'])
+== GSE190442 human spinal cord: 55289 cells; null genes used 49 (dropped as expressed: ['CYP2E1'])
+== GSE201546 Jung guinea pig DRG: 47454 cells; null genes used 28 (dropped as expressed: ['ACTA1'])
+== GSE201585 Jung macaque DRG: 124881 cells; null genes used 38 (dropped as expressed: ['CYP2E1'])
+== GSE201586 Jung human DRG: 145035 cells; null genes used 50 (dropped as expressed: [])
+== GSE201653 Jung mouse DRG: 44499 cells; null genes used 46 (dropped as expressed: [])
+== GSE168243 human DRG: 1837 cells; null genes used 49 (dropped as expressed: ['NPPB'])
+== GSE185173 mouse nodose: 5507 cells; null genes used 45 (dropped as expressed: ['ACTA1'])
+== GSE202491 human islet: 27111 cells; null genes used 43 (dropped as expressed: ['INS', 'GCG', 'PRSS1', 'CPA1', 'CELA3A', 'CTRB1', 'PNLIP'])
+== GSE249746 human DRG single-soma: 1136 cells; null genes used 45 (dropped as expressed: ['CYP2E1', 'SFTPC', 'NPPB', 'MYLPF', 'NPHS1'])
+== GSE310000 human DRG: 11669 cells; null genes used 49 (dropped as expressed: ['CYP2E1'])
+                               dataset                   group   gene       n    det  adj_pct  p95_pct   call
+0                   GSE197289 human TG              nociceptor  GLP1R    1328      1    0.000    1.015  False
+1                   GSE197289 human TG              nociceptor   GIPR    1328      9    0.207    1.015  False
+2                   GSE197289 human TG              nociceptor   GCGR    1328     23    0.792    1.015  False
+3                   GSE197289 human TG              nociceptor  CALCR    1328      6    0.254    1.015  False
+4                   GSE197289 human TG              nociceptor  RAMP1    1328     22    0.835    1.015  False
+5                   GSE197289 human TG              nociceptor  RAMP2    1328     45    2.987    1.015   True
+6                   GSE197289 human TG              nociceptor  RAMP3    1328    149    8.486    1.015   True
+61                  GSE197289 human TG            other neuron  GLP1R    2401      1    0.022    0.817  False
+62                  GSE197289 human TG            other neuron   GIPR    2401     12    0.331    0.817  False
+63                  GSE197289 human TG            other neuron   GCGR    2401      7    0.226    0.817  False
+64                  GSE197289 human TG            other neuron  CALCR    2401      4    0.097    0.817  False
+65                  GSE197289 human TG            other neuron  RAMP1    2401    134    3.421    0.817   True
+66                  GSE197289 human TG            other neuron  RAMP2    2401     47    1.532    0.817   True
+67                  GSE197289 human TG            other neuron  RAMP3    2401    402    9.454    0.817   True
+122                 GSE197289 human TG            TRPM8 neuron  GLP1R     144      0    0.000    0.910  False
+123                 GSE197289 human TG            TRPM8 neuron   GIPR     144      0    0.000    0.910  False
+124                 GSE197289 human TG            TRPM8 neuron   GCGR     144      0    0.000    0.910  False
+125                 GSE197289 human TG            TRPM8 neuron  CALCR     144      3    1.320    0.910  False
+126                 GSE197289 human TG            TRPM8 neuron  RAMP1     144      4    2.714    0.910  False
+127                 GSE197289 human TG            TRPM8 neuron  RAMP2     144      4    2.775    0.910  False
+128                 GSE197289 human TG            TRPM8 neuron  RAMP3     144      6    2.516    0.910  False
+183                 GSE197289 human TG            non-neuronal  GLP1R   34155    152    0.280    0.861  False
+184                 GSE197289 human TG            non-neuronal   GIPR   34155    194    0.395    0.861  False
+185                 GSE197289 human TG            non-neuronal   GCGR   34155    764    1.522    0.861   True
+186                 GSE197289 human TG            non-neuronal  CALCR   34155    117    0.287    0.861  False
+187                 GSE197289 human TG            non-neuronal  RAMP1   34155   1338    3.352    0.861   True
+188                 GSE197289 human TG            non-neuronal  RAMP2   34155   2471    5.071    0.861   True
+189                 GSE197289 human TG            non-neuronal  RAMP3   34155    708    1.549    0.861   True
+1220                GSE197289 mouse TG            other neuron  GLP1R    7848      6    0.038    0.647  False
+1221                GSE197289 mouse TG            other neuron   GIPR    7848      2    0.014    0.647  False
+1222                GSE197289 mouse TG            other neuron   GCGR    7848     12    0.070    0.647  False
+1223                GSE197289 mouse TG            other neuron  CALCR    7848     17    0.143    0.647  False
+1224                GSE197289 mouse TG            other neuron  RAMP1    7848     40    0.346    0.647  False
+1225                GSE197289 mouse TG            other neuron  RAMP2    7848    214    1.475    0.647   True
+1226                GSE197289 mouse TG            other neuron  RAMP3    7848    127    0.910    0.647   True
+1288                GSE197289 mouse TG            TRPM8 neuron  GLP1R    1729      2    0.105    0.973  False
+1289                GSE197289 mouse TG            TRPM8 neuron   GIPR    1729      0    0.000    0.973  False
+1290                GSE197289 mouse TG            TRPM8 neuron   GCGR    1729      7    0.398    0.973  False
+1291                GSE197289 mouse TG            TRPM8 neuron  CALCR    1729      4    0.021    0.973  False
+1292                GSE197289 mouse TG            TRPM8 neuron  RAMP1    1729     20    0.939    0.973  False
+1293                GSE197289 mouse TG            TRPM8 neuron  RAMP2    1729     57    2.681    0.973   True
+1294                GSE197289 mouse TG            TRPM8 neuron  RAMP3    1729     31    1.685    0.973   True
+1356                GSE197289 mouse TG              nociceptor  GLP1R    3201      2    0.032    1.505  False
+1357                GSE197289 mouse TG              nociceptor   GIPR    3201      1    0.029    1.505  False
+1358                GSE197289 mouse TG              nociceptor   GCGR    3201     11    0.322    1.505  False
+1359                GSE197289 mouse TG              nociceptor  CALCR    3201     13    0.334    1.505  False
+1360                GSE197289 mouse TG              nociceptor  RAMP1    3201     13    0.345    1.505  False
+1361                GSE197289 mouse TG              nociceptor  RAMP2    3201     66    1.963    1.505   True
+1362                GSE197289 mouse TG              nociceptor  RAMP3    3201     37    1.060    1.505  False
+1424                GSE197289 mouse TG            non-neuronal  GLP1R   27421      7    0.024    0.300  False
+1425                GSE197289 mouse TG            non-neuronal   GIPR   27421    144    0.214    0.300  False
+1426                GSE197289 mouse TG            non-neuronal   GCGR   27421      8    0.023    0.300  False
+1427                GSE197289 mouse TG            non-neuronal  CALCR   27421      5    0.017    0.300  False
+1428                GSE197289 mouse TG            non-neuronal  RAMP1   27421    565    1.854    0.300   True
+1429                GSE197289 mouse TG            non-neuronal  RAMP2   27421   5576   19.565    0.300   True
+1430                GSE197289 mouse TG            non-neuronal  RAMP3   27421    124    0.451    0.300   True
+2580              GSE130973 human skin            keratinocyte  GLP1R    8335      0    0.000    0.425  False
+2581              GSE130973 human skin            keratinocyte   GIPR    8335     49    0.547    0.425   True
+2582              GSE130973 human skin            keratinocyte   GCGR    8335     10    0.073    0.425  False
+2583              GSE130973 human skin            keratinocyte  CALCR    8335      3    0.036    0.425  False
+2584              GSE130973 human skin            keratinocyte  RAMP1    8335    425    4.324    0.425   True
+2585              GSE130973 human skin            keratinocyte  RAMP2    8335   1851   19.399    0.425   True
+2586              GSE130973 human skin            keratinocyte  RAMP3    8335   1142   11.157    0.425   True
+2653              GSE130973 human skin  smooth muscle/pericyte  GLP1R    1105      0    0.000    0.406  False
+2654              GSE130973 human skin  smooth muscle/pericyte   GIPR    1105      2    0.174    0.406  False
+2655              GSE130973 human skin  smooth muscle/pericyte   GCGR    1105      0    0.000    0.406  False
+2656              GSE130973 human skin  smooth muscle/pericyte  CALCR    1105      0    0.000    0.406  False
+2657              GSE130973 human skin  smooth muscle/pericyte  RAMP1    1105    267   23.059    0.406   True
+2658              GSE130973 human skin  smooth muscle/pericyte  RAMP2    1105    131    5.392    0.406   True
+2659              GSE130973 human skin  smooth muscle/pericyte  RAMP3    1105     50    1.551    0.406   True
+2726              GSE130973 human skin              fibroblast  GLP1R    6264      0    0.000    0.169  False
+2727              GSE130973 human skin              fibroblast   GIPR    6264      6    0.069    0.169  False
+2728              GSE130973 human skin              fibroblast   GCGR    6264      2    0.032    0.169  False
+2729              GSE130973 human skin              fibroblast  CALCR    6264      0    0.000    0.169  False
+2730              GSE130973 human skin              fibroblast  RAMP1    6264    173    2.200    0.169   True
+2731              GSE130973 human skin              fibroblast  RAMP2    6264    914   12.505    0.169   True
+2732              GSE130973 human skin              fibroblast  RAMP3    6264    210    2.342    0.169   True
+2799              GSE130973 human skin              melanocyte  GLP1R      82      0    0.000    0.000  False
+2800              GSE130973 human skin              melanocyte   GIPR      82      0    0.000    0.000  False
+2801              GSE130973 human skin              melanocyte   GCGR      82      0    0.000    0.000  False
+2802              GSE130973 human skin              melanocyte  CALCR      82      0    0.000    0.000  False
+2803              GSE130973 human skin              melanocyte  RAMP1      82     24   28.570    0.000   True
+2804              GSE130973 human skin              melanocyte  RAMP2      82      5    5.646    0.000  False
+2805              GSE130973 human skin              melanocyte  RAMP3      82      3    3.666    0.000  False
+2872              GSE130973 human skin              unassigned  GLP1R     276      0    0.000    0.000  False
+2873              GSE130973 human skin              unassigned   GIPR     276      0    0.000    0.000  False
+2874              GSE130973 human skin              unassigned   GCGR     276      0    0.000    0.000  False
+2875              GSE130973 human skin              unassigned  CALCR     276      0    0.000    0.000  False
+2876              GSE130973 human skin              unassigned  RAMP1     276      1    0.022    0.000  False
+2877              GSE130973 human skin              unassigned  RAMP2     276      3    0.851    0.000  False
+2878              GSE130973 human skin              unassigned  RAMP3     276      2    0.508    0.000  False
+4478       GSE190442 human spinal cord            other neuron  GLP1R    2051     29    0.175    0.473  False
+4479       GSE190442 human spinal cord            other neuron   GIPR    2051     55    0.539    0.473   True
+4480       GSE190442 human spinal cord            other neuron   GCGR    2051      9    0.051    0.473  False
+4481       GSE190442 human spinal cord            other neuron  CALCR    2051     33    0.269    0.473  False
+4482       GSE190442 human spinal cord            other neuron  RAMP1    2051    689   29.665    0.473   True
+4483       GSE190442 human spinal cord            other neuron  RAMP2    2051     19    0.464    0.473  False
+4484       GSE190442 human spinal cord            other neuron  RAMP3    2051     39    1.098    0.473   True
+4551       GSE190442 human spinal cord      dorsal-horn neuron  GLP1R    1102     26    2.396    2.799  False
+4552       GSE190442 human spinal cord      dorsal-horn neuron   GIPR    1102     70    6.430    2.799   True
+4553       GSE190442 human spinal cord      dorsal-horn neuron   GCGR    1102      4    0.345    2.799  False
+4554       GSE190442 human spinal cord      dorsal-horn neuron  CALCR    1102     12    1.101    2.799  False
+4555       GSE190442 human spinal cord      dorsal-horn neuron  RAMP1    1102    127   11.544    2.799   True
+4556       GSE190442 human spinal cord      dorsal-horn neuron  RAMP2    1102     41    3.448    2.799   True
+4557       GSE190442 human spinal cord      dorsal-horn neuron  RAMP3    1102     84    7.544    2.799   True
+4624       GSE190442 human spinal cord            non-neuronal  GLP1R   52136    100    0.168    1.316  False
+4625       GSE190442 human spinal cord            non-neuronal   GIPR   52136   2004    3.630    1.316   True
+4626       GSE190442 human spinal cord            non-neuronal   GCGR   52136     28    0.047    1.316  False
+4627       GSE190442 human spinal cord            non-neuronal  CALCR   52136    452    0.866    1.316  False
+4628       GSE190442 human spinal cord            non-neuronal  RAMP1   52136   7761   13.331    1.316   True
+4629       GSE190442 human spinal cord            non-neuronal  RAMP2   52136    428    0.669    1.316  False
+4630       GSE190442 human spinal cord            non-neuronal  RAMP3   52136   2301    3.317    1.316   True
+8128     GSE201546 Jung guinea pig DRG            non-neuronal  GLP1R   42468      0    0.000    0.349  False
+8129     GSE201546 Jung guinea pig DRG            non-neuronal   GIPR   42468     32    0.029    0.349  False
+8130     GSE201546 Jung guinea pig DRG            non-neuronal   GCGR   42468      9    0.014    0.349  False
+8131     GSE201546 Jung guinea pig DRG            non-neuronal  CALCR   42468      3    0.005    0.349  False
+8132     GSE201546 Jung guinea pig DRG            non-neuronal  RAMP1   42468  17524   36.821    0.349   True
+8133     GSE201546 Jung guinea pig DRG            non-neuronal  RAMP2   42468  17848   38.434    0.349   True
+8134     GSE201546 Jung guinea pig DRG            non-neuronal  RAMP3   42468  12764   23.328    0.349   True
+8177     GSE201546 Jung guinea pig DRG            other neuron  GLP1R    3822      0    0.000    0.258  False
+8178     GSE201546 Jung guinea pig DRG            other neuron   GIPR    3822      0    0.000    0.258  False
+8179     GSE201546 Jung guinea pig DRG            other neuron   GCGR    3822      0    0.000    0.258  False
+8180     GSE201546 Jung guinea pig DRG            other neuron  CALCR    3822      0    0.000    0.258  False
+8181     GSE201546 Jung guinea pig DRG            other neuron  RAMP1    3822   3688   98.439    0.258   True
+8182     GSE201546 Jung guinea pig DRG            other neuron  RAMP2    3822    488    8.263    0.258   True
+8183     GSE201546 Jung guinea pig DRG            other neuron  RAMP3    3822   2442   61.869    0.258   True
+8226     GSE201546 Jung guinea pig DRG              nociceptor  GLP1R    1164      0    0.000    2.660  False
+8227     GSE201546 Jung guinea pig DRG              nociceptor   GIPR    1164      7    0.613    2.660  False
+8228     GSE201546 Jung guinea pig DRG              nociceptor   GCGR    1164      0    0.000    2.660  False
+8229     GSE201546 Jung guinea pig DRG              nociceptor  CALCR    1164      0    0.000    2.660  False
+8230     GSE201546 Jung guinea pig DRG              nociceptor  RAMP1    1164    991   90.604    2.660   True
+8231     GSE201546 Jung guinea pig DRG              nociceptor  RAMP2    1164    970   95.592    2.660   True
+8232     GSE201546 Jung guinea pig DRG              nociceptor  RAMP3    1164    994   94.330    2.660   True
+9549        GSE201585 Jung macaque DRG            non-neuronal  GLP1R  118068     15    0.008    0.347  False
+9550        GSE201585 Jung macaque DRG            non-neuronal   GIPR  118068     90    0.053    0.347  False
+9551        GSE201585 Jung macaque DRG            non-neuronal   GCGR  118068    294    0.126    0.347  False
+9552        GSE201585 Jung macaque DRG            non-neuronal  CALCR  118068    368    0.253    0.347  False
+9553        GSE201585 Jung macaque DRG            non-neuronal  RAMP1  118068   5334    3.904    0.347   True
+9554        GSE201585 Jung macaque DRG            non-neuronal  RAMP2  118068   8167    5.543    0.347   True
+9555        GSE201585 Jung macaque DRG            non-neuronal  RAMP3  118068  26948   15.533    0.347   True
+9609        GSE201585 Jung macaque DRG            other neuron  GLP1R    4987      4    0.077    0.280  False
+9610        GSE201585 Jung macaque DRG            other neuron   GIPR    4987      4    0.068    0.280  False
+9611        GSE201585 Jung macaque DRG            other neuron   GCGR    4987     48    0.819    0.280   True
+9612        GSE201585 Jung macaque DRG            other neuron  CALCR    4987     11    0.191    0.280  False
+9613        GSE201585 Jung macaque DRG            other neuron  RAMP1    4987    368    5.474    0.280   True
+9614        GSE201585 Jung macaque DRG            other neuron  RAMP2    4987    215    3.419    0.280   True
+9615        GSE201585 Jung macaque DRG            other neuron  RAMP3    4987   2083   38.257    0.280   True
+9669        GSE201585 Jung macaque DRG              nociceptor  GLP1R    1826      1    0.022    3.108  False
+9670        GSE201585 Jung macaque DRG              nociceptor   GIPR    1826      5    0.271    3.108  False
+9671        GSE201585 Jung macaque DRG              nociceptor   GCGR    1826    277   15.011    3.108   True
+9672        GSE201585 Jung macaque DRG              nociceptor  CALCR    1826     10    0.425    3.108  False
+9673        GSE201585 Jung macaque DRG              nociceptor  RAMP1    1826    197    9.459    3.108   True
+9674        GSE201585 Jung macaque DRG              nociceptor  RAMP2    1826    234   12.117    3.108   True
+9675        GSE201585 Jung macaque DRG              nociceptor  RAMP3    1826   1011   57.385    3.108   True
+11649         GSE201586 Jung human DRG            other neuron  GLP1R   25337     17    0.066    0.829  False
+11650         GSE201586 Jung human DRG            other neuron   GIPR   25337     26    0.090    0.829  False
+11651         GSE201586 Jung human DRG            other neuron   GCGR   25337     33    0.088    0.829  False
+11652         GSE201586 Jung human DRG            other neuron  CALCR   25337     27    0.107    0.829  False
+11653         GSE201586 Jung human DRG            other neuron  RAMP1   25337    180    0.423    0.829  False
+11654         GSE201586 Jung human DRG            other neuron  RAMP2   25337    149    0.445    0.829  False
+11655         GSE201586 Jung human DRG            other neuron  RAMP3   25337    348    1.080    0.829   True
+11722         GSE201586 Jung human DRG            non-neuronal  GLP1R  117397    153    0.094    0.507  False
+11723         GSE201586 Jung human DRG            non-neuronal   GIPR  117397    127    0.084    0.507  False
+11724         GSE201586 Jung human DRG            non-neuronal   GCGR  117397   1291    0.902    0.507   True
+11725         GSE201586 Jung human DRG            non-neuronal  CALCR  117397    343    0.213    0.507  False
+11726         GSE201586 Jung human DRG            non-neuronal  RAMP1  117397   2841    1.647    0.507   True
+11727         GSE201586 Jung human DRG            non-neuronal  RAMP2  117397   5538    3.728    0.507   True
+11728         GSE201586 Jung human DRG            non-neuronal  RAMP3  117397   4821    3.648    0.507   True
+11795         GSE201586 Jung human DRG              nociceptor  GLP1R    2301      9    0.147    1.902  False
+11796         GSE201586 Jung human DRG              nociceptor   GIPR    2301     28    0.374    1.902  False
+11797         GSE201586 Jung human DRG              nociceptor   GCGR    2301     68    2.077    1.902   True
+11798         GSE201586 Jung human DRG              nociceptor  CALCR    2301     20    0.571    1.902  False
+11799         GSE201586 Jung human DRG              nociceptor  RAMP1    2301     90    2.611    1.902   True
+11800         GSE201586 Jung human DRG              nociceptor  RAMP2    2301    115    3.830    1.902   True
+11801         GSE201586 Jung human DRG              nociceptor  RAMP3    2301    298    9.410    1.902   True
+13693         GSE201653 Jung mouse DRG              nociceptor  GLP1R   12835      2    0.003    0.827  False
+13694         GSE201653 Jung mouse DRG              nociceptor   GIPR   12835     14    0.042    0.827  False
+13695         GSE201653 Jung mouse DRG              nociceptor   GCGR   12835      0    0.000    0.827  False
+13696         GSE201653 Jung mouse DRG              nociceptor  CALCR   12835      4    0.006    0.827  False
+13697         GSE201653 Jung mouse DRG              nociceptor  RAMP1   12835    108    0.590    0.827  False
+13698         GSE201653 Jung mouse DRG              nociceptor  RAMP2   12835   1294    9.104    0.827   True
+13699         GSE201653 Jung mouse DRG              nociceptor  RAMP3   12835    149    0.668    0.827  False
+13762         GSE201653 Jung mouse DRG            non-neuronal  GLP1R   30524      0    0.000    0.511  False
+13763         GSE201653 Jung mouse DRG            non-neuronal   GIPR   30524      5    0.016    0.511  False
+13764         GSE201653 Jung mouse DRG            non-neuronal   GCGR   30524      1    0.001    0.511  False
+13765         GSE201653 Jung mouse DRG            non-neuronal  CALCR   30524      7    0.023    0.511  False
+13766         GSE201653 Jung mouse DRG            non-neuronal  RAMP1   30524    236    0.679    0.511   True
+13767         GSE201653 Jung mouse DRG            non-neuronal  RAMP2   30524   6538   19.992    0.511   True
+13768         GSE201653 Jung mouse DRG            non-neuronal  RAMP3   30524    100    0.289    0.511  False
+13831         GSE201653 Jung mouse DRG            other neuron  GLP1R    1140      0    0.000    0.300  False
+13832         GSE201653 Jung mouse DRG            other neuron   GIPR    1140      0    0.000    0.300  False
+13833         GSE201653 Jung mouse DRG            other neuron   GCGR    1140      0    0.000    0.300  False
+13834         GSE201653 Jung mouse DRG            other neuron  CALCR    1140      1    0.088    0.300  False
+13835         GSE201653 Jung mouse DRG            other neuron  RAMP1    1140      8    0.414    0.300  False
+13836         GSE201653 Jung mouse DRG            other neuron  RAMP2    1140     53    3.349    0.300   True
+13837         GSE201653 Jung mouse DRG            other neuron  RAMP3    1140     28    2.159    0.300   True
+15625              GSE168243 human DRG            non-neuronal  GLP1R     181      0    0.000    1.802  False
+15626              GSE168243 human DRG            non-neuronal   GIPR     181      4    1.290    1.802  False
+15627              GSE168243 human DRG            non-neuronal   GCGR     181     27    7.631    1.802   True
+15628              GSE168243 human DRG            non-neuronal  CALCR     181      0    0.000    1.802  False
+15629              GSE168243 human DRG            non-neuronal  RAMP1     181     10    2.126    1.802   True
+15630              GSE168243 human DRG            non-neuronal  RAMP2     181      4    0.443    1.802  False
+15631              GSE168243 human DRG            non-neuronal  RAMP3     181     31   13.117    1.802   True
+15698              GSE168243 human DRG              nociceptor  GLP1R     912      1    0.110    1.616  False
+15699              GSE168243 human DRG              nociceptor   GIPR     912     22    2.338    1.616   True
+15700              GSE168243 human DRG              nociceptor   GCGR     912     34    3.196    1.616   True
+15701              GSE168243 human DRG              nociceptor  CALCR     912      2    0.219    1.616  False
+15702              GSE168243 human DRG              nociceptor  RAMP1     912     22    2.155    1.616   True
+15703              GSE168243 human DRG              nociceptor  RAMP2     912      1    0.081    1.616  False
+15704              GSE168243 human DRG              nociceptor  RAMP3     912    158   15.208    1.616   True
+15771              GSE168243 human DRG            other neuron  GLP1R     744      0    0.000    0.954  False
+15772              GSE168243 human DRG            other neuron   GIPR     744      4    0.414    0.954  False
+15773              GSE168243 human DRG            other neuron   GCGR     744     10    1.120    0.954   True
+15774              GSE168243 human DRG            other neuron  CALCR     744      2    0.227    0.954  False
+15775              GSE168243 human DRG            other neuron  RAMP1     744     29    2.247    0.954   True
+15776              GSE168243 human DRG            other neuron  RAMP2     744      4    0.456    0.954  False
+15777              GSE168243 human DRG            other neuron  RAMP3     744    126   13.620    0.954   True
+16793           GSE185173 mouse nodose            non-neuronal  GLP1R     880      0    0.000    1.070  False
+16794           GSE185173 mouse nodose            non-neuronal   GIPR     880      0    0.000    1.070  False
+16795           GSE185173 mouse nodose            non-neuronal   GCGR     880      0    0.000    1.070  False
+16796           GSE185173 mouse nodose            non-neuronal  CALCR     880      0    0.000    1.070  False
+16797           GSE185173 mouse nodose            non-neuronal  RAMP1     880     10    0.930    1.070  False
+16798           GSE185173 mouse nodose            non-neuronal  RAMP2     880    356   39.021    1.070   True
+16799           GSE185173 mouse nodose            non-neuronal  RAMP3     880     25    2.792    1.070   True
+16862           GSE185173 mouse nodose    vagal sensory neuron  GLP1R    4543      0    0.000    0.977  False
+16863           GSE185173 mouse nodose    vagal sensory neuron   GIPR    4543      2    0.040    0.977  False
+16864           GSE185173 mouse nodose    vagal sensory neuron   GCGR    4543      3    0.066    0.977  False
+16865           GSE185173 mouse nodose    vagal sensory neuron  CALCR    4543      0    0.000    0.977  False
+16866           GSE185173 mouse nodose    vagal sensory neuron  RAMP1    4543    338    7.439    0.977   True
+16867           GSE185173 mouse nodose    vagal sensory neuron  RAMP2    4543    278    6.120    0.977   True
+16868           GSE185173 mouse nodose    vagal sensory neuron  RAMP3    4543     11    0.182    0.977  False
+16931           GSE185173 mouse nodose      sympathetic neuron  GLP1R      84      0    0.000    1.051  False
+16932           GSE185173 mouse nodose      sympathetic neuron   GIPR      84      0    0.000    1.051  False
+16933           GSE185173 mouse nodose      sympathetic neuron   GCGR      84      3    3.277    1.051  False
+16934           GSE185173 mouse nodose      sympathetic neuron  CALCR      84      0    0.000    1.051  False
+16935           GSE185173 mouse nodose      sympathetic neuron  RAMP1      84     42   50.498    1.051   True
+16936           GSE185173 mouse nodose      sympathetic neuron  RAMP2      84      2    1.481    1.051  False
+16937           GSE185173 mouse nodose      sympathetic neuron  RAMP3      84      0    0.000    1.051  False
+18587            GSE202491 human islet                    beta  GLP1R   10585    922    8.364    2.977   True
+18588            GSE202491 human islet                    beta   GIPR   10585   1249   10.788    2.977   True
+18589            GSE202491 human islet                    beta   GCGR   10585   1731   16.393    2.977   True
+18590            GSE202491 human islet                    beta  CALCR   10585      0    0.000    2.977  False
+18591            GSE202491 human islet                    beta  RAMP1   10585    352    3.283    2.977   True
+18592            GSE202491 human islet                    beta  RAMP2   10585    458    4.280    2.977   True
+18593            GSE202491 human islet                    beta  RAMP3   10585      1    0.004    2.977  False
+18660            GSE202491 human islet                   alpha  GLP1R   14217    103    0.328    2.107  False
+18661            GSE202491 human islet                   alpha   GIPR   14217   1217    8.391    2.107   True
+18662            GSE202491 human islet                   alpha   GCGR   14217    276    0.900    2.107  False
+18663            GSE202491 human islet                   alpha  CALCR   14217      2    0.001    2.107  False
+18664            GSE202491 human islet                   alpha  RAMP1   14217    456    2.147    2.107   True
+18665            GSE202491 human islet                   alpha  RAMP2   14217   3201   21.736    2.107   True
+18666            GSE202491 human islet                   alpha  RAMP3   14217      0    0.000    2.107  False
+18733            GSE202491 human islet                   delta  GLP1R    1614     71    3.986    1.361   True
+18734            GSE202491 human islet                   delta   GIPR    1614    179   10.976    1.361   True
+18735            GSE202491 human islet                   delta   GCGR    1614    161    9.442    1.361   True
+18736            GSE202491 human islet                   delta  CALCR    1614     10    0.303    1.361  False
+18737            GSE202491 human islet                   delta  RAMP1    1614     92    5.565    1.361   True
+18738            GSE202491 human islet                   delta  RAMP2    1614     92    4.879    1.361   True
+18739            GSE202491 human islet                   delta  RAMP3    1614      1    0.034    1.361  False
+18806            GSE202491 human islet                   gamma  GLP1R     695     15    1.362    1.982  False
+18807            GSE202491 human islet                   gamma   GIPR     695     68    9.610    1.982   True
+18808            GSE202491 human islet                   gamma   GCGR     695     44    2.277    1.982   True
+18809            GSE202491 human islet                   gamma  CALCR     695      0    0.000    1.982  False
+18810            GSE202491 human islet                   gamma  RAMP1     695     38    3.426    1.982   True
+18811            GSE202491 human islet                   gamma  RAMP2     695     62    8.486    1.982   True
+18812            GSE202491 human islet                   gamma  RAMP3     695      0    0.000    1.982  False
+19171  GSE249746 human DRG single-soma              nociceptor  GLP1R     713     22    2.619    6.822  False
+19172  GSE249746 human DRG single-soma              nociceptor   GIPR     713     49    5.800    6.822  False
+19173  GSE249746 human DRG single-soma              nociceptor   GCGR     713     26    2.421    6.822  False
+19174  GSE249746 human DRG single-soma              nociceptor  CALCR     713      9    1.203    6.822  False
+19175  GSE249746 human DRG single-soma              nociceptor  RAMP1     713     62    8.023    6.822   True
+19176  GSE249746 human DRG single-soma              nociceptor  RAMP2     713     27    2.665    6.822  False
+19177  GSE249746 human DRG single-soma              nociceptor  RAMP3     713    224   31.329    6.822   True
+19244  GSE249746 human DRG single-soma            other neuron  GLP1R     423     17    3.746    4.978  False
+19245  GSE249746 human DRG single-soma            other neuron   GIPR     423     29    6.197    4.978   True
+19246  GSE249746 human DRG single-soma            other neuron   GCGR     423      9    1.940    4.978  False
+19247  GSE249746 human DRG single-soma            other neuron  CALCR     423      4    0.783    4.978  False
+19248  GSE249746 human DRG single-soma            other neuron  RAMP1     423    202   46.210    4.978   True
+19249  GSE249746 human DRG single-soma            other neuron  RAMP2     423     21    4.371    4.978  False
+19250  GSE249746 human DRG single-soma            other neuron  RAMP3     423    231   53.609    4.978   True
+19317              GSE310000 human DRG            other neuron  GLP1R    7437      3    0.017    0.412  False
+19318              GSE310000 human DRG            other neuron   GIPR    7437      8    0.067    0.412  False
+19319              GSE310000 human DRG            other neuron   GCGR    7437     42    0.494    0.412   True
+19320              GSE310000 human DRG            other neuron  CALCR    7437     16    0.195    0.412  False
+19321              GSE310000 human DRG            other neuron  RAMP1    7437     62    0.608    0.412   True
+19322              GSE310000 human DRG            other neuron  RAMP2    7437     17    0.201    0.412  False
+19323              GSE310000 human DRG            other neuron  RAMP3    7437    524    5.606    0.412   True
+19390              GSE310000 human DRG              nociceptor  GLP1R    1382      6    0.229    0.986  False
+19391              GSE310000 human DRG              nociceptor   GIPR    1382     14    0.617    0.986  False
+19392              GSE310000 human DRG              nociceptor   GCGR    1382     65    1.951    0.986   True
+19393              GSE310000 human DRG              nociceptor  CALCR    1382      4    0.156    0.986  False
+19394              GSE310000 human DRG              nociceptor  RAMP1    1382     18    0.631    0.986  False
+19395              GSE310000 human DRG              nociceptor  RAMP2    1382      3    0.016    0.986  False
+19396              GSE310000 human DRG              nociceptor  RAMP3    1382    159    7.094    0.986   True
+19463              GSE310000 human DRG            non-neuronal  GLP1R    2850      6    0.177    0.536  False
+19464              GSE310000 human DRG            non-neuronal   GIPR    2850     10    0.342    0.536  False
+19465              GSE310000 human DRG            non-neuronal   GCGR    2850     25    0.589    0.536   True
+19466              GSE310000 human DRG            non-neuronal  CALCR    2850     14    0.407    0.536  False
+19467              GSE310000 human DRG            non-neuronal  RAMP1    2850     14    0.428    0.536  False
+19468              GSE310000 human DRG            non-neuronal  RAMP2    2850      5    0.136    0.536  False
+19469              GSE310000 human DRG            non-neuronal  RAMP3    2850    435   13.731    0.536   True
+                             dataset   gene     cls            OR   null_or_p95  null_or_n  det_noc  enriched
+0                 GSE197289 human TG  GLP1R  target           NaN  8.337000e+00         24        1     False
+1                 GSE197289 human TG   GIPR  target  1.180000e+00  8.337000e+00         24        9     False
+2                 GSE197289 human TG   GCGR  target  5.288000e+00  8.337000e+00         24       23     False
+3                 GSE197289 human TG  CALCR  target  2.376000e+00  8.337000e+00         24        6     False
+4                 GSE197289 human TG  RAMP1  target  2.400000e-01  8.337000e+00         24       22     False
+5                 GSE197289 human TG  RAMP2  target  1.628000e+00  8.337000e+00         24       45     False
+6                 GSE197289 human TG  RAMP3  target  4.920000e-01  8.337000e+00         24      149     False
+61                GSE197289 mouse TG  GLP1R  target  6.030000e-01  7.896000e+00         32        2     False
+62                GSE197289 mouse TG   GIPR  target           NaN  7.896000e+00         32        1     False
+63                GSE197289 mouse TG   GCGR  target  1.664000e+00  7.896000e+00         32       11     False
+64                GSE197289 mouse TG  CALCR  target  1.409000e+00  7.896000e+00         32       13     False
+65                GSE197289 mouse TG  RAMP1  target  6.020000e-01  7.896000e+00         32       13     False
+66                GSE197289 mouse TG  RAMP2  target  5.420000e-01  7.896000e+00         32       66     False
+67                GSE197289 mouse TG  RAMP3  target  5.200000e-01  7.896000e+00         32       37     False
+129    GSE201546 Jung guinea pig DRG  GLP1R  target           NaN  5.476329e+09         10        0     False
+130    GSE201546 Jung guinea pig DRG   GIPR  target  3.790207e+09  5.476329e+09         10        7     False
+131    GSE201546 Jung guinea pig DRG   GCGR  target           NaN  5.476329e+09         10        0     False
+132    GSE201546 Jung guinea pig DRG  CALCR  target           NaN  5.476329e+09         10        0     False
+133    GSE201546 Jung guinea pig DRG  RAMP1  target  1.000000e-02  5.476329e+09         10      991     False
+134    GSE201546 Jung guinea pig DRG  RAMP2  target  5.054000e+00  5.476329e+09         10      970     False
+135    GSE201546 Jung guinea pig DRG  RAMP3  target  1.700000e-01  5.476329e+09         10      994     False
+178       GSE201585 Jung macaque DRG  GLP1R  target  3.750000e-01  3.697388e+09         21        1     False
+179       GSE201585 Jung macaque DRG   GIPR  target  1.783000e+00  3.697388e+09         21        5     False
+180       GSE201585 Jung macaque DRG   GCGR  target  8.937000e+00  3.697388e+09         21      277     False
+181       GSE201585 Jung macaque DRG  CALCR  target  9.640000e-01  3.697388e+09         21       10     False
+182       GSE201585 Jung macaque DRG  RAMP1  target  4.440000e-01  3.697388e+09         21      197     False
+183       GSE201585 Jung macaque DRG  RAMP2  target  1.218000e+00  3.697388e+09         21      234     False
+184       GSE201585 Jung macaque DRG  RAMP3  target  4.790000e-01  3.697388e+09         21     1011     False
+238         GSE201586 Jung human DRG  GLP1R  target  3.609000e+00  6.356000e+00         31        9     False
+239         GSE201586 Jung human DRG   GIPR  target  3.931000e+00  6.356000e+00         31       28     False
+240         GSE201586 Jung human DRG   GCGR  target  1.203000e+01  6.356000e+00         31       68      True
+241         GSE201586 Jung human DRG  CALCR  target  5.732000e+00  6.356000e+00         31       20     False
+242         GSE201586 Jung human DRG  RAMP1  target  1.779000e+00  6.356000e+00         31       90     False
+243         GSE201586 Jung human DRG  RAMP2  target  4.593000e+00  6.356000e+00         31      115     False
+244         GSE201586 Jung human DRG  RAMP3  target  5.527000e+00  6.356000e+00         31      298     False
+311         GSE201653 Jung mouse DRG  GLP1R  target           NaN  1.398341e+09         25        2     False
+312         GSE201653 Jung mouse DRG   GIPR  target  4.328468e+08  1.398341e+09         25       14     False
+313         GSE201653 Jung mouse DRG   GCGR  target           NaN  1.398341e+09         25        0     False
+314         GSE201653 Jung mouse DRG  CALCR  target  1.750000e-01  1.398341e+09         25        4     False
+315         GSE201653 Jung mouse DRG  RAMP1  target  8.070000e-01  1.398341e+09         25      108     False
+316         GSE201653 Jung mouse DRG  RAMP2  target  1.877000e+00  1.398341e+09         25     1294     False
+317         GSE201653 Jung mouse DRG  RAMP3  target  2.880000e-01  1.398341e+09         25      149     False
+380              GSE168243 human DRG  GLP1R  target           NaN  1.708727e+09         15        1     False
+381              GSE168243 human DRG   GIPR  target  3.660000e+00  1.708727e+09         15       22     False
+382              GSE168243 human DRG   GCGR  target  2.041000e+00  1.708727e+09         15       34     False
+383              GSE168243 human DRG  CALCR  target           NaN  1.708727e+09         15        2     False
+384              GSE168243 human DRG  RAMP1  target  3.900000e-01  1.708727e+09         15       22     False
+385              GSE168243 human DRG  RAMP2  target  2.480000e-01  1.708727e+09         15        1     False
+386              GSE168243 human DRG  RAMP3  target  6.540000e-01  1.708727e+09         15      158     False
+453  GSE249746 human DRG single-soma  GLP1R  target  8.310000e-01  2.289000e+00         41       22     False
+454  GSE249746 human DRG single-soma   GIPR  target  1.118000e+00  2.289000e+00         41       49     False
+455  GSE249746 human DRG single-soma   GCGR  target  2.086000e+00  2.289000e+00         41       26     False
+456  GSE249746 human DRG single-soma  CALCR  target  1.438000e+00  2.289000e+00         41        9     False
+457  GSE249746 human DRG single-soma  RAMP1  target  1.050000e-01  2.289000e+00         41       62     False
+458  GSE249746 human DRG single-soma  RAMP2  target  8.640000e-01  2.289000e+00         41       27     False
+459  GSE249746 human DRG single-soma  RAMP3  target  3.930000e-01  2.289000e+00         41      224     False
+526              GSE310000 human DRG  GLP1R  target  2.376000e+00  6.161000e+00         22        6     False
+527              GSE310000 human DRG   GIPR  target  3.091000e+00  6.161000e+00         22       14     False
+528              GSE310000 human DRG   GCGR  target  2.794000e+00  6.161000e+00         22       65     False
+529              GSE310000 human DRG  CALCR  target  6.700000e-01  6.161000e+00         22        4     False
+530              GSE310000 human DRG  RAMP1  target  4.480000e-01  6.161000e+00         22       18     False
+531              GSE310000 human DRG  RAMP2  target  3.590000e-01  6.161000e+00         22        3     False
+532              GSE310000 human DRG  RAMP3  target  5.800000e-01  6.161000e+00         22      159     False
+                            dataset                   group       n  calcr  calcr_ramp  frac_calcr_ramp
+0                GSE197289 human TG              nociceptor    1328      6           2         0.001506
+1                GSE197289 human TG            other neuron    2401      4           0         0.000000
+2                GSE197289 human TG            TRPM8 neuron     144      3           0         0.000000
+3                GSE197289 human TG            non-neuronal   34155    117          22         0.000644
+4                GSE197289 mouse TG            other neuron    7848     17           3         0.000382
+5                GSE197289 mouse TG            TRPM8 neuron    1729      4           0         0.000000
+6                GSE197289 mouse TG              nociceptor    3201     13           0         0.000000
+7                GSE197289 mouse TG            non-neuronal   27421      5           3         0.000109
+8              GSE130973 human skin            keratinocyte    8335      3           0         0.000000
+9              GSE130973 human skin  smooth muscle/pericyte    1105      0           0         0.000000
+10             GSE130973 human skin              fibroblast    6264      0           0         0.000000
+11             GSE130973 human skin              melanocyte      82      0           0         0.000000
+12             GSE130973 human skin              unassigned     276      0           0         0.000000
+13      GSE190442 human spinal cord            other neuron    2051     33           8         0.003901
+14      GSE190442 human spinal cord      dorsal-horn neuron    1102     12           2         0.001815
+15      GSE190442 human spinal cord            non-neuronal   52136    452          67         0.001285
+16    GSE201546 Jung guinea pig DRG            non-neuronal   42468      3           2         0.000047
+17    GSE201546 Jung guinea pig DRG            other neuron    3822      0           0         0.000000
+18    GSE201546 Jung guinea pig DRG              nociceptor    1164      0           0         0.000000
+19       GSE201585 Jung macaque DRG            non-neuronal  118068    368         148         0.001254
+20       GSE201585 Jung macaque DRG            other neuron    4987     11           8         0.001604
+21       GSE201585 Jung macaque DRG              nociceptor    1826     10           7         0.003834
+22         GSE201586 Jung human DRG            other neuron   25337     27           0         0.000000
+23         GSE201586 Jung human DRG            non-neuronal  117397    343          32         0.000273
+24         GSE201586 Jung human DRG              nociceptor    2301     20           8         0.003477
+25         GSE201653 Jung mouse DRG              nociceptor   12835      4           1         0.000078
+26         GSE201653 Jung mouse DRG            non-neuronal   30524      7           2         0.000066
+27         GSE201653 Jung mouse DRG            other neuron    1140      1           0         0.000000
+28              GSE168243 human DRG            non-neuronal     181      0           0         0.000000
+29              GSE168243 human DRG              nociceptor     912      2           0         0.000000
+30              GSE168243 human DRG            other neuron     744      2           0         0.000000
+31           GSE185173 mouse nodose            non-neuronal     880      0           0         0.000000
+32           GSE185173 mouse nodose    vagal sensory neuron    4543      0           0         0.000000
+33           GSE185173 mouse nodose      sympathetic neuron      84      0           0         0.000000
+34            GSE202491 human islet                    beta   10585      0           0         0.000000
+35            GSE202491 human islet                   alpha   14217      2           0         0.000000
+36            GSE202491 human islet                   delta    1614     10           1         0.000620
+37            GSE202491 human islet                   gamma     695      0           0         0.000000
+38  GSE249746 human DRG single-soma              nociceptor     713      9           3         0.004208
+39  GSE249746 human DRG single-soma            other neuron     423      4           4         0.009456
+40              GSE310000 human DRG            other neuron    7437     16           1         0.000134
+41              GSE310000 human DRG              nociceptor    1382      4           2         0.001447
+42              GSE310000 human DRG            non-neuronal    2850     14           5         0.001754
+subtype-level calls (targets):
+                             dataset                    group   gene      n   det       adj  null_p95
+248               GSE197289 human TG                  Satglia  RAMP1  10293   255  0.023432  0.006066
+249               GSE197289 human TG                  Satglia  RAMP2  10293   209  0.019226  0.006066
+250               GSE197289 human TG                  Satglia  RAMP3  10293    76  0.006476  0.006066
+305               GSE197289 human TG           Fibroblast_Mgp  GLP1R   5605    99  0.009808  0.009632
+309               GSE197289 human TG           Fibroblast_Mgp  RAMP1   5605   127  0.017153  0.009632
+310               GSE197289 human TG           Fibroblast_Mgp  RAMP2   5605   365  0.044070  0.009632
+311               GSE197289 human TG           Fibroblast_Mgp  RAMP3   5605    82  0.010403  0.009632
+367               GSE197289 human TG           Fibroblast_Dcn   GIPR   5429    91  0.009666  0.008670
+368               GSE197289 human TG           Fibroblast_Dcn   GCGR   5429   263  0.029284  0.008670
+370               GSE197289 human TG           Fibroblast_Dcn  RAMP1   5429   130  0.018410  0.008670
+371               GSE197289 human TG           Fibroblast_Dcn  RAMP2   5429   600  0.070932  0.008670
+429               GSE197289 human TG          Fibroblast_Apod   GCGR   5358   367  0.046855  0.008533
+431               GSE197289 human TG          Fibroblast_Apod  RAMP1   5358   135  0.014986  0.008533
+432               GSE197289 human TG          Fibroblast_Apod  RAMP2   5358   804  0.099344  0.008533
+492               GSE197289 human TG                Schwann_M  RAMP1   2636   452  0.152154  0.012616
+493               GSE197289 human TG                Schwann_M  RAMP2   2636    65  0.019184  0.012616
+494               GSE197289 human TG                Schwann_M  RAMP3   2636    36  0.013136  0.012616
+553               GSE197289 human TG                 Vascular  RAMP1   2328   180  0.059819  0.011440
+554               GSE197289 human TG                 Vascular  RAMP2   2328   376  0.118954  0.011440
+555               GSE197289 human TG                 Vascular  RAMP3   2328   407  0.143529  0.011440
+613               GSE197289 human TG                   Immune  CALCR   1804    20  0.011796  0.005001
+614               GSE197289 human TG                   Immune  RAMP1   1804    29  0.011711  0.005001
+615               GSE197289 human TG                   Immune  RAMP2   1804    40  0.019915  0.005001
+675               GSE197289 human TG                      NF2  RAMP1   1089    72  0.033961  0.008309
+676               GSE197289 human TG                      NF2  RAMP2   1089    22  0.016842  0.008309
+677               GSE197289 human TG                      NF2  RAMP3   1089   252  0.160399  0.008309
+737               GSE197289 human TG                      PEP  RAMP2   1017    34  0.028151  0.012865
+738               GSE197289 human TG                      PEP  RAMP3   1017    19  0.016131  0.012865
+797               GSE197289 human TG                Schwann_N  RAMP1    702    30  0.030950  0.008659
+798               GSE197289 human TG                Schwann_N  RAMP2    702    12  0.017533  0.008659
+859               GSE197289 human TG                      NF1  RAMP2    672    13  0.014886  0.009498
+919               GSE197289 human TG                      NF3  RAMP1    552    47  0.071656  0.007107
+920               GSE197289 human TG                      NF3  RAMP2    552    11  0.014338  0.007107
+921               GSE197289 human TG                      NF3  RAMP3    552   139  0.116012  0.007107
+982               GSE197289 human TG                       NP  RAMP3    174    84  0.404361  0.005915
+1104              GSE197289 human TG                      SST  RAMP3    137    46  0.264661  0.013252
+1496              GSE197289 mouse TG                  Satglia  RAMP1   8664   141  0.017060  0.002678
+1497              GSE197289 mouse TG                  Satglia  RAMP2   8664  2274  0.280415  0.002678
+1561              GSE197289 mouse TG                Schwann_M   GIPR   7735    99  0.002748  0.002056
+1564              GSE197289 mouse TG                Schwann_M  RAMP1   7735    54  0.006734  0.002056
+1565              GSE197289 mouse TG                Schwann_M  RAMP2   7735   324  0.039212  0.002056
+1566              GSE197289 mouse TG                Schwann_M  RAMP3   7735    44  0.005306  0.002056
+1629              GSE197289 mouse TG           Fibroblast_Dcn   GIPR   5731    34  0.004857  0.002717
+1632              GSE197289 mouse TG           Fibroblast_Dcn  RAMP1   5731    97  0.016392  0.002717
+1633              GSE197289 mouse TG           Fibroblast_Dcn  RAMP2   5731  1806  0.318183  0.002717
+1634              GSE197289 mouse TG           Fibroblast_Dcn  RAMP3   5731    34  0.005900  0.002717
+1701              GSE197289 mouse TG                      NF1  RAMP2   3672   122  0.011725  0.009539
+1769              GSE197289 mouse TG                      NF2  RAMP2   2650    54  0.015338  0.003700
+1770              GSE197289 mouse TG                      NF2  RAMP3   2650    65  0.010762  0.003700
+1836              GSE197289 mouse TG           Fibroblast_Mgp  RAMP1   2313   250  0.109230  0.002439
+1837              GSE197289 mouse TG           Fibroblast_Mgp  RAMP2   2313   651  0.296013  0.002439
+1905              GSE197289 mouse TG                    TRPM8  RAMP2   1729    57  0.026811  0.009726
+1906              GSE197289 mouse TG                    TRPM8  RAMP3   1729    31  0.016847  0.009726
+1973              GSE197289 mouse TG                       NP  RAMP2   1678    39  0.021428  0.013988
+2041              GSE197289 mouse TG                Schwann_N  RAMP2   1567   138  0.086906  0.001575
+2108              GSE197289 mouse TG                 Vascular  RAMP1   1261    13  0.009874  0.006397
+2109              GSE197289 mouse TG                 Vascular  RAMP2   1261   375  0.300263  0.006397
+2110              GSE197289 mouse TG                 Vascular  RAMP3   1261    29  0.021568  0.006397
+2177              GSE197289 mouse TG                      PEP  RAMP2   1246    15  0.012213  0.008449
+2178              GSE197289 mouse TG                      PEP  RAMP3   1246    27  0.018924  0.008449
+2313              GSE197289 mouse TG                      NF3  RAMP2    468    13  0.019857  0.010770
+2380              GSE197289 mouse TG                  Injured  RAMP1    338    23  0.047224  0.007491
+2381              GSE197289 mouse TG                  Injured  RAMP2    338    16  0.038230  0.007491
+2449              GSE197289 mouse TG                      SST  RAMP2    277    12  0.043267  0.007221
+2949            GSE130973 human skin                      cl0  RAMP1   1801    38  0.017980  0.002146
+2950            GSE130973 human skin                      cl0  RAMP2   1801    85  0.037657  0.002146
+2951            GSE130973 human skin                      cl0  RAMP3   1801    43  0.020158  0.002146
+3019            GSE130973 human skin                      cl1   GIPR   1711    26  0.012836  0.003264
+3022            GSE130973 human skin                      cl1  RAMP1   1711   121  0.056598  0.003264
+3023            GSE130973 human skin                      cl1  RAMP2   1711    28  0.013868  0.003264
+3024            GSE130973 human skin                      cl1  RAMP3   1711    16  0.007811  0.003264
+3095            GSE130973 human skin                      cl2  RAMP1   1647    19  0.009462  0.001109
+3096            GSE130973 human skin                      cl2  RAMP2   1647   301  0.159609  0.001109
+3097            GSE130973 human skin                      cl2  RAMP3   1647    20  0.009712  0.001109
+3168            GSE130973 human skin                      cl3  RAMP1   1246    77  0.057076  0.002297
+3169            GSE130973 human skin                      cl3  RAMP2   1246   332  0.247510  0.002297
+3170            GSE130973 human skin                      cl3  RAMP3   1246   129  0.091214  0.002297
+3241            GSE130973 human skin                      cl4  RAMP1   1168    29  0.024804  0.003511
+3242            GSE130973 human skin                      cl4  RAMP2   1168    19  0.015549  0.003511
+3314            GSE130973 human skin                      cl5  RAMP1   1037    32  0.016693  0.002165
+3315            GSE130973 human skin                      cl5  RAMP2   1037    46  0.026482  0.002165
+3316            GSE130973 human skin                      cl5  RAMP3   1037    12  0.006654  0.002165
+3387            GSE130973 human skin                      cl6  RAMP1   1036    14  0.010387  0.002063
+3388            GSE130973 human skin                      cl6  RAMP2   1036    41  0.023422  0.002063
+3389            GSE130973 human skin                      cl6  RAMP3   1036    28  0.018002  0.002063
+3460            GSE130973 human skin                      cl7  RAMP1    981   238  0.230801  0.003377
+3461            GSE130973 human skin                      cl7  RAMP2    981    39  0.037434  0.003377
+3533            GSE130973 human skin                      cl8  RAMP1    852    10  0.010596  0.008012
+3534            GSE130973 human skin                      cl8  RAMP2    852   598  0.772908  0.008012
+3535            GSE130973 human skin                      cl8  RAMP3    852   387  0.450329  0.008012
+3606            GSE130973 human skin                      cl9  RAMP1    797    16  0.016820  0.001250
+3607            GSE130973 human skin                      cl9  RAMP2    797    80  0.087899  0.001250
+3679            GSE130973 human skin                     cl10  RAMP1    747    64  0.056608  0.004582
+3680            GSE130973 human skin                     cl10  RAMP2    747   241  0.271498  0.004582
+3681            GSE130973 human skin                     cl10  RAMP3    747   135  0.141210  0.004582
+3752            GSE130973 human skin                     cl11  RAMP1    654    14  0.016670  0.001443
+3753            GSE130973 human skin                     cl11  RAMP2    654   108  0.151199  0.001443
+3754            GSE130973 human skin                     cl11  RAMP3    654    10  0.012885  0.001443
+3825            GSE130973 human skin                     cl12  RAMP1    600    20  0.022841  0.005726
+3826            GSE130973 human skin                     cl12  RAMP2    600   457  0.742340  0.005726
+3827            GSE130973 human skin                     cl12  RAMP3    600   363  0.557044  0.005726
+3898            GSE130973 human skin                     cl13  RAMP1    514    70  0.129047  0.004619
+3899            GSE130973 human skin                     cl13  RAMP2    514   141  0.261388  0.004619
+3900            GSE130973 human skin                     cl13  RAMP3    514    66  0.119147  0.004619
+3972            GSE130973 human skin                     cl14  RAMP2    285   233  0.836062  0.003756
+3973            GSE130973 human skin                     cl14  RAMP3    285    99  0.295903  0.003756
+4117            GSE130973 human skin                     cl16  RAMP1    208    55  0.259771  0.003486
+4118            GSE130973 human skin                     cl16  RAMP2    208    23  0.085018  0.003486
+4119            GSE130973 human skin                     cl16  RAMP3    208    21  0.091304  0.003486
+4191            GSE130973 human skin                     cl17  RAMP2    177    24  0.115306  0.005188
+4192            GSE130973 human skin                     cl17  RAMP3    177    13  0.038988  0.005188
+4263            GSE130973 human skin                     cl18  RAMP1    124    29  0.231701  0.014069
+4264            GSE130973 human skin                     cl18  RAMP2    124    92  0.777828  0.014069
+4265            GSE130973 human skin                     cl18  RAMP3    124    42  0.328340  0.014069
+4409            GSE130973 human skin                     cl20  RAMP1     82    24  0.285703  0.000000
+4698     GSE190442 human spinal cord                  Oligo-4   GIPR   9908   925  0.090549  0.013049
+4701     GSE190442 human spinal cord                  Oligo-4  RAMP1   9908   686  0.065889  0.013049
+4703     GSE190442 human spinal cord                  Oligo-4  RAMP3   9908   189  0.015022  0.013049
+4771     GSE190442 human spinal cord                  Oligo-5   GIPR   7236   268  0.033577  0.006207
+4774     GSE190442 human spinal cord                  Oligo-5  RAMP1   7236   406  0.054893  0.006207
+4844     GSE190442 human spinal cord                  Oligo-2   GIPR   6595   470  0.070002  0.011702
+4847     GSE190442 human spinal cord                  Oligo-2  RAMP1   6595   586  0.086893  0.011702
+4849     GSE190442 human spinal cord                  Oligo-2  RAMP3   6595   541  0.070754  0.011702
+4917     GSE190442 human spinal cord                  Oligo-1   GIPR   5342   172  0.032071  0.015159
+4920     GSE190442 human spinal cord                  Oligo-1  RAMP1   5342   553  0.101878  0.015159
+4922     GSE190442 human spinal cord                  Oligo-1  RAMP3   5342  1017  0.179310  0.015159
+4992     GSE190442 human spinal cord              Microglia-3  CALCR   4465   121  0.024359  0.007187
+4993     GSE190442 human spinal cord              Microglia-3  RAMP1   4465   199  0.042959  0.007187
+5066     GSE190442 human spinal cord            WM Astrocytes  RAMP1   3651  1835  0.516623  0.010514
+5067     GSE190442 human spinal cord            WM Astrocytes  RAMP2   3651    43  0.010616  0.010514
+5068     GSE190442 human spinal cord            WM Astrocytes  RAMP3   3651   161  0.043361  0.010514
+5139     GSE190442 human spinal cord          GM Astrocytes-2  RAMP1   2663  1184  0.447502  0.009760
+5212     GSE190442 human spinal cord                      OPC  RAMP1   2411  1364  0.577109  0.010266
+5213     GSE190442 human spinal cord                      OPC  RAMP2   2411    36  0.011561  0.010266
+5284     GSE190442 human spinal cord              Microglia-1  CALCR   1883    56  0.029681  0.005240
+5285     GSE190442 human spinal cord              Microglia-1  RAMP1   1883   120  0.060796  0.005240
+5358     GSE190442 human spinal cord              Motoneurons  RAMP1   1331   441  0.299042  0.004406
+5360     GSE190442 human spinal cord              Motoneurons  RAMP3   1331    16  0.010434  0.004406
+5428     GSE190442 human spinal cord                  Oligo-3   GIPR    939    38  0.038368  0.008361
+5431     GSE190442 human spinal cord                  Oligo-3  RAMP1    939    53  0.053663  0.008361
+5433     GSE190442 human spinal cord                  Oligo-3  RAMP3    939    30  0.018159  0.008361
+5503     GSE190442 human spinal cord  Proliferating Microglia  CALCR    877    24  0.027086  0.008716
+5504     GSE190442 human spinal cord  Proliferating Microglia  RAMP1    877    50  0.053806  0.008716
+5576     GSE190442 human spinal cord              Microglia-4  CALCR    875    46  0.047323  0.008562
+5577     GSE190442 human spinal cord              Microglia-4  RAMP1    875    44  0.050255  0.008562
+5647     GSE190442 human spinal cord                  Oligo-6   GIPR    861    25  0.028511  0.006989
+5650     GSE190442 human spinal cord                  Oligo-6  RAMP1    861    56  0.062272  0.006989
+5722     GSE190442 human spinal cord   Perivascular Microglia  CALCR    695    14  0.019515  0.004436
+5723     GSE190442 human spinal cord   Perivascular Microglia  RAMP1    695    24  0.031243  0.004436
+5795     GSE190442 human spinal cord              Macrophages  CALCR    560    22  0.035924  0.006743
+5796     GSE190442 human spinal cord              Macrophages  RAMP1    560    22  0.038034  0.006743
+5868     GSE190442 human spinal cord              Microglia-2  CALCR    508    11  0.021668  0.012753
+5869     GSE190442 human spinal cord              Microglia-2  RAMP1    508   102  0.195103  0.012753
+5942     GSE190442 human spinal cord               Meninges-4  RAMP1    499    75  0.137479  0.011665
+5943     GSE190442 human spinal cord               Meninges-4  RAMP2    499    10  0.019058  0.011665
+6015     GSE190442 human spinal cord      Ven/Cap Endothelial  RAMP1    381    23  0.052674  0.011828
+6016     GSE190442 human spinal cord      Ven/Cap Endothelial  RAMP2    381   131  0.334930  0.011828
+6017     GSE190442 human spinal cord      Ven/Cap Endothelial  RAMP3    381   175  0.460126  0.011828
+6088     GSE190442 human spinal cord          GM Astrocytes-1  RAMP1    368   232  0.655809  0.008867
+6234     GSE190442 human spinal cord              Lymphocytes  RAMP1    214    10  0.030345  0.005603
+6307     GSE190442 human spinal cord               Meninges-3  RAMP1    214    15  0.070137  0.009005
+6451     GSE190442 human spinal cord               Meninges-2   GCGR    159    12  0.072702  0.009441
+6526     GSE190442 human spinal cord             Pericytes/SM  RAMP1    145    27  0.175788  0.015359
+6599     GSE190442 human spinal cord          Ependymal Cells  RAMP1    123    41  0.326193  0.020878
+6673     GSE190442 human spinal cord     Arterial Endothelial  RAMP2     94    44  0.472879  0.018210
+6674     GSE190442 human spinal cord     Arterial Endothelial  RAMP3     94    24  0.204079  0.018210
+6818     GSE190442 human spinal cord                  Inh-V-1  RAMP1     90    25  0.274901  0.035193
+6964     GSE190442 human spinal cord              Ex-Dorsal-4  RAMP1     71    20  0.286335  0.036721
+7037     GSE190442 human spinal cord                  Inh-V-3  RAMP1     70    59  0.905467  0.051593
+7185     GSE190442 human spinal cord             Inh-Dorsal-8  RAMP3     67    17  0.240517  0.031636
+7472     GSE190442 human spinal cord                  Inh-V-2   GIPR     64    11  0.172151  0.063129
+7475     GSE190442 human spinal cord                  Inh-V-2  RAMP1     64    35  0.570829  0.063129
+7691     GSE190442 human spinal cord             Inh-Dorsal-7   GIPR     59    15  0.259373  0.029058
+7767     GSE190442 human spinal cord             Inh-Dorsal-1  RAMP1     59    23  0.397071  0.062329
+7840     GSE190442 human spinal cord                   Ex-M-4  RAMP1     58    35  0.713609  0.041123
+7913     GSE190442 human spinal cord                Schwann-2  RAMP1     57    18  0.235734  0.018388
+8059     GSE190442 human spinal cord                  Inh-M-1  RAMP1     55    12  0.212898  0.045225
+8279   GSE201546 Jung guinea pig DRG                      cl0  RAMP1   5238  2570  0.474616  0.002010
+8280   GSE201546 Jung guinea pig DRG                      cl0  RAMP2   5238  2236  0.408627  0.002010
+8281   GSE201546 Jung guinea pig DRG                      cl0  RAMP3   5238  1328  0.236366  0.002010
+8328   GSE201546 Jung guinea pig DRG                      cl1  RAMP1   5117   341  0.064046  0.000402
+8329   GSE201546 Jung guinea pig DRG                      cl1  RAMP2   5117  1999  0.389942  0.000402
+8330   GSE201546 Jung guinea pig DRG                      cl1  RAMP3   5117   164  0.031859  0.000402
+8377   GSE201546 Jung guinea pig DRG                      cl2  RAMP1   3935   304  0.072601  0.001548
+8378   GSE201546 Jung guinea pig DRG                      cl2  RAMP2   3935  1217  0.307739  0.001548
+8379   GSE201546 Jung guinea pig DRG                      cl2  RAMP3   3935   138  0.032888  0.001548
+8426   GSE201546 Jung guinea pig DRG                      cl3  RAMP1   3822  3688  0.984385  0.002583
+8427   GSE201546 Jung guinea pig DRG                      cl3  RAMP2   3822   488  0.082633  0.002583
+8428   GSE201546 Jung guinea pig DRG                      cl3  RAMP3   3822  2442  0.618690  0.002583
+8475   GSE201546 Jung guinea pig DRG                      cl4  RAMP1   3205  2720  0.873069  0.004675
+8476   GSE201546 Jung guinea pig DRG                      cl4  RAMP2   3205  1713  0.507588  0.004675
+8477   GSE201546 Jung guinea pig DRG                      cl4  RAMP3   3205  2125  0.678735  0.004675
+8524   GSE201546 Jung guinea pig DRG                      cl5  RAMP1   3202   415  0.110149  0.001918
+8525   GSE201546 Jung guinea pig DRG                      cl5  RAMP2   3202  1085  0.328625  0.001918
+8526   GSE201546 Jung guinea pig DRG                      cl5  RAMP3   3202   180  0.043664  0.001918
+8573   GSE201546 Jung guinea pig DRG                      cl6  RAMP1   2956  1239  0.409670  0.001065
+8574   GSE201546 Jung guinea pig DRG                      cl6  RAMP2   2956  1049  0.343348  0.001065
+8575   GSE201546 Jung guinea pig DRG                      cl6  RAMP3   2956   648  0.210655  0.001065
+8622   GSE201546 Jung guinea pig DRG                      cl7  RAMP1   2536   479  0.166441  0.003354
+8623   GSE201546 Jung guinea pig DRG                      cl7  RAMP2   2536  1616  0.626676  0.003354
+8624   GSE201546 Jung guinea pig DRG                      cl7  RAMP3   2536   267  0.090187  0.003354
+8671   GSE201546 Jung guinea pig DRG                      cl8  RAMP1   2017  1120  0.521691  0.001777
+8672   GSE201546 Jung guinea pig DRG                      cl8  RAMP2   2017   246  0.101946  0.001777
+8673   GSE201546 Jung guinea pig DRG                      cl8  RAMP3   2017   658  0.280960  0.001777
+8720   GSE201546 Jung guinea pig DRG                      cl9  RAMP1   1970  1526  0.789799  0.006894
+8721   GSE201546 Jung guinea pig DRG                      cl9  RAMP2   1970  1553  0.800784  0.006894
+8722   GSE201546 Jung guinea pig DRG                      cl9  RAMP3   1970  1252  0.636309  0.006894
+8769   GSE201546 Jung guinea pig DRG                     cl10  RAMP1   1767   979  0.535786  0.003219
+8770   GSE201546 Jung guinea pig DRG                     cl10  RAMP2   1767   897  0.477320  0.003219
+8771   GSE201546 Jung guinea pig DRG                     cl10  RAMP3   1767  1203  0.704785  0.003219
+8818   GSE201546 Jung guinea pig DRG                     cl11  RAMP1   1590  1539  0.994280  0.004690
+8819   GSE201546 Jung guinea pig DRG                     cl11  RAMP2   1590   696  0.401643  0.004690
+8820   GSE201546 Jung guinea pig DRG                     cl11  RAMP3   1590  1455  0.960938  0.004690
+8867   GSE201546 Jung guinea pig DRG                     cl12  RAMP1   1478   127  0.078668  0.005706
+8868   GSE201546 Jung guinea pig DRG                     cl12  RAMP2   1478   245  0.146422  0.005706
+8869   GSE201546 Jung guinea pig DRG                     cl12  RAMP3   1478    59  0.037698  0.005706
+8916   GSE201546 Jung guinea pig DRG                     cl13  RAMP1   1342  1219  0.992741  0.020248
+8917   GSE201546 Jung guinea pig DRG                     cl13  RAMP2   1342   777  0.610813  0.020248
+8918   GSE201546 Jung guinea pig DRG                     cl13  RAMP3   1342  1049  0.868593  0.020248
+8965   GSE201546 Jung guinea pig DRG                     cl14  RAMP1   1021   590  0.554608  0.002970
+8966   GSE201546 Jung guinea pig DRG                     cl14  RAMP2   1021   240  0.178656  0.002970
+8967   GSE201546 Jung guinea pig DRG                     cl14  RAMP3   1021   358  0.283247  0.002970
+9014   GSE201546 Jung guinea pig DRG                     cl15  RAMP1    925   892  0.990155  0.007812
+9015   GSE201546 Jung guinea pig DRG                     cl15  RAMP2    925   325  0.293130  0.007812
+9016   GSE201546 Jung guinea pig DRG                     cl15  RAMP3    925   625  0.676571  0.007812
+9063   GSE201546 Jung guinea pig DRG                     cl16  RAMP1    863   193  0.217127  0.012237
+9064   GSE201546 Jung guinea pig DRG                     cl16  RAMP2    863   401  0.457930  0.012237
+9065   GSE201546 Jung guinea pig DRG                     cl16  RAMP3    863   108  0.115251  0.012237
+9112   GSE201546 Jung guinea pig DRG                     cl17  RAMP1    851   259  0.282061  0.000878
+9113   GSE201546 Jung guinea pig DRG                     cl17  RAMP2    851   735  0.870671  0.000878
+9114   GSE201546 Jung guinea pig DRG                     cl17  RAMP3    851   449  0.509189  0.000878
+9161   GSE201546 Jung guinea pig DRG                     cl18  RAMP1    777   604  0.799982  0.016858
+9162   GSE201546 Jung guinea pig DRG                     cl18  RAMP2    777   598  0.884077  0.016858
+9163   GSE201546 Jung guinea pig DRG                     cl18  RAMP3    777   607  0.844370  0.016858
+9210   GSE201546 Jung guinea pig DRG                     cl19  RAMP1    731   448  0.597260  0.001101
+9211   GSE201546 Jung guinea pig DRG                     cl19  RAMP2    731   305  0.391531  0.001101
+9212   GSE201546 Jung guinea pig DRG                     cl19  RAMP3    731   249  0.293746  0.001101
+9259   GSE201546 Jung guinea pig DRG                     cl20  RAMP1    632    93  0.147426  0.000876
+9260   GSE201546 Jung guinea pig DRG                     cl20  RAMP2    632   142  0.210787  0.000876
+9261   GSE201546 Jung guinea pig DRG                     cl20  RAMP3    632    66  0.104477  0.000876
+9308   GSE201546 Jung guinea pig DRG                     cl21  RAMP1    387   387  1.000000  0.027686
+9309   GSE201546 Jung guinea pig DRG                     cl21  RAMP2    387   372  0.975860  0.027686
+9310   GSE201546 Jung guinea pig DRG                     cl21  RAMP3    387   387  1.000000  0.027686
+9357   GSE201546 Jung guinea pig DRG                     cl22  RAMP1    296    85  0.281560  0.008961
+9358   GSE201546 Jung guinea pig DRG                     cl22  RAMP2    296    31  0.093042  0.008961
+9359   GSE201546 Jung guinea pig DRG                     cl22  RAMP3    296    44  0.140987  0.008961
+9406   GSE201546 Jung guinea pig DRG                     cl23  RAMP1    293   115  0.378459  0.000254
+9407   GSE201546 Jung guinea pig DRG                     cl23  RAMP2    293    72  0.219240  0.000254
+9408   GSE201546 Jung guinea pig DRG                     cl23  RAMP3    293    41  0.123648  0.000254
+9455   GSE201546 Jung guinea pig DRG                     cl24  RAMP1    269   200  0.734090  0.005622
+9456   GSE201546 Jung guinea pig DRG                     cl24  RAMP2    269   134  0.443016  0.005622
+9457   GSE201546 Jung guinea pig DRG                     cl24  RAMP3    269   258  0.985609  0.005622
+9504   GSE201546 Jung guinea pig DRG                     cl25  RAMP1    234    71  0.275678  0.011016
+9505   GSE201546 Jung guinea pig DRG                     cl25  RAMP2    234   134  0.567925  0.011016
+9506   GSE201546 Jung guinea pig DRG                     cl25  RAMP3    234    40  0.158387  0.011016
+9733      GSE201585 Jung macaque DRG                      cl0  RAMP1  14342   459  0.024600  0.002226
+9734      GSE201585 Jung macaque DRG                      cl0  RAMP2  14342   646  0.034813  0.002226
+9735      GSE201585 Jung macaque DRG                      cl0  RAMP3  14342  2297  0.108857  0.002226
+9793      GSE201585 Jung macaque DRG                      cl1  RAMP1   9914   176  0.016022  0.005941
+9794      GSE201585 Jung macaque DRG                      cl1  RAMP2   9914   286  0.026726  0.005941
+9795      GSE201585 Jung macaque DRG                      cl1  RAMP3   9914  1115  0.100653  0.005941
+9853      GSE201585 Jung macaque DRG                      cl2  RAMP1   7274   204  0.025546  0.004253
+9854      GSE201585 Jung macaque DRG                      cl2  RAMP2   7274   290  0.031896  0.004253
+9855      GSE201585 Jung macaque DRG                      cl2  RAMP3   7274  4587  0.620856  0.004253
+9913      GSE201585 Jung macaque DRG                      cl3  RAMP1   7113   340  0.032929  0.004459
+9914      GSE201585 Jung macaque DRG                      cl3  RAMP2   7113   460  0.043155  0.004459
+9915      GSE201585 Jung macaque DRG                      cl3  RAMP3   7113  3356  0.451289  0.004459
+9973      GSE201585 Jung macaque DRG                      cl4  RAMP1   6543   289  0.038788  0.001455
+9974      GSE201585 Jung macaque DRG                      cl4  RAMP2   6543   632  0.075248  0.001455
+9975      GSE201585 Jung macaque DRG                      cl4  RAMP3   6543   509  0.059533  0.001455
+10033     GSE201585 Jung macaque DRG                      cl5  RAMP1   6250   134  0.019227  0.001697
+10034     GSE201585 Jung macaque DRG                      cl5  RAMP2   6250   191  0.025123  0.001697
+10035     GSE201585 Jung macaque DRG                      cl5  RAMP3   6250  1154  0.159977  0.001697
+10093     GSE201585 Jung macaque DRG                      cl6  RAMP1   6108    78  0.012322  0.008073
+10094     GSE201585 Jung macaque DRG                      cl6  RAMP2   6108   240  0.038184  0.008073
+10095     GSE201585 Jung macaque DRG                      cl6  RAMP3   6108   176  0.027253  0.008073
+10152     GSE201585 Jung macaque DRG                      cl7  CALCR   5886    49  0.005844  0.003220
+10153     GSE201585 Jung macaque DRG                      cl7  RAMP1   5886   138  0.018879  0.003220
+10154     GSE201585 Jung macaque DRG                      cl7  RAMP2   5886   154  0.020209  0.003220
+10155     GSE201585 Jung macaque DRG                      cl7  RAMP3   5886   653  0.087293  0.003220
+10213     GSE201585 Jung macaque DRG                      cl8  RAMP1   5572   411  0.066722  0.001381
+10214     GSE201585 Jung macaque DRG                      cl8  RAMP2   5572   235  0.038707  0.001381
+10215     GSE201585 Jung macaque DRG                      cl8  RAMP3   5572   629  0.096232  0.001381
+10273     GSE201585 Jung macaque DRG                      cl9  RAMP1   5357   448  0.052975  0.003134
+10274     GSE201585 Jung macaque DRG                      cl9  RAMP2   5357   264  0.031056  0.003134
+10275     GSE201585 Jung macaque DRG                      cl9  RAMP3   5357  1413  0.244378  0.003134
+10333     GSE201585 Jung macaque DRG                     cl10  RAMP1   4480   460  0.077718  0.007637
+10334     GSE201585 Jung macaque DRG                     cl10  RAMP2   4480   829  0.140992  0.007637
+10335     GSE201585 Jung macaque DRG                     cl10  RAMP3   4480  1286  0.222190  0.007637
+10392     GSE201585 Jung macaque DRG                     cl11  CALCR   4157    24  0.005459  0.004873
+10393     GSE201585 Jung macaque DRG                     cl11  RAMP1   4157   112  0.026415  0.004873
+10394     GSE201585 Jung macaque DRG                     cl11  RAMP2   4157   121  0.027958  0.004873
+10451     GSE201585 Jung macaque DRG                     cl12   GCGR   3397    49  0.013276  0.007665
+10453     GSE201585 Jung macaque DRG                     cl12  RAMP1   3397    89  0.024635  0.007665
+10454     GSE201585 Jung macaque DRG                     cl12  RAMP2   3397   424  0.079794  0.007665
+10455     GSE201585 Jung macaque DRG                     cl12  RAMP3   3397  2308  0.883948  0.007665
+10511     GSE201585 Jung macaque DRG                     cl13   GCGR   3273    20  0.005003  0.004107
+10513     GSE201585 Jung macaque DRG                     cl13  RAMP1   3273    60  0.017424  0.004107
+10514     GSE201585 Jung macaque DRG                     cl13  RAMP2   3273   208  0.051914  0.004107
+10515     GSE201585 Jung macaque DRG                     cl13  RAMP3   3273  2687  0.880753  0.004107
+10573     GSE201585 Jung macaque DRG                     cl14  RAMP1   2986    31  0.008641  0.002401
+10574     GSE201585 Jung macaque DRG                     cl14  RAMP2   2986    32  0.008696  0.002401
+10575     GSE201585 Jung macaque DRG                     cl14  RAMP3   2986   288  0.067064  0.002401
+10633     GSE201585 Jung macaque DRG                     cl15  RAMP1   2970   268  0.081036  0.005645
+10634     GSE201585 Jung macaque DRG                     cl15  RAMP2   2970   286  0.086909  0.005645
+10635     GSE201585 Jung macaque DRG                     cl15  RAMP3   2970   486  0.125266  0.005645
+10693     GSE201585 Jung macaque DRG                     cl16  RAMP1   2874    76  0.018600  0.003066
+10694     GSE201585 Jung macaque DRG                     cl16  RAMP2   2874  1202  0.405815  0.003066
+10695     GSE201585 Jung macaque DRG                     cl16  RAMP3   2874   841  0.256296  0.003066
+10753     GSE201585 Jung macaque DRG                     cl17  RAMP1   2751   209  0.050906  0.003247
+10754     GSE201585 Jung macaque DRG                     cl17  RAMP2   2751    84  0.023305  0.003247
+10755     GSE201585 Jung macaque DRG                     cl17  RAMP3   2751  1182  0.391383  0.003247
+10813     GSE201585 Jung macaque DRG                     cl18  RAMP1   2705   213  0.069823  0.004153
+10814     GSE201585 Jung macaque DRG                     cl18  RAMP2   2705   217  0.072854  0.004153
+10815     GSE201585 Jung macaque DRG                     cl18  RAMP3   2705   364  0.116732  0.004153
+10873     GSE201585 Jung macaque DRG                     cl19  RAMP1   2684   108  0.038791  0.001893
+10874     GSE201585 Jung macaque DRG                     cl19  RAMP2   2684   215  0.072176  0.001893
+10875     GSE201585 Jung macaque DRG                     cl19  RAMP3   2684   451  0.145568  0.001893
+10933     GSE201585 Jung macaque DRG                     cl20  RAMP1   2681    70  0.025983  0.003024
+10934     GSE201585 Jung macaque DRG                     cl20  RAMP2   2681   102  0.036823  0.003024
+10935     GSE201585 Jung macaque DRG                     cl20  RAMP3   2681   165  0.056433  0.003024
+10993     GSE201585 Jung macaque DRG                     cl21  RAMP1   2624   215  0.070905  0.004343
+10994     GSE201585 Jung macaque DRG                     cl21  RAMP2   2624   106  0.036126  0.004343
+10995     GSE201585 Jung macaque DRG                     cl21  RAMP3   2624    33  0.009576  0.004343
+11053     GSE201585 Jung macaque DRG                     cl22  RAMP1   2189   100  0.046474  0.009679
+11054     GSE201585 Jung macaque DRG                     cl22  RAMP2   2189   479  0.217941  0.009679
+11055     GSE201585 Jung macaque DRG                     cl22  RAMP3   2189   223  0.102567  0.009679
+11111     GSE201585 Jung macaque DRG                     cl23   GCGR   1826   277  0.150113  0.031083
+11113     GSE201585 Jung macaque DRG                     cl23  RAMP1   1826   197  0.094588  0.031083
+11114     GSE201585 Jung macaque DRG                     cl23  RAMP2   1826   234  0.121169  0.031083
+11115     GSE201585 Jung macaque DRG                     cl23  RAMP3   1826  1011  0.573852  0.031083
+11172     GSE201585 Jung macaque DRG                     cl24  CALCR   1786    46  0.023375  0.001386
+11173     GSE201585 Jung macaque DRG                     cl24  RAMP1   1786   555  0.287325  0.001386
+11174     GSE201585 Jung macaque DRG                     cl24  RAMP2   1786   228  0.102954  0.001386
+11175     GSE201585 Jung macaque DRG                     cl24  RAMP3   1786    90  0.047353  0.001386
+11231     GSE201585 Jung macaque DRG                     cl25   GCGR   1488    44  0.022411  0.003253
+11233     GSE201585 Jung macaque DRG                     cl25  RAMP1   1488    63  0.027074  0.003253
+11234     GSE201585 Jung macaque DRG                     cl25  RAMP2   1488    85  0.034875  0.003253
+11235     GSE201585 Jung macaque DRG                     cl25  RAMP3   1488   466  0.275072  0.003253
+11293     GSE201585 Jung macaque DRG                     cl26  RAMP1   1216    99  0.045256  0.016430
+11294     GSE201585 Jung macaque DRG                     cl26  RAMP2   1216    75  0.054160  0.016430
+11295     GSE201585 Jung macaque DRG                     cl26  RAMP3   1216   537  0.450195  0.016430
+11353     GSE201585 Jung macaque DRG                     cl27  RAMP1   1202    45  0.036865  0.029315
+11354     GSE201585 Jung macaque DRG                     cl27  RAMP2   1202    75  0.056937  0.029315
+11355     GSE201585 Jung macaque DRG                     cl27  RAMP3   1202   990  0.893590  0.029315
+11413     GSE201585 Jung macaque DRG                     cl28  RAMP1   1109    15  0.011102  0.002309
+11414     GSE201585 Jung macaque DRG                     cl28  RAMP2   1109    58  0.049233  0.002309
+11415     GSE201585 Jung macaque DRG                     cl28  RAMP3   1109   147  0.087325  0.002309
+11473     GSE201585 Jung macaque DRG                     cl29  RAMP1    835    75  0.076450  0.004642
+11474     GSE201585 Jung macaque DRG                     cl29  RAMP2    835    85  0.086028  0.004642
+11475     GSE201585 Jung macaque DRG                     cl29  RAMP3    835    79  0.090936  0.004642
+11533     GSE201585 Jung macaque DRG                     cl30  RAMP1    748    96  0.114335  0.002598
+11534     GSE201585 Jung macaque DRG                     cl30  RAMP2    748    46  0.054813  0.002598
+11535     GSE201585 Jung macaque DRG                     cl30  RAMP3    748   435  0.559639  0.002598
+11593     GSE201585 Jung macaque DRG                     cl31  RAMP1    541    66  0.103347  0.001881
+11594     GSE201585 Jung macaque DRG                     cl31  RAMP2    541    27  0.045600  0.001881
+11595     GSE201585 Jung macaque DRG                     cl31  RAMP3    541    64  0.092628  0.001881
+11945       GSE201586 Jung human DRG                      cl1  RAMP1  17461   486  0.014086  0.003558
+11946       GSE201586 Jung human DRG                      cl1  RAMP2  17461   405  0.012226  0.003558
+11947       GSE201586 Jung human DRG                      cl1  RAMP3  17461   214  0.006515  0.003558
+12018       GSE201586 Jung human DRG                      cl2  RAMP1  14194   457  0.021850  0.003404
+12019       GSE201586 Jung human DRG                      cl2  RAMP2  14194   671  0.033299  0.003404
+12020       GSE201586 Jung human DRG                      cl2  RAMP3  14194   753  0.042591  0.003404
+12162       GSE201586 Jung human DRG                      cl4   GCGR   9932   378  0.034378  0.005354
+12164       GSE201586 Jung human DRG                      cl4  RAMP1   9932   131  0.008927  0.005354
+12165       GSE201586 Jung human DRG                      cl4  RAMP2   9932   603  0.050579  0.005354
+12237       GSE201586 Jung human DRG                      cl5  RAMP1   9436    69  0.007188  0.003742
+12238       GSE201586 Jung human DRG                      cl5  RAMP2   9436    98  0.010358  0.003742
+12239       GSE201586 Jung human DRG                      cl5  RAMP3   9436    82  0.007848  0.003742
+12311       GSE201586 Jung human DRG                      cl6  RAMP2   6256  1261  0.170152  0.010887
+12312       GSE201586 Jung human DRG                      cl6  RAMP3   6256  1944  0.294260  0.010887
+12381       GSE201586 Jung human DRG                      cl7   GCGR   6024   161  0.020423  0.004183
+12383       GSE201586 Jung human DRG                      cl7  RAMP1   6024   127  0.010968  0.004183
+12384       GSE201586 Jung human DRG                      cl7  RAMP2   6024   205  0.024141  0.004183
+12385       GSE201586 Jung human DRG                      cl7  RAMP3   6024    79  0.011084  0.004183
+12454       GSE201586 Jung human DRG                      cl8   GCGR   5823    37  0.006332  0.003252
+12455       GSE201586 Jung human DRG                      cl8  CALCR   5823    29  0.004083  0.003252
+12456       GSE201586 Jung human DRG                      cl8  RAMP1   5823    48  0.006473  0.003252
+12457       GSE201586 Jung human DRG                      cl8  RAMP2   5823   114  0.017639  0.003252
+12458       GSE201586 Jung human DRG                      cl8  RAMP3   5823   140  0.019663  0.003252
+12527       GSE201586 Jung human DRG                      cl9   GCGR   5359    31  0.005766  0.003844
+12529       GSE201586 Jung human DRG                      cl9  RAMP1   5359   132  0.011376  0.003844
+12530       GSE201586 Jung human DRG                      cl9  RAMP2   5359  1028  0.162866  0.003844
+12531       GSE201586 Jung human DRG                      cl9  RAMP3   5359  1174  0.190362  0.003844
+12598       GSE201586 Jung human DRG                     cl10  GLP1R   5247    49  0.006549  0.004015
+12600       GSE201586 Jung human DRG                     cl10   GCGR   5247   404  0.071256  0.004015
+12602       GSE201586 Jung human DRG                     cl10  RAMP1   5247    33  0.006085  0.004015
+12603       GSE201586 Jung human DRG                     cl10  RAMP2   5247    93  0.015002  0.004015
+12604       GSE201586 Jung human DRG                     cl10  RAMP3   5247    36  0.006333  0.004015
+12674       GSE201586 Jung human DRG                     cl11  CALCR   5057    37  0.006162  0.006128
+12675       GSE201586 Jung human DRG                     cl11  RAMP1   5057    59  0.010529  0.006128
+12820       GSE201586 Jung human DRG                     cl13  CALCR   3628    97  0.019414  0.004011
+12821       GSE201586 Jung human DRG                     cl13  RAMP1   3628    21  0.004140  0.004011
+12822       GSE201586 Jung human DRG                     cl13  RAMP2   3628    40  0.011009  0.004011
+12823       GSE201586 Jung human DRG                     cl13  RAMP3   3628    20  0.005401  0.004011
+12894       GSE201586 Jung human DRG                     cl14  RAMP1   3494   599  0.120490  0.004142
+12895       GSE201586 Jung human DRG                     cl14  RAMP2   3494    24  0.005108  0.004142
+12896       GSE201586 Jung human DRG                     cl14  RAMP3   3494    34  0.009861  0.004142
+12968       GSE201586 Jung human DRG                     cl15  RAMP2   2528   402  0.147230  0.018715
+13040       GSE201586 Jung human DRG                     cl16  RAMP1   2410    44  0.011387  0.010620
+13041       GSE201586 Jung human DRG                     cl16  RAMP2   2410    72  0.022543  0.010620
+13042       GSE201586 Jung human DRG                     cl16  RAMP3   2410    47  0.012919  0.010620
+13111       GSE201586 Jung human DRG                     cl17   GCGR   2357    67  0.026131  0.013456
+13112       GSE201586 Jung human DRG                     cl17  CALCR   2357    47  0.018057  0.013456
+13113       GSE201586 Jung human DRG                     cl17  RAMP1   2357   109  0.034009  0.013456
+13114       GSE201586 Jung human DRG                     cl17  RAMP2   2357   200  0.066820  0.013456
+13115       GSE201586 Jung human DRG                     cl17  RAMP3   2357    88  0.029087  0.013456
+13184       GSE201586 Jung human DRG                     cl18   GCGR   2301    68  0.020771  0.019023
+13186       GSE201586 Jung human DRG                     cl18  RAMP1   2301    90  0.026105  0.019023
+13187       GSE201586 Jung human DRG                     cl18  RAMP2   2301   115  0.038302  0.019023
+13188       GSE201586 Jung human DRG                     cl18  RAMP3   2301   298  0.094104  0.019023
+13259       GSE201586 Jung human DRG                     cl19  RAMP1   2140   108  0.028707  0.009453
+13260       GSE201586 Jung human DRG                     cl19  RAMP2   2140    77  0.024896  0.009453
+13261       GSE201586 Jung human DRG                     cl19  RAMP3   2140   297  0.120997  0.009453
+13332       GSE201586 Jung human DRG                     cl20  RAMP1   1883   266  0.119794  0.004561
+13333       GSE201586 Jung human DRG                     cl20  RAMP2   1883    69  0.032035  0.004561
+13334       GSE201586 Jung human DRG                     cl20  RAMP3   1883    36  0.015835  0.004561
+13406       GSE201586 Jung human DRG                     cl21  RAMP2   1037   163  0.146727  0.021499
+13548       GSE201586 Jung human DRG                     cl23   GIPR    747    11  0.015062  0.006318
+13905       GSE201653 Jung mouse DRG                      cl0  RAMP2   8015  1822  0.204394  0.003365
+13974       GSE201653 Jung mouse DRG                      cl1  RAMP2   4994  1366  0.260547  0.001861
+14042       GSE201653 Jung mouse DRG                      cl2  RAMP1   4887    37  0.002825  0.002693
+14043       GSE201653 Jung mouse DRG                      cl2  RAMP2   4887   771  0.082405  0.002693
+14044       GSE201653 Jung mouse DRG                      cl2  RAMP3   4887    42  0.002970  0.002693
+14112       GSE201653 Jung mouse DRG                      cl3  RAMP2   4753  1067  0.216176  0.002776
+14181       GSE201653 Jung mouse DRG                      cl4  RAMP2   3088    83  0.013360  0.002361
+14182       GSE201653 Jung mouse DRG                      cl4  RAMP3   3088    36  0.008762  0.002361
+14249       GSE201653 Jung mouse DRG                      cl5  RAMP1   2656    14  0.004579  0.001860
+14250       GSE201653 Jung mouse DRG                      cl5  RAMP2   2656   473  0.166603  0.001860
+14251       GSE201653 Jung mouse DRG                      cl5  RAMP3   2656    10  0.003750  0.001860
+14319       GSE201653 Jung mouse DRG                      cl6  RAMP2   2173   826  0.358303  0.004950
+14320       GSE201653 Jung mouse DRG                      cl6  RAMP3   2173    28  0.010613  0.004950
+14388       GSE201653 Jung mouse DRG                      cl7  RAMP2   1669   252  0.135929  0.003282
+14457       GSE201653 Jung mouse DRG                      cl8  RAMP2   1499   136  0.084800  0.026061
+14526       GSE201653 Jung mouse DRG                      cl9  RAMP2   1437   148  0.102014  0.024652
+14595       GSE201653 Jung mouse DRG                     cl10  RAMP2   1380    55  0.027464  0.006506
+14664       GSE201653 Jung mouse DRG                     cl11  RAMP2   1140    53  0.033491  0.002999
+14665       GSE201653 Jung mouse DRG                     cl11  RAMP3   1140    28  0.021593  0.002999
+14732       GSE201653 Jung mouse DRG                     cl12  RAMP1    912    96  0.094290  0.003097
+14733       GSE201653 Jung mouse DRG                     cl12  RAMP2    912   307  0.307197  0.003097
+14802       GSE201653 Jung mouse DRG                     cl13  RAMP2    896    52  0.052765  0.016757
+14803       GSE201653 Jung mouse DRG                     cl13  RAMP3    896    20  0.021837  0.016757
+14871       GSE201653 Jung mouse DRG                     cl14  RAMP2    894    58  0.062983  0.024778
+14939       GSE201653 Jung mouse DRG                     cl15  RAMP1    788    12  0.015217  0.003682
+14940       GSE201653 Jung mouse DRG                     cl15  RAMP2    788   225  0.259827  0.003682
+15009       GSE201653 Jung mouse DRG                     cl16  RAMP2    748    12  0.006851  0.004166
+15078       GSE201653 Jung mouse DRG                     cl17  RAMP2    552    19  0.030002  0.009154
+15146       GSE201653 Jung mouse DRG                     cl18  RAMP1    458    34  0.056180  0.007786
+15147       GSE201653 Jung mouse DRG                     cl18  RAMP2    458    11  0.019102  0.007786
+15215       GSE201653 Jung mouse DRG                     cl19  RAMP1    442    26  0.051523  0.003872
+15216       GSE201653 Jung mouse DRG                     cl19  RAMP2    442    25  0.028824  0.003872
+15284       GSE201653 Jung mouse DRG                     cl20  RAMP1    338    29  0.052136  0.009176
+15285       GSE201653 Jung mouse DRG                     cl20  RAMP2    338    29  0.073537  0.009176
+15353       GSE201653 Jung mouse DRG                     cl21  RAMP1    269    21  0.062603  0.003534
+15354       GSE201653 Jung mouse DRG                     cl21  RAMP2    269    32  0.078608  0.003534
+15423       GSE201653 Jung mouse DRG                     cl22  RAMP2    204    14  0.067366  0.028353
+15492       GSE201653 Jung mouse DRG                     cl23  RAMP2    196    49  0.241863  0.001672
+15850            GSE168243 human DRG                      cl0  RAMP3    184    19  0.100020  0.003564
+15923            GSE168243 human DRG                      cl1  RAMP3    177    18  0.104052  0.014625
+15996            GSE168243 human DRG                      cl2  RAMP3    160    14  0.076873  0.004187
+16065            GSE168243 human DRG                      cl3   GCGR    151    17  0.059368  0.015819
+16069            GSE168243 human DRG                      cl3  RAMP3    151    24  0.125026  0.015819
+16140            GSE168243 human DRG                      cl4  RAMP1    147    14  0.088686  0.003270
+16142            GSE168243 human DRG                      cl4  RAMP3    147    41  0.264198  0.003270
+16215            GSE168243 human DRG                      cl5  RAMP3    127    27  0.134786  0.034249
+16288            GSE168243 human DRG                      cl6  RAMP3    125    80  0.783202  0.012907
+16357            GSE168243 human DRG                      cl7   GCGR    124    11  0.085930  0.022711
+16361            GSE168243 human DRG                      cl7  RAMP3    124    23  0.135934  0.022711
+16434            GSE168243 human DRG                      cl8  RAMP3    121    18  0.097156  0.035966
+16580            GSE168243 human DRG                     cl10  RAMP3     93    15  0.118852  0.029326
+17004         GSE185173 mouse nodose                     NG14  RAMP1    741    76  0.101847  0.011703
+17005         GSE185173 mouse nodose                     NG14  RAMP2    741    48  0.064638  0.011703
+17073         GSE185173 mouse nodose                     NG16  RAMP1    674    22  0.033043  0.016668
+17074         GSE185173 mouse nodose                     NG16  RAMP2    674    48  0.072204  0.016668
+17143         GSE185173 mouse nodose              Endothelial  RAMP2    543   316  0.578880  0.013238
+17144         GSE185173 mouse nodose              Endothelial  RAMP3    543    22  0.040530  0.013238
+17211         GSE185173 mouse nodose                     NG12  RAMP1    382    10  0.019223  0.018275
+17212         GSE185173 mouse nodose                     NG12  RAMP2    382    21  0.056752  0.018275
+17281         GSE185173 mouse nodose           Satellite glia  RAMP2    337    40  0.117474  0.005775
+17349         GSE185173 mouse nodose                      NG8  RAMP1    309    53  0.164797  0.008048
+17350         GSE185173 mouse nodose                      NG8  RAMP2    309    11  0.029078  0.008048
+17418         GSE185173 mouse nodose                     NG11  RAMP1    295    35  0.118360  0.005537
+17419         GSE185173 mouse nodose                     NG11  RAMP2    295    19  0.064497  0.005537
+17488         GSE185173 mouse nodose                     NG17  RAMP2    263    11  0.040003  0.002711
+17557         GSE185173 mouse nodose                     NG18  RAMP2    261    15  0.057899  0.010672
+17625         GSE185173 mouse nodose                     NG13  RAMP1    252    70  0.250840  0.002787
+17694         GSE185173 mouse nodose                     NG15  RAMP1    224    11  0.042026  0.007932
+17695         GSE185173 mouse nodose                     NG15  RAMP2    224    13  0.040490  0.007932
+18039         GSE185173 mouse nodose                     NG10  RAMP1     92    11  0.104834  0.003671
+18246         GSE185173 mouse nodose              Sympathetic  RAMP1     84    42  0.504982  0.010514
+18315         GSE185173 mouse nodose                      NG6  RAMP1     77    13  0.154633  0.010943
+18316         GSE185173 mouse nodose                      NG6  RAMP2     77    16  0.207307  0.010943
+18522         GSE185173 mouse nodose                      NG9  RAMP1     53    13  0.246300  0.000000
+18880          GSE202491 human islet                    alpha   GIPR  14217  1217  0.083911  0.021072
+18883          GSE202491 human islet                    alpha  RAMP1  14217   456  0.021471  0.021072
+18884          GSE202491 human islet                    alpha  RAMP2  14217  3201  0.217356  0.021072
+18952          GSE202491 human islet                     beta  GLP1R  10585   922  0.083643  0.029770
+18953          GSE202491 human islet                     beta   GIPR  10585  1249  0.107877  0.029770
+18954          GSE202491 human islet                     beta   GCGR  10585  1731  0.163925  0.029770
+18956          GSE202491 human islet                     beta  RAMP1  10585   352  0.032830  0.029770
+18957          GSE202491 human islet                     beta  RAMP2  10585   458  0.042799  0.029770
+19025          GSE202491 human islet                    delta  GLP1R   1614    71  0.039856  0.013613
+19026          GSE202491 human islet                    delta   GIPR   1614   179  0.109757  0.013613
+19027          GSE202491 human islet                    delta   GCGR   1614   161  0.094424  0.013613
+19029          GSE202491 human islet                    delta  RAMP1   1614    92  0.055649  0.013613
+19030          GSE202491 human islet                    delta  RAMP2   1614    92  0.048785  0.013613
+19099          GSE202491 human islet                    gamma   GIPR    695    68  0.096103  0.019817
+19100          GSE202491 human islet                    gamma   GCGR    695    44  0.022775  0.019817
+19102          GSE202491 human islet                    gamma  RAMP1    695    38  0.034262  0.019817
+19103          GSE202491 human islet                    gamma  RAMP2    695    62  0.084857  0.019817
+19542            GSE310000 human DRG                      cl0  RAMP3   1809    30  0.015922  0.003895
+19615            GSE310000 human DRG                      cl1  RAMP3   1571   107  0.064792  0.005930
+19688            GSE310000 human DRG                      cl2  RAMP3   1433    40  0.026908  0.002244
+19761            GSE310000 human DRG                      cl3  RAMP3   1091   253  0.198679  0.005374
+19830            GSE310000 human DRG                      cl4   GCGR    976    14  0.010828  0.005151
+19834            GSE310000 human DRG                      cl4  RAMP3    976   298  0.294661  0.005151
+19905            GSE310000 human DRG                      cl5  RAMP1    816    14  0.012168  0.005474
+19907            GSE310000 human DRG                      cl5  RAMP3    816    88  0.103931  0.005474
+19980            GSE310000 human DRG                      cl6  RAMP3    784    45  0.042863  0.005779
+20053            GSE310000 human DRG                      cl7  RAMP3    734    23  0.025886  0.003243
+20122            GSE310000 human DRG                      cl8   GCGR    643    10  0.013589  0.004272
+20126            GSE310000 human DRG                      cl8  RAMP3    643    19  0.025597  0.004272
+20199            GSE310000 human DRG                      cl9  RAMP3    435    31  0.056886  0.004175
+20268            GSE310000 human DRG                     cl10   GCGR    350    53  0.158236  0.026906
+20272            GSE310000 human DRG                     cl10  RAMP3    350    38  0.111140  0.026906
+20345            GSE310000 human DRG                     cl11  RAMP3    248    76  0.118972  0.016243
+20416            GSE310000 human DRG                     cl12  RAMP1    244    20  0.070322  0.003080
+20491            GSE310000 human DRG                     cl13  RAMP3    243    27  0.090548  0.004382
+20710            GSE310000 human DRG                     cl16  RAMP3     58    26  0.472320  0.031790
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 309733 bytes to __results__.html

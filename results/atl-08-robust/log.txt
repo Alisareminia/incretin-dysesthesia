@@ -1,0 +1,101 @@
+datasets: ['GSE197289 human TG', 'GSE197289 mouse TG', 'GSE130973 human skin', 'GSE190442 human spinal cord', 'GSE201546 Jung guinea pig DRG', 'GSE201585 Jung macaque DRG', 'GSE201586 Jung human DRG', 'GSE201653 Jung mouse DRG', 'GSE168243 human DRG', 'GSE185173 mouse nodose', 'GSE202491 human islet', 'GSE249746 human DRG single-soma', 'GSE310000 human DRG', 'GSE168737 mouse hindbrain', 'GSE313095 mouse islet', 'GSE201546 Jung guinea pig DRG no depth filter', 'GSE201585 Jung macaque DRG no depth filter', 'GSE201653 Jung mouse DRG no depth filter']
+mouse islet capture cluster cl1
+
+== criteria for positive calls
+                                        dataset         compartment  gene       n   det     adj     p95  a_2umi  b_p99  c_leave_organ_out        c_worst_organ d_samples_above   d_ok  e_ambient_ok  e_obs  e_expected_worstcase  robust_a_to_e
+0                           GSE197289 human TG        non-neuronal  GCGR   34155   764  0.0152  0.0086   False  False               True  pancreas (exocrine)             3/3   True          True    764               10.7376          False
+1                         GSE130973 human skin        keratinocyte  GIPR    8335    49  0.0055  0.0043   False  False               True                heart             3/5   True          True     49                2.3527          False
+2                  GSE190442 human spinal cord  dorsal-horn neuron  GIPR    1102    70  0.0643  0.0280    True  False               True                liver             5/7   True          True     70               30.2019          False
+3                  GSE190442 human spinal cord        non-neuronal  GIPR   52136  2004  0.0363  0.0132    True   True               True                liver             6/7   True          True   2004              556.9517           True
+4                  GSE190442 human spinal cord        other neuron  GIPR    2051    55  0.0054  0.0047   False  False               True                heart             4/7   True          True     55               40.7017          False
+5                   GSE201585 Jung macaque DRG          nociceptor  GCGR    2821   277  0.0922  0.0254    True   True               True                liver            6/10   True          True    277                6.1071           True
+6                   GSE201585 Jung macaque DRG        other neuron  GCGR    2525    44  0.0125  0.0032   False   True               True                liver             3/7  False          True     44               12.4973          False
+7                     GSE201586 Jung human DRG        non-neuronal  GCGR  106018  1278  0.0098  0.0053    True  False               True                liver           14/18   True          True   1278               50.8907          False
+8                          GSE168243 human DRG          nociceptor  GIPR     912    22  0.0234  0.0162   False  False               True      skeletal muscle             2/4   True          True     22                7.8418          False
+9                          GSE168243 human DRG          nociceptor  GCGR     912    34  0.0320  0.0162   False  False               True      skeletal muscle             2/4   True         False     34               41.8382          False
+10                         GSE168243 human DRG        non-neuronal  GCGR     181    27  0.0763  0.0180   False   True               True  pancreas (exocrine)             1/1   True          True     27                3.1980          False
+11                         GSE168243 human DRG        other neuron  GCGR     744    10  0.0112  0.0095   False  False               True  pancreas (exocrine)             2/5  False         False     10               25.8115          False
+12             GSE249746 human DRG single-soma        other neuron  GIPR     423    29  0.0620  0.0498   False  False               True  pancreas (exocrine)             2/3   True         False     29              131.8539          False
+13                         GSE310000 human DRG          nociceptor  GCGR    1382    65  0.0195  0.0099    True  False               True                liver             2/2   True          True     65               13.1031          False
+14                         GSE310000 human DRG        non-neuronal  GCGR    2850    25  0.0059  0.0054   False  False              False                liver             1/2   True          True     25                6.4243          False
+15                         GSE310000 human DRG        other neuron  GCGR    7437    42  0.0049  0.0041   False  False              False                liver             1/2   True         False     42              183.3330          False
+16  GSE201585 Jung macaque DRG no depth filter          nociceptor  GCGR    2821   277  0.0922  0.0254    True   True               True                liver            6/10   True          True    277                8.1943           True
+17  GSE201585 Jung macaque DRG no depth filter        other neuron  GCGR    2525    44  0.0125  0.0032   False   True               True                liver             3/7  False          True     44               13.5087          False
+
+== ambient
+                                        dataset         compartment  gene   obs  exp_rho_max  exp_rho_med  rho_max rho_max_marker  rho_med                                            markers  null_obs_gt_exp_frac
+0                           GSE197289 human TG        non-neuronal  GCGR   764      10.7376       4.0325   0.1422         RBFOX3   0.0534  SNAP25,RBFOX3,PRDM12,SCN10A,NEFH,CALCA,TAC1,PVALB                0.9143
+1                         GSE130973 human skin        keratinocyte  GIPR    49       2.3527       1.4929   0.1678           RGS5   0.1065                              COL1A1,DCN,ACTA2,RGS5                0.7273
+2                  GSE190442 human spinal cord  dorsal-horn neuron  GIPR    70      30.2019      21.7156   0.1819          SOX10   0.1301                 SOX10,PTPRC,DCN,APOE,PECAM1,COL1A1                0.7750
+3                  GSE190442 human spinal cord        non-neuronal  GIPR  2004     556.9517     111.7458   0.3720         PRDM12   0.0742  SNAP25,RBFOX3,PRDM12,SCN10A,NEFH,CALCA,TAC1,PVALB                0.7105
+4                  GSE190442 human spinal cord        other neuron  GIPR    55      40.7017      22.6648   0.2262           APOE   0.1242                     SOX10,PTPRC,APOE,PECAM1,COL1A1                0.7750
+5                   GSE201585 Jung macaque DRG          nociceptor  GCGR   277       6.1071       3.1454   0.0849          SOX10   0.0437                         MPZ,SOX10,FABP7,DCN,COL1A1                0.7879
+6                   GSE201585 Jung macaque DRG        other neuron  GCGR    44      12.4973       4.6435   0.4063         COL1A1   0.1503           MPZ,SOX10,FABP7,PTPRC,APOE,PECAM1,COL1A1                0.3333
+7                     GSE201586 Jung human DRG        non-neuronal  GCGR  1278      50.8907      48.2883   0.2262         RBFOX3   0.2146                               RBFOX3,PRDM12,SCN10A                0.9767
+8                          GSE168243 human DRG          nociceptor  GIPR    22       7.8418       2.0808   0.6083         PECAM1   0.1603             MPZ,SOX10,FABP7,DCN,APOE,PECAM1,COL1A1                0.6800
+9                          GSE168243 human DRG          nociceptor  GCGR    34      41.8382      11.4344   0.6083         PECAM1   0.1603             MPZ,SOX10,FABP7,DCN,APOE,PECAM1,COL1A1                0.6800
+10                         GSE168243 human DRG        non-neuronal  GCGR    27       3.1980       3.0948   0.4926         RBFOX3   0.4765                                      RBFOX3,SCN10A                0.5556
+11                         GSE168243 human DRG        other neuron  GCGR    10      25.8115      17.2337   0.8135         PECAM1   0.5330            MPZ,SOX10,FABP7,PTPRC,DCN,PECAM1,COL1A1                0.6400
+12             GSE249746 human DRG single-soma        other neuron  GIPR    29     131.8539     124.4817   0.8322           APOE   0.7714                           MPZ,SOX10,PTPRC,DCN,APOE                0.2558
+13                         GSE310000 human DRG          nociceptor  GCGR    65      13.1031       7.9441   0.2044          PTPRC   0.1232               SOX10,FABP7,PTPRC,APOE,PECAM1,COL1A1                0.7568
+14                         GSE310000 human DRG        non-neuronal  GCGR    25       6.4243       5.0691   0.3871          CALCA   0.3053  SNAP25,RBFOX3,PRDM12,SCN10A,NEFH,CALCA,TAC1,PVALB                0.7222
+15                         GSE310000 human DRG        other neuron  GCGR    42     183.3330     136.3223   1.6558            DCN   1.2111                            PTPRC,DCN,PECAM1,COL1A1                0.1667
+16  GSE201585 Jung macaque DRG no depth filter          nociceptor  GCGR   277       8.1943       4.2096   0.1090          SOX10   0.0559                         MPZ,SOX10,FABP7,DCN,COL1A1                0.7647
+17  GSE201585 Jung macaque DRG no depth filter        other neuron  GCGR    44      13.5087       5.0213   0.5034         COL1A1   0.1862           MPZ,SOX10,FABP7,PTPRC,APOE,PECAM1,COL1A1                0.2647
+
+== GLP1R maximum hidden fraction
+                                           dataset             compartment       n  det  median_depth  capture_q  capture_cells  upper95_detection  max_hidden_fraction  lenient_call
+0                              GSE197289 human TG            TRPM8 neuron     144    0        8842.5     0.0341           9197             0.0253               0.7413         False
+1                              GSE197289 human TG              nociceptor    1328    1        6796.5     0.0315           9469             0.0042               0.1330         False
+2                              GSE197289 human TG            non-neuronal   34155  152        2266.0     0.0202          10318             0.0052               0.2579         False
+3                              GSE197289 human TG            other neuron    2401    1        4869.0     0.0277           9806             0.0023               0.0837         False
+4                              GSE197289 mouse TG            TRPM8 neuron    1729    2        7087.0     0.8341            185             0.0042               0.0050         False
+5                              GSE197289 mouse TG              nociceptor    3201    2        7720.0     0.8354            137             0.0023               0.0027         False
+6                              GSE197289 mouse TG            non-neuronal   27421    7        2996.0     0.5291           1352             0.0005               0.0010         False
+7                              GSE197289 mouse TG            other neuron    7848    6        2562.5     0.4711           1508             0.0017               0.0035         False
+8                            GSE130973 human skin              fibroblast    6264    0        2468.0     0.0215          10283             0.0006               0.0273         False
+9                            GSE130973 human skin            keratinocyte    8335    0        3118.0     0.0240          10145             0.0004               0.0184         False
+10                           GSE130973 human skin              melanocyte      82    0        2650.0     0.0227          10250             0.0440               1.0000         False
+11                           GSE130973 human skin  smooth muscle/pericyte    1105    0        2791.0     0.0227          10222             0.0033               0.1469         False
+12                           GSE130973 human skin              unassigned     276    0        1839.5     0.0182          10401             0.0133               0.7281         False
+13                    GSE190442 human spinal cord      dorsal-horn neuron    1102   26       14885.5     0.0496           7603             0.0344               0.6932         False
+14                    GSE190442 human spinal cord            non-neuronal   52136  100        3915.0     0.0262           9979             0.0023               0.0892         False
+15                    GSE190442 human spinal cord            other neuron    2051   29        1898.0     0.0188          10380             0.0202               1.0000         False
+16                  GSE201546 Jung guinea pig DRG              nociceptor    2244    0        2971.0     0.0235          10177             0.0016               0.0699         False
+17                  GSE201546 Jung guinea pig DRG            non-neuronal   41156    0        1866.0     0.0188          10392             0.0001               0.0048         False
+18                  GSE201546 Jung guinea pig DRG            other neuron    2872    0        2253.0     0.0207          10320             0.0013               0.0620         False
+19                     GSE201585 Jung macaque DRG              nociceptor    2821    2       18331.0     0.0553           5744             0.0026               0.0463         False
+20                     GSE201585 Jung macaque DRG            non-neuronal  116344   13        1564.0     0.0164          10454             0.0002               0.0116         False
+21                     GSE201585 Jung macaque DRG            other neuron    2525    3        2313.0     0.0204          10309             0.0035               0.1701         False
+22                       GSE201586 Jung human DRG              nociceptor    4228    7        3740.0     0.0257          10020             0.0034               0.1325         False
+23                       GSE201586 Jung human DRG            non-neuronal  106018  149        1789.0     0.0179          10415             0.0016               0.0923         False
+24                       GSE201586 Jung human DRG            other neuron   33828   21        2897.5     0.0232          10198             0.0009               0.0408         False
+25                       GSE201653 Jung mouse DRG              nociceptor   10944    2        7598.0     0.8283            145             0.0007               0.0008         False
+26                       GSE201653 Jung mouse DRG            non-neuronal   30413    0        1649.0     0.3395           1604             0.0001               0.0004         False
+27                       GSE201653 Jung mouse DRG            other neuron    2358    0         819.0     0.1892           1610             0.0016               0.0083         False
+28                            GSE168243 human DRG              nociceptor     912    1        5805.0     0.0299           9637             0.0061               0.2039         False
+29                            GSE168243 human DRG            non-neuronal     181    0        4943.0     0.0275           9785             0.0202               0.7336         False
+30                            GSE168243 human DRG            other neuron     744    0        2619.0     0.0223          10257             0.0049               0.2222         False
+31                         GSE185173 mouse nodose            non-neuronal     880    0        3197.5     0.5488           1242             0.0042               0.0076         False
+32                         GSE185173 mouse nodose      sympathetic neuron      84    0        5604.0     0.7654            366             0.0430               0.0561         False
+33                         GSE185173 mouse nodose    vagal sensory neuron    4543    0        7646.0     0.8297            143             0.0008               0.0010         False
+34                GSE249746 human DRG single-soma              nociceptor     713   22      139700.0     0.0871         -10585             0.0463               0.5321         False
+35                GSE249746 human DRG single-soma            other neuron     423   17      155348.0     0.0871         -10585             0.0636               0.7298         False
+36                            GSE310000 human DRG              nociceptor    1382    6        5582.0     0.0290           9672             0.0094               0.3247         False
+37                            GSE310000 human DRG            non-neuronal    2850    6        1282.0     0.0139          10520             0.0046               0.3284         False
+38                            GSE310000 human DRG            other neuron    7437    3        1925.0     0.0186          10376             0.0012               0.0634         False
+39  GSE201546 Jung guinea pig DRG no depth filter              nociceptor    3411    0        6244.0     0.0305           9558             0.0011               0.0355         False
+40  GSE201546 Jung guinea pig DRG no depth filter            non-neuronal   41156    0        1866.0     0.0184          10392             0.0001               0.0049         False
+41  GSE201546 Jung guinea pig DRG no depth filter            other neuron    2872    0        2253.0     0.0203          10320             0.0013               0.0633         False
+42     GSE201585 Jung macaque DRG no depth filter              nociceptor    2821    2       18331.0     0.0546           5744             0.0026               0.0469         False
+43     GSE201585 Jung macaque DRG no depth filter            non-neuronal  119371   15        1596.0     0.0167          10445             0.0002               0.0124         False
+44     GSE201585 Jung macaque DRG no depth filter            other neuron    2525    3        2313.0     0.0205          10309             0.0035               0.1691         False
+45       GSE201653 Jung mouse DRG no depth filter              nociceptor   11716    2        8566.0     0.9006             88             0.0006               0.0007         False
+46       GSE201653 Jung mouse DRG no depth filter            non-neuronal   30413    0        1649.0     0.3401           1604             0.0001               0.0004         False
+47       GSE201653 Jung mouse DRG no depth filter            other neuron    2358    0         819.0     0.1906           1610             0.0016               0.0082         False
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 333217 bytes to __results__.html

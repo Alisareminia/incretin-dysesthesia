@@ -1,0 +1,52 @@
+# Background null panel for PROTOCOL_ATLAS.md (frozen 2026-12-06). Tissue-restricted genes of organs not analysed.
+# Blood genes (HBB, HBA1) are excluded on purpose: blood is genuinely present in every tissue sample.
+ALB	liver
+APOA1	liver
+APOC3	liver
+FGA	liver
+FGB	liver
+SERPINC1	liver
+CYP2E1	liver
+HP	liver
+AHSG	liver
+SFTPC	lung
+SFTPB	lung
+SFTPA1	lung
+SFTPA2	lung
+MYH6	heart
+MYH7	heart
+NPPA	heart
+NPPB	heart
+MYL7	heart
+ACTA1	skeletal muscle
+MYH1	skeletal muscle
+MYH2	skeletal muscle
+CKM	skeletal muscle
+MYLPF	skeletal muscle
+INS	pancreas (endocrine)
+GCG	pancreas (endocrine)
+PRSS1	pancreas (exocrine)
+CPA1	pancreas (exocrine)
+CELA3A	pancreas (exocrine)
+CTRB1	pancreas (exocrine)
+PNLIP	pancreas (exocrine)
+TG	thyroid
+TPO	thyroid
+PRL	pituitary
+GH1	pituitary
+LHB	pituitary
+UMOD	kidney
+SLC34A1	kidney
+NPHS1	kidney
+NPHS2	kidney
+GKN1	stomach
+GKN2	stomach
+LIPF	stomach
+PGA3	stomach
+PRM1	testis
+PRM2	testis
+STATH	salivary gland
+HTN3	salivary gland
+CSN2	mammary gland
+LALBA	mammary gland
+KLK3	prostate

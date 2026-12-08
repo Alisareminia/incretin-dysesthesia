@@ -1,0 +1,72 @@
+{'analysis': 'H1 primary (reproduction)', 'trials': 6, 'arms': 18, 'OR': np.float64(3.449397008059104), 'lo': np.float64(2.1111686999020756), 'hi': np.float64(5.635901915256223), 'p': np.float64(7.687586372550301e-07)}
+{'analysis': 'H1 LOO drop NCT03552757', 'trials': 5, 'arms': 15, 'OR': np.float64(2.1823917104134303), 'lo': np.float64(1.5330977025923982), 'hi': np.float64(3.106673220909225), 'p': np.float64(1.4802316123069941e-05)}
+{'analysis': 'H1 LOO drop NCT05132088', 'trials': 5, 'arms': 16, 'OR': np.float64(3.7119476909111344), 'lo': np.float64(2.2378665163093086), 'hi': np.float64(6.15700514737765), 'p': np.float64(3.7743612010195024e-07)}
+{'analysis': 'H1 LOO drop NCT05486065', 'trials': 5, 'arms': 14, 'OR': np.float64(3.0934349189092023), 'lo': np.float64(1.89705439471261), 'hi': np.float64(5.044314819964067), 'p': np.float64(5.995343278871357e-06)}
+{'analysis': 'H1 LOO drop NCT05616013', 'trials': 5, 'arms': 15, 'OR': np.float64(4.6338731010748235), 'lo': np.float64(2.4048005576882248), 'hi': np.float64(8.929131294574777), 'p': np.float64(4.605595977103367e-06)}
+{'analysis': 'H1 LOO drop NCT05646706', 'trials': 5, 'arms': 15, 'OR': np.float64(2.995174940204587), 'lo': np.float64(1.6159992399681686), 'hi': np.float64(5.551409122324996), 'p': np.float64(0.0004930054817059517)}
+{'analysis': 'H1 LOO drop NCT05649137', 'trials': 5, 'arms': 15, 'OR': np.float64(3.451209598771164), 'lo': np.float64(2.02417297056671), 'hi': np.float64(5.88430330206194), 'p': np.float64(5.355695936284269e-06)}
+{'analysis': 'H1 subcutaneous only', 'trials': 5, 'arms': 16, 'OR': np.float64(3.7119476909111344), 'lo': np.float64(2.2378665163093086), 'hi': np.float64(6.15700514737765), 'p': np.float64(3.7743612010195024e-07)}
+/kaggle/src/script.py:44: RuntimeWarning: overflow encountered in exp
+  R.append(dict(analysis=label,trials=d.nct.nunique(),arms=len(d),OR=np.exp(b),lo=np.exp(b-1.96*s),hi=np.exp(b+1.96*s),p=2*stats.norm.sf(abs(b/s))))
+{'analysis': 'H1 oral only', 'trials': 1, 'arms': 2, 'OR': np.float64(1782.063187809794), 'lo': np.float64(0.0), 'hi': np.float64(inf), 'p': np.float64(0.9996580083483209)}
+{'analysis': 'H1 population T2D', 'trials': 2, 'arms': 7, 'OR': np.float64(6.1871871490052515), 'lo': np.float64(1.5314288274192622), 'hi': np.float64(24.997103444452392), 'p': np.float64(0.010519389828025664)}
+{'analysis': 'H1 population obesity', 'trials': 4, 'arms': 11, 'OR': np.float64(2.563585215278569), 'lo': np.float64(1.5807804097799112), 'hi': np.float64(4.15742067357089), 'p': np.float64(0.00013544326122309574)}
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+/usr/local/lib/python3.13/dist-packages/scipy/optimize/_numdiff.py:686: RuntimeWarning: invalid value encountered in subtract
+  df = [f_eval - f0 for f_eval in f_evals]
+{'analysis': 'H1 trial-cluster bootstrap (1000 of 1000 fits)', 'trials': 6, 'OR': 3.050396913602591, 'lo': 1.645234301946594, 'hi': 7.914917149082545, 'p': 0.0}
+semaglutide 
+            nct   a    n1  c   n2
+0  NCT03552757   1   403  0  402
+1  NCT05486065   5    62  0   60
+2  NCT05616013   2    56  2   55
+3  NCT05646706  71  1004  1  201
+4  NCT05649137  18   307  2  103
+tirzepatide 
+            nct  a   n1  c   n2
+0  NCT03861039  1  148  0  148
+1  NCT03861052  1  160  0  159
+2  NCT04844918  1   77  1   73
+            mol                                 analysis  k     RR     lo      hi      p
+0   semaglutide         DL random effects (reproduction)  5  3.727  1.457   9.532  0.006
+1   semaglutide                                     HKSJ  5  3.727  0.989  14.044  0.051
+2   semaglutide    Mantel-Haenszel fixed (no correction)  5  6.083  2.342  15.797  0.000
+3   semaglutide  DL, treatment-arm continuity correction  5  3.729  1.455   9.559  0.006
+4   semaglutide                     LOO drop NCT03552757  4  3.941  1.245  12.477  0.020
+5   semaglutide                     LOO drop NCT05486065  4  3.315  1.128   9.747  0.029
+6   semaglutide                     LOO drop NCT05616013  4  5.375  1.934  14.940  0.001
+7   semaglutide                     LOO drop NCT05646706  4  2.582  0.935   7.133  0.067
+8   semaglutide                     LOO drop NCT05649137  4  4.333  1.078  17.405  0.039
+9   tirzepatide         DL random effects (reproduction)  3  1.884  0.329  10.799  0.477
+10  tirzepatide                                     HKSJ  3  1.884  0.340  10.458  0.253
+11  tirzepatide    Mantel-Haenszel fixed (no correction)  3  2.893  0.309  27.091  0.352
+12  tirzepatide  DL, treatment-arm continuity correction  3  1.886  0.329  10.815  0.476
+13  tirzepatide                     LOO drop NCT03861039  2  1.545  0.192  12.434  0.682
+14  tirzepatide                     LOO drop NCT03861052  2  1.550  0.193  12.466  0.681
+15  tirzepatide                     LOO drop NCT04844918  2  2.991  0.313  28.594  0.342
+
+H1 robust: True | LOO OR range 2.18 - 4.63 | LOO with CI excluding 1: 6 of 6 | bootstrap 3.05 1.65 7.91
+B1 robust: False | LOO RR range 2.58 - 5.38 | HKSJ 3.73 0.99 14.04
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 345176 bytes to __results__.html
