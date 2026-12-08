@@ -1,0 +1,649 @@
+dataset,gene,cls,OR,null_or_p95,null_or_n,det_noc,enriched
+Harmonized C. Macaque DRG,GLP1R,target,0.4681145334828412,1.4542737528051823,12,9,False
+Harmonized C. Macaque DRG,GIPR,target,3.5044545845348822,1.4542737528051823,12,12,True
+Harmonized C. Macaque DRG,GCGR,target,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,CALCR,target,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,RAMP1,target,0.17681024174573978,1.4542737528051823,12,355,False
+Harmonized C. Macaque DRG,RAMP2,target,0.9657582053268945,1.4542737528051823,12,662,False
+Harmonized C. Macaque DRG,RAMP3,target,1.7068693112536562,1.4542737528051823,12,5363,True
+Harmonized C. Macaque DRG,ALB,null,,1.4542737528051823,12,1,False
+Harmonized C. Macaque DRG,APOA1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,APOC3,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,FGA,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,FGB,null,0.40290259967881875,1.4542737528051823,12,86,False
+Harmonized C. Macaque DRG,SERPINC1,null,0.870826744189194,1.4542737528051823,12,66,False
+Harmonized C. Macaque DRG,CYP2E1,null,0.7114173387845033,1.4542737528051823,12,1292,False
+Harmonized C. Macaque DRG,HP,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,AHSG,null,1.4818579171142143,1.4542737528051823,12,16,True
+Harmonized C. Macaque DRG,SFTPC,null,0.3657870331288322,1.4542737528051823,12,36,False
+Harmonized C. Macaque DRG,SFTPB,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,SFTPA1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,SFTPA2,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,MYH6,null,,1.4542737528051823,12,1,False
+Harmonized C. Macaque DRG,MYH7,null,1.1014585505587053,1.4542737528051823,12,764,False
+Harmonized C. Macaque DRG,NPPA,null,0.45405931610554195,1.4542737528051823,12,10,False
+Harmonized C. Macaque DRG,NPPB,null,4.665737651414138,1.4542737528051823,12,1655,True
+Harmonized C. Macaque DRG,MYL7,null,1.4317048910977925,1.4542737528051823,12,105,False
+Harmonized C. Macaque DRG,ACTA1,null,0.5389469568186449,1.4542737528051823,12,140,False
+Harmonized C. Macaque DRG,MYH1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,MYH2,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,CKM,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,MYLPF,null,0.8672772314615,1.4542737528051823,12,194,False
+Harmonized C. Macaque DRG,INS,null,,1.4542737528051823,12,4,False
+Harmonized C. Macaque DRG,GCG,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,PRSS1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,CPA1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,CELA3A,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,CTRB1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,PNLIP,null,0.32747554203198515,1.4542737528051823,12,14,False
+Harmonized C. Macaque DRG,TG,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,TPO,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,PRL,null,,1.4542737528051823,12,1,False
+Harmonized C. Macaque DRG,GH1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,LHB,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,UMOD,null,,1.4542737528051823,12,4,False
+Harmonized C. Macaque DRG,SLC34A1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,NPHS1,null,0.4823871707631016,1.4542737528051823,12,32,False
+Harmonized C. Macaque DRG,NPHS2,null,0.5924144033310541,1.4542737528051823,12,6,False
+Harmonized C. Macaque DRG,GKN1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,GKN2,null,,1.4542737528051823,12,2,False
+Harmonized C. Macaque DRG,LIPF,null,,1.4542737528051823,12,2,False
+Harmonized C. Macaque DRG,PGA3,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,PRM1,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,PRM2,null,1.1147808296190669,1.4542737528051823,12,156,False
+Harmonized C. Macaque DRG,STATH,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,HTN3,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,CSN2,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,LALBA,null,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,OPRM1,sensitivity,6.380919659279869,1.4542737528051823,12,3447,True
+Harmonized C. Macaque DRG,OPRD1,sensitivity,7.763317743695887,1.4542737528051823,12,824,True
+Harmonized C. Macaque DRG,OPRK1,sensitivity,4.147705755570753,1.4542737528051823,12,175,True
+Harmonized C. Macaque DRG,CNR1,sensitivity,1.021940733483457,1.4542737528051823,12,1476,False
+Harmonized C. Macaque DRG,ADRA2A,sensitivity,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,ADRA2C,sensitivity,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,SSTR2,sensitivity,0.6329075346052678,1.4542737528051823,12,22,False
+Harmonized C. Macaque DRG,NPY2R,sensitivity,,1.4542737528051823,12,0,False
+Harmonized C. Macaque DRG,MRGPRX1,sensitivity,6.70266020786605,1.4542737528051823,12,1856,True
+Harmonized C. Macaque DRG,MRGPRD,sensitivity,125.42963294336272,1.4542737528051823,12,433,True
+Harmonized C. Macaque DRG,HRH1,sensitivity,12.9155470950055,1.4542737528051823,12,722,True
+Harmonized C. Macaque DRG,F2RL1,sensitivity,2.2666817115802234,1.4542737528051823,12,170,True
+Harmonized C. Macaque DRG,TACR1,sensitivity,0.11771326861300593,1.4542737528051823,12,75,False
+Harmonized C. Macaque DRG,P2RY1,sensitivity,0.4723705644125178,1.4542737528051823,12,1802,False
+Harmonized C. Macaque DRG,CHRM2,sensitivity,0.7973161510132208,1.4542737528051823,12,31,False
+Harmonized C. Macaque DRG,CCKAR,sensitivity,0.4734692093557472,1.4542737528051823,12,715,False
+Harmonized Guinea pig DRG,GLP1R,target,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,GIPR,target,2.8504987412650244,6.836099250716149,12,11,False
+Harmonized Guinea pig DRG,GCGR,target,,6.836099250716149,12,2,False
+Harmonized Guinea pig DRG,CALCR,target,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,RAMP1,target,0.0120152446477423,6.836099250716149,12,2094,False
+Harmonized Guinea pig DRG,RAMP2,target,3.253536738911382,6.836099250716149,12,1583,False
+Harmonized Guinea pig DRG,RAMP3,target,0.6405615176959889,6.836099250716149,12,2209,False
+Harmonized Guinea pig DRG,ALB,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,APOA1,null,,6.836099250716149,12,1,False
+Harmonized Guinea pig DRG,APOC3,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,FGA,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,FGB,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,SERPINC1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,CYP2E1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,HP,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,AHSG,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,SFTPC,null,0.6172373345245555,6.836099250716149,12,88,False
+Harmonized Guinea pig DRG,SFTPB,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,SFTPA1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,SFTPA2,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,MYH6,null,0.6476268686438366,6.836099250716149,12,4,False
+Harmonized Guinea pig DRG,MYH7,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,NPPA,null,13.19910075805778,6.836099250716149,12,140,True
+Harmonized Guinea pig DRG,NPPB,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,MYL7,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,ACTA1,null,0.7764213537578872,6.836099250716149,12,115,False
+Harmonized Guinea pig DRG,MYH1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,MYH2,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,CKM,null,0.18453644548034834,6.836099250716149,12,2,False
+Harmonized Guinea pig DRG,MYLPF,null,1.1938961923442382,6.836099250716149,12,34,False
+Harmonized Guinea pig DRG,INS,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,GCG,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,PRSS1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,CPA1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,CELA3A,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,CTRB1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,PNLIP,null,0.36462871633341876,6.836099250716149,12,18,False
+Harmonized Guinea pig DRG,TG,null,1.6300071083457386,6.836099250716149,12,5,False
+Harmonized Guinea pig DRG,TPO,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,PRL,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,GH1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,LHB,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,UMOD,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,SLC34A1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,NPHS1,null,0.507770371090762,6.836099250716149,12,13,False
+Harmonized Guinea pig DRG,NPHS2,null,0.2625102534612735,6.836099250716149,12,1,False
+Harmonized Guinea pig DRG,GKN1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,GKN2,null,0.12455187762361153,6.836099250716149,12,1,False
+Harmonized Guinea pig DRG,LIPF,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,PGA3,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,PRM1,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,PRM2,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,STATH,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,HTN3,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,CSN2,null,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,LALBA,null,0.20975259684081551,6.836099250716149,12,3,False
+Harmonized Guinea pig DRG,OPRM1,sensitivity,10.508552309976956,6.836099250716149,12,1088,True
+Harmonized Guinea pig DRG,OPRD1,sensitivity,3.7618205106956397,6.836099250716149,12,427,False
+Harmonized Guinea pig DRG,OPRK1,sensitivity,0.8125494753381759,6.836099250716149,12,5,False
+Harmonized Guinea pig DRG,CNR1,sensitivity,2.838995273392157,6.836099250716149,12,437,False
+Harmonized Guinea pig DRG,ADRA2A,sensitivity,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,ADRA2C,sensitivity,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,SSTR2,sensitivity,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,NPY2R,sensitivity,0.7084271725089327,6.836099250716149,12,56,False
+Harmonized Guinea pig DRG,MRGPRX1,sensitivity,,6.836099250716149,12,0,False
+Harmonized Guinea pig DRG,MRGPRD,sensitivity,15.965266612215672,6.836099250716149,12,33,True
+Harmonized Guinea pig DRG,HRH1,sensitivity,2.748412003796865,6.836099250716149,12,9,False
+Harmonized Guinea pig DRG,F2RL1,sensitivity,52.35696312534376,6.836099250716149,12,1033,True
+Harmonized Guinea pig DRG,TACR1,sensitivity,1.130077382185757,6.836099250716149,12,611,False
+Harmonized Guinea pig DRG,P2RY1,sensitivity,0.48496931580868197,6.836099250716149,12,619,False
+Harmonized Guinea pig DRG,CHRM2,sensitivity,1.607027759733666,6.836099250716149,12,33,False
+Harmonized Guinea pig DRG,CCKAR,sensitivity,0.3359712057499888,6.836099250716149,12,2,False
+Harmonized Human DRG,GLP1R,target,0.8082847119251453,9.208314018869185,17,4,False
+Harmonized Human DRG,GIPR,target,2.736711554054821,9.208314018869185,17,33,False
+Harmonized Human DRG,GCGR,target,1.4467601940578392,9.208314018869185,17,104,False
+Harmonized Human DRG,CALCR,target,,9.208314018869185,17,0,False
+Harmonized Human DRG,RAMP1,target,0.1243446359334075,9.208314018869185,17,76,False
+Harmonized Human DRG,RAMP2,target,0.6994162646379023,9.208314018869185,17,109,False
+Harmonized Human DRG,RAMP3,target,0.34990476765817324,9.208314018869185,17,437,False
+Harmonized Human DRG,ALB,null,2.1337957324808063,9.208314018869185,17,33,False
+Harmonized Human DRG,APOA1,null,1.1150859091945706,9.208314018869185,17,27,False
+Harmonized Human DRG,APOC3,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,FGA,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,FGB,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,SERPINC1,null,0.711109744801477,9.208314018869185,17,11,False
+Harmonized Human DRG,CYP2E1,null,0.6635171898442607,9.208314018869185,17,191,False
+Harmonized Human DRG,HP,null,0.11929861231429509,9.208314018869185,17,3,False
+Harmonized Human DRG,AHSG,null,1.0998996031745794,9.208314018869185,17,25,False
+Harmonized Human DRG,SFTPC,null,0.23372570953514782,9.208314018869185,17,43,False
+Harmonized Human DRG,SFTPB,null,,9.208314018869185,17,4,False
+Harmonized Human DRG,SFTPA1,null,,9.208314018869185,17,1,False
+Harmonized Human DRG,SFTPA2,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,MYH6,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,MYH7,null,8.812049170445993,9.208314018869185,17,16,False
+Harmonized Human DRG,NPPA,null,0.5319222445785513,9.208314018869185,17,22,False
+Harmonized Human DRG,NPPB,null,11.539765111836124,9.208314018869185,17,335,True
+Harmonized Human DRG,MYL7,null,1.3656888345383418,9.208314018869185,17,17,False
+Harmonized Human DRG,ACTA1,null,1.212902901955332,9.208314018869185,17,41,False
+Harmonized Human DRG,MYH1,null,,9.208314018869185,17,2,False
+Harmonized Human DRG,MYH2,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,CKM,null,1.1482960564912883,9.208314018869185,17,14,False
+Harmonized Human DRG,MYLPF,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,INS,null,,9.208314018869185,17,2,False
+Harmonized Human DRG,GCG,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,PRSS1,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,CPA1,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,CELA3A,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,CTRB1,null,1.5822857491513949,9.208314018869185,17,19,False
+Harmonized Human DRG,PNLIP,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,TG,null,1.0953675143593293,9.208314018869185,17,65,False
+Harmonized Human DRG,TPO,null,10.793373412561955,9.208314018869185,17,18,True
+Harmonized Human DRG,PRL,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,GH1,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,LHB,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,UMOD,null,,9.208314018869185,17,3,False
+Harmonized Human DRG,SLC34A1,null,,9.208314018869185,17,4,False
+Harmonized Human DRG,NPHS1,null,1.0678917618204644,9.208314018869185,17,61,False
+Harmonized Human DRG,NPHS2,null,2.118219275327426,9.208314018869185,17,11,False
+Harmonized Human DRG,GKN1,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,GKN2,null,,9.208314018869185,17,2,False
+Harmonized Human DRG,LIPF,null,,9.208314018869185,17,1,False
+Harmonized Human DRG,PGA3,null,0.3043870538878084,9.208314018869185,17,9,False
+Harmonized Human DRG,PRM1,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,PRM2,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,STATH,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,HTN3,null,,9.208314018869185,17,1,False
+Harmonized Human DRG,CSN2,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,LALBA,null,,9.208314018869185,17,0,False
+Harmonized Human DRG,OPRM1,sensitivity,12.59598824156004,9.208314018869185,17,1202,True
+Harmonized Human DRG,OPRD1,sensitivity,1.7406273917454564,9.208314018869185,17,437,False
+Harmonized Human DRG,OPRK1,sensitivity,0.9942540858447659,9.208314018869185,17,74,False
+Harmonized Human DRG,CNR1,sensitivity,0.3811465922464795,9.208314018869185,17,148,False
+Harmonized Human DRG,ADRA2A,sensitivity,1.0282109550145302,9.208314018869185,17,176,False
+Harmonized Human DRG,ADRA2C,sensitivity,1.2201657666045358,9.208314018869185,17,268,False
+Harmonized Human DRG,SSTR2,sensitivity,0.2086526792490389,9.208314018869185,17,22,False
+Harmonized Human DRG,NPY2R,sensitivity,,9.208314018869185,17,3,False
+Harmonized Human DRG,MRGPRX1,sensitivity,53.03210744636553,9.208314018869185,17,89,True
+Harmonized Human DRG,MRGPRD,sensitivity,,9.208314018869185,17,1,False
+Harmonized Human DRG,HRH1,sensitivity,6.835520324542375,9.208314018869185,17,888,False
+Harmonized Human DRG,F2RL1,sensitivity,1.9909180094713899,9.208314018869185,17,31,False
+Harmonized Human DRG,TACR1,sensitivity,1.9686481129216453,9.208314018869185,17,118,False
+Harmonized Human DRG,P2RY1,sensitivity,0.9521541442344262,9.208314018869185,17,234,False
+Harmonized Human DRG,CHRM2,sensitivity,0.37690580440036825,9.208314018869185,17,52,False
+Harmonized Human DRG,CCKAR,sensitivity,1.1166188049828913,9.208314018869185,17,29,False
+Harmonized Mouse DRG,GLP1R,target,0.13425611286186825,7.186588155109712,33,65,False
+Harmonized Mouse DRG,GIPR,target,0.9955981527810839,7.186588155109712,33,44,False
+Harmonized Mouse DRG,GCGR,target,0.25200991301376585,7.186588155109712,33,8,False
+Harmonized Mouse DRG,CALCR,target,0.9105873690988597,7.186588155109712,33,46,False
+Harmonized Mouse DRG,RAMP1,target,0.9059169691904333,7.186588155109712,33,547,False
+Harmonized Mouse DRG,RAMP2,target,0.8259612978062465,7.186588155109712,33,2096,False
+Harmonized Mouse DRG,RAMP3,target,0.3880935929894999,7.186588155109712,33,792,False
+Harmonized Mouse DRG,ALB,null,0.9729240426444933,7.186588155109712,33,19,False
+Harmonized Mouse DRG,APOA1,null,1.7630745750968715,7.186588155109712,33,43,False
+Harmonized Mouse DRG,APOC3,null,,7.186588155109712,33,4,False
+Harmonized Mouse DRG,FGA,null,2.2403018312028955,7.186588155109712,33,24,False
+Harmonized Mouse DRG,FGB,null,0.7796479797250826,7.186588155109712,33,7,False
+Harmonized Mouse DRG,SERPINC1,null,0.9397311641930938,7.186588155109712,33,850,False
+Harmonized Mouse DRG,CYP2E1,null,1.4342210683377519,7.186588155109712,33,492,False
+Harmonized Mouse DRG,HP,null,0.4922561283785113,7.186588155109712,33,46,False
+Harmonized Mouse DRG,AHSG,null,2.5614675104150506,7.186588155109712,33,12,False
+Harmonized Mouse DRG,SFTPC,null,0.31959743129854606,7.186588155109712,33,43,False
+Harmonized Mouse DRG,SFTPB,null,1.7242853007449859,7.186588155109712,33,36,False
+Harmonized Mouse DRG,SFTPA1,null,3.1714875985829583,7.186588155109712,33,149,False
+Harmonized Mouse DRG,SFTPA2,null,,7.186588155109712,33,0,False
+Harmonized Mouse DRG,MYH6,null,0.7924533153081886,7.186588155109712,33,31,False
+Harmonized Mouse DRG,MYH7,null,4.54722521333659,7.186588155109712,33,209,False
+Harmonized Mouse DRG,NPPA,null,1.805098362647895,7.186588155109712,33,56,False
+Harmonized Mouse DRG,NPPB,null,11.145632567769418,7.186588155109712,33,3568,True
+Harmonized Mouse DRG,MYL7,null,21.339293163206275,7.186588155109712,33,1589,True
+Harmonized Mouse DRG,ACTA1,null,0.548086577579951,7.186588155109712,33,3957,False
+Harmonized Mouse DRG,MYH1,null,0.3186438180142884,7.186588155109712,33,25,False
+Harmonized Mouse DRG,MYH2,null,0.3906590503826632,7.186588155109712,33,23,False
+Harmonized Mouse DRG,CKM,null,1.0604449412042012,7.186588155109712,33,343,False
+Harmonized Mouse DRG,MYLPF,null,0.9735075644713365,7.186588155109712,33,2509,False
+Harmonized Mouse DRG,INS,null,1.5744963633311977,7.186588155109712,33,147,False
+Harmonized Mouse DRG,GCG,null,1.4215573697490431,7.186588155109712,33,23,False
+Harmonized Mouse DRG,PRSS1,null,,7.186588155109712,33,0,False
+Harmonized Mouse DRG,CPA1,null,,7.186588155109712,33,1,False
+Harmonized Mouse DRG,CELA3A,null,,7.186588155109712,33,2,False
+Harmonized Mouse DRG,CTRB1,null,1.0566337952081748,7.186588155109712,33,68,False
+Harmonized Mouse DRG,PNLIP,null,1.5115551482308507,7.186588155109712,33,2976,False
+Harmonized Mouse DRG,TG,null,0.5969113800751573,7.186588155109712,33,70,False
+Harmonized Mouse DRG,TPO,null,0.7829748158411222,7.186588155109712,33,191,False
+Harmonized Mouse DRG,PRL,null,,7.186588155109712,33,4,False
+Harmonized Mouse DRG,GH1,null,,7.186588155109712,33,0,False
+Harmonized Mouse DRG,LHB,null,3.781976581997689,7.186588155109712,33,5,False
+Harmonized Mouse DRG,UMOD,null,,7.186588155109712,33,2,False
+Harmonized Mouse DRG,SLC34A1,null,1.3034608855469731,7.186588155109712,33,45,False
+Harmonized Mouse DRG,NPHS1,null,1.4548161603078362,7.186588155109712,33,447,False
+Harmonized Mouse DRG,NPHS2,null,0.7137191097769053,7.186588155109712,33,13,False
+Harmonized Mouse DRG,GKN1,null,,7.186588155109712,33,1,False
+Harmonized Mouse DRG,GKN2,null,,7.186588155109712,33,0,False
+Harmonized Mouse DRG,LIPF,null,,7.186588155109712,33,3,False
+Harmonized Mouse DRG,PGA3,null,,7.186588155109712,33,0,False
+Harmonized Mouse DRG,PRM1,null,0.5786698426084139,7.186588155109712,33,33,False
+Harmonized Mouse DRG,PRM2,null,,7.186588155109712,33,1,False
+Harmonized Mouse DRG,STATH,null,,7.186588155109712,33,0,False
+Harmonized Mouse DRG,HTN3,null,,7.186588155109712,33,0,False
+Harmonized Mouse DRG,CSN2,null,1.543529167595592,7.186588155109712,33,10,False
+Harmonized Mouse DRG,LALBA,null,0.3525985559527761,7.186588155109712,33,9,False
+Harmonized Mouse DRG,OPRM1,sensitivity,37.98080950780942,7.186588155109712,33,28869,True
+Harmonized Mouse DRG,OPRD1,sensitivity,2.9618454224894117,7.186588155109712,33,1511,False
+Harmonized Mouse DRG,OPRK1,sensitivity,3.994463170485425,7.186588155109712,33,2168,False
+Harmonized Mouse DRG,CNR1,sensitivity,1.7736173257518058,7.186588155109712,33,12379,False
+Harmonized Mouse DRG,ADRA2A,sensitivity,5.35575687466505,7.186588155109712,33,1908,False
+Harmonized Mouse DRG,ADRA2C,sensitivity,1.055461316035657,7.186588155109712,33,7870,False
+Harmonized Mouse DRG,SSTR2,sensitivity,9.934622054777845,7.186588155109712,33,5891,True
+Harmonized Mouse DRG,NPY2R,sensitivity,20.472420257203503,7.186588155109712,33,8520,True
+Harmonized Mouse DRG,MRGPRX1,sensitivity,34.41101815494169,7.186588155109712,33,5895,True
+Harmonized Mouse DRG,MRGPRD,sensitivity,17.949484349346154,7.186588155109712,33,13375,True
+Harmonized Mouse DRG,HRH1,sensitivity,11.284320026410432,7.186588155109712,33,3147,True
+Harmonized Mouse DRG,F2RL1,sensitivity,27.979509921560286,7.186588155109712,33,824,True
+Harmonized Mouse DRG,TACR1,sensitivity,0.30028355165955106,7.186588155109712,33,136,False
+Harmonized Mouse DRG,P2RY1,sensitivity,0.06336514973614837,7.186588155109712,33,6050,False
+Harmonized Mouse DRG,CHRM2,sensitivity,2.1815371449124754,7.186588155109712,33,5644,False
+Harmonized Mouse DRG,CCKAR,sensitivity,0.03237884696789712,7.186588155109712,33,1440,False
+Harmonized R. Macaque DRG,GLP1R,target,0.6461639907636116,3.061869624557988,14,6,False
+Harmonized R. Macaque DRG,GIPR,target,,3.061869624557988,14,2,False
+Harmonized R. Macaque DRG,GCGR,target,3.4198431577947037,3.061869624557988,14,13,True
+Harmonized R. Macaque DRG,CALCR,target,0.029474876873872423,3.061869624557988,14,4,False
+Harmonized R. Macaque DRG,RAMP1,target,0.22336161435685956,3.061869624557988,14,25,False
+Harmonized R. Macaque DRG,RAMP2,target,2.1491966666463904,3.061869624557988,14,347,False
+Harmonized R. Macaque DRG,RAMP3,target,7.091899833216145,3.061869624557988,14,447,True
+Harmonized R. Macaque DRG,ALB,null,,3.061869624557988,14,1,False
+Harmonized R. Macaque DRG,APOA1,null,,3.061869624557988,14,1,False
+Harmonized R. Macaque DRG,APOC3,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,FGA,null,,3.061869624557988,14,2,False
+Harmonized R. Macaque DRG,FGB,null,,3.061869624557988,14,1,False
+Harmonized R. Macaque DRG,SERPINC1,null,1.1925548727098365,3.061869624557988,14,36,False
+Harmonized R. Macaque DRG,CYP2E1,null,0.11986614372419986,3.061869624557988,14,5,False
+Harmonized R. Macaque DRG,HP,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,AHSG,null,0.2065747425938644,3.061869624557988,14,33,False
+Harmonized R. Macaque DRG,SFTPC,null,1.851739432371405,3.061869624557988,14,42,False
+Harmonized R. Macaque DRG,SFTPB,null,0.33639960406163577,3.061869624557988,14,23,False
+Harmonized R. Macaque DRG,SFTPA1,null,,3.061869624557988,14,1,False
+Harmonized R. Macaque DRG,SFTPA2,null,,3.061869624557988,14,1,False
+Harmonized R. Macaque DRG,MYH6,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,MYH7,null,0.7514380637786917,3.061869624557988,14,7,False
+Harmonized R. Macaque DRG,NPPA,null,1.6620078971631351,3.061869624557988,14,5,False
+Harmonized R. Macaque DRG,NPPB,null,0.4458351685691336,3.061869624557988,14,67,False
+Harmonized R. Macaque DRG,MYL7,null,0.9451288166819111,3.061869624557988,14,172,False
+Harmonized R. Macaque DRG,ACTA1,null,0.432240604906559,3.061869624557988,14,654,False
+Harmonized R. Macaque DRG,MYH1,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,MYH2,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,CKM,null,0.11936370155781577,3.061869624557988,14,478,False
+Harmonized R. Macaque DRG,MYLPF,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,INS,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,GCG,null,1.977767129254246,3.061869624557988,14,6,False
+Harmonized R. Macaque DRG,PRSS1,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,CPA1,null,,3.061869624557988,14,1,False
+Harmonized R. Macaque DRG,CELA3A,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,CTRB1,null,1.7394451541653735,3.061869624557988,14,29,False
+Harmonized R. Macaque DRG,PNLIP,null,0.19146305815961656,3.061869624557988,14,4,False
+Harmonized R. Macaque DRG,TG,null,0.025968855442708737,3.061869624557988,14,29,False
+Harmonized R. Macaque DRG,TPO,null,3.479327410483314,3.061869624557988,14,11,True
+Harmonized R. Macaque DRG,PRL,null,,3.061869624557988,14,4,False
+Harmonized R. Macaque DRG,GH1,null,0.226481303763613,3.061869624557988,14,4,False
+Harmonized R. Macaque DRG,LHB,null,0.13839336595404433,3.061869624557988,14,5,False
+Harmonized R. Macaque DRG,UMOD,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,SLC34A1,null,,3.061869624557988,14,2,False
+Harmonized R. Macaque DRG,NPHS1,null,0.3421768735351443,3.061869624557988,14,18,False
+Harmonized R. Macaque DRG,NPHS2,null,2.83708466290589,3.061869624557988,14,9,False
+Harmonized R. Macaque DRG,GKN1,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,GKN2,null,,3.061869624557988,14,3,False
+Harmonized R. Macaque DRG,LIPF,null,0.44459015902594556,3.061869624557988,14,8,False
+Harmonized R. Macaque DRG,PGA3,null,2.5810963487731926,3.061869624557988,14,8,False
+Harmonized R. Macaque DRG,PRM1,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,PRM2,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,STATH,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,HTN3,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,CSN2,null,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,LALBA,null,,3.061869624557988,14,3,False
+Harmonized R. Macaque DRG,OPRM1,sensitivity,40.79716607181174,3.061869624557988,14,415,True
+Harmonized R. Macaque DRG,OPRD1,sensitivity,,3.061869624557988,14,0,False
+Harmonized R. Macaque DRG,OPRK1,sensitivity,7.2641441867319925,3.061869624557988,14,424,True
+Harmonized R. Macaque DRG,CNR1,sensitivity,8.96752729196832,3.061869624557988,14,447,True
+Harmonized R. Macaque DRG,ADRA2A,sensitivity,2.5018062222207496,3.061869624557988,14,57,False
+Harmonized R. Macaque DRG,ADRA2C,sensitivity,1.6730321542870046,3.061869624557988,14,225,False
+Harmonized R. Macaque DRG,SSTR2,sensitivity,1.1708195767253515,3.061869624557988,14,20,False
+Harmonized R. Macaque DRG,NPY2R,sensitivity,1.516722421015322,3.061869624557988,14,137,False
+Harmonized R. Macaque DRG,MRGPRX1,sensitivity,0.36669287035793097,3.061869624557988,14,239,False
+Harmonized R. Macaque DRG,MRGPRD,sensitivity,4.556357725262813,3.061869624557988,14,191,True
+Harmonized R. Macaque DRG,HRH1,sensitivity,3.132699973696147,3.061869624557988,14,605,True
+Harmonized R. Macaque DRG,F2RL1,sensitivity,7.931385785234315,3.061869624557988,14,26,True
+Harmonized R. Macaque DRG,TACR1,sensitivity,0.09546465158665601,3.061869624557988,14,50,False
+Harmonized R. Macaque DRG,P2RY1,sensitivity,0.0569960764598612,3.061869624557988,14,302,False
+Harmonized R. Macaque DRG,CHRM2,sensitivity,1.50628063988933,3.061869624557988,14,57,False
+Harmonized R. Macaque DRG,CCKAR,sensitivity,0.08268438197365574,3.061869624557988,14,178,False
+Harmonized Rat DRG,GLP1R,target,,,0,0,False
+Harmonized Rat DRG,GIPR,target,,,0,0,False
+Harmonized Rat DRG,GCGR,target,,,0,0,False
+Harmonized Rat DRG,CALCR,target,,,0,0,False
+Harmonized Rat DRG,RAMP1,target,,,0,1,False
+Harmonized Rat DRG,RAMP2,target,2.4805518501927453,,0,92,False
+Harmonized Rat DRG,RAMP3,target,1.904354865159494,,0,31,False
+Harmonized Rat DRG,ALB,null,,,0,0,False
+Harmonized Rat DRG,APOA1,null,,,0,0,False
+Harmonized Rat DRG,APOC3,null,,,0,0,False
+Harmonized Rat DRG,FGA,null,,,0,0,False
+Harmonized Rat DRG,FGB,null,,,0,0,False
+Harmonized Rat DRG,SERPINC1,null,,,0,0,False
+Harmonized Rat DRG,CYP2E1,null,,,0,0,False
+Harmonized Rat DRG,HP,null,,,0,0,False
+Harmonized Rat DRG,AHSG,null,,,0,0,False
+Harmonized Rat DRG,SFTPC,null,,,0,0,False
+Harmonized Rat DRG,SFTPB,null,,,0,0,False
+Harmonized Rat DRG,SFTPA1,null,,,0,4,False
+Harmonized Rat DRG,SFTPA2,null,,,0,0,False
+Harmonized Rat DRG,MYH6,null,,,0,0,False
+Harmonized Rat DRG,MYH7,null,,,0,0,False
+Harmonized Rat DRG,NPPA,null,,,0,0,False
+Harmonized Rat DRG,NPPB,null,,,0,3,False
+Harmonized Rat DRG,MYL7,null,,,0,0,False
+Harmonized Rat DRG,ACTA1,null,0.7652557059208134,,0,36,False
+Harmonized Rat DRG,MYH1,null,,,0,0,False
+Harmonized Rat DRG,MYH2,null,,,0,0,False
+Harmonized Rat DRG,CKM,null,,,0,0,False
+Harmonized Rat DRG,MYLPF,null,,,0,4,False
+Harmonized Rat DRG,INS,null,,,0,0,False
+Harmonized Rat DRG,GCG,null,,,0,0,False
+Harmonized Rat DRG,PRSS1,null,,,0,0,False
+Harmonized Rat DRG,CPA1,null,,,0,0,False
+Harmonized Rat DRG,CELA3A,null,,,0,0,False
+Harmonized Rat DRG,CTRB1,null,,,0,0,False
+Harmonized Rat DRG,PNLIP,null,,,0,4,False
+Harmonized Rat DRG,TG,null,,,0,0,False
+Harmonized Rat DRG,TPO,null,,,0,0,False
+Harmonized Rat DRG,PRL,null,,,0,0,False
+Harmonized Rat DRG,GH1,null,,,0,0,False
+Harmonized Rat DRG,LHB,null,,,0,0,False
+Harmonized Rat DRG,UMOD,null,,,0,0,False
+Harmonized Rat DRG,SLC34A1,null,,,0,0,False
+Harmonized Rat DRG,NPHS1,null,,,0,0,False
+Harmonized Rat DRG,NPHS2,null,,,0,0,False
+Harmonized Rat DRG,GKN1,null,,,0,0,False
+Harmonized Rat DRG,GKN2,null,,,0,0,False
+Harmonized Rat DRG,LIPF,null,,,0,0,False
+Harmonized Rat DRG,PGA3,null,,,0,0,False
+Harmonized Rat DRG,PRM1,null,,,0,0,False
+Harmonized Rat DRG,PRM2,null,,,0,0,False
+Harmonized Rat DRG,STATH,null,,,0,0,False
+Harmonized Rat DRG,HTN3,null,,,0,0,False
+Harmonized Rat DRG,CSN2,null,,,0,0,False
+Harmonized Rat DRG,LALBA,null,,,0,0,False
+Harmonized Rat DRG,OPRM1,sensitivity,4.559997225543787,,0,11,False
+Harmonized Rat DRG,OPRD1,sensitivity,,,0,0,False
+Harmonized Rat DRG,OPRK1,sensitivity,3.451857348418994,,0,8,False
+Harmonized Rat DRG,CNR1,sensitivity,,,0,1,False
+Harmonized Rat DRG,ADRA2A,sensitivity,,,0,0,False
+Harmonized Rat DRG,ADRA2C,sensitivity,4.353982728158917,,0,8,False
+Harmonized Rat DRG,SSTR2,sensitivity,,,0,0,False
+Harmonized Rat DRG,NPY2R,sensitivity,,,0,0,False
+Harmonized Rat DRG,MRGPRX1,sensitivity,,,0,0,False
+Harmonized Rat DRG,MRGPRD,sensitivity,,,0,3,False
+Harmonized Rat DRG,HRH1,sensitivity,,,0,0,False
+Harmonized Rat DRG,F2RL1,sensitivity,3.1280654504403094,,0,7,False
+Harmonized Rat DRG,TACR1,sensitivity,,,0,0,False
+Harmonized Rat DRG,P2RY1,sensitivity,0.047141989682404885,,0,3,False
+Harmonized Rat DRG,CHRM2,sensitivity,4.382288062798418,,0,10,False
+Harmonized Rat DRG,CCKAR,sensitivity,,,0,0,False
+Harmonized human Jung_2023,GLP1R,target,0.6725903804782734,5.08085527300557,15,4,False
+Harmonized human Jung_2023,GIPR,target,3.2118246957555443,5.08085527300557,15,20,False
+Harmonized human Jung_2023,GCGR,target,2.6176295911791145,5.08085527300557,15,31,False
+Harmonized human Jung_2023,CALCR,target,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,RAMP1,target,0.0999925915766663,5.08085527300557,15,23,False
+Harmonized human Jung_2023,RAMP2,target,1.4381307596971327,5.08085527300557,15,32,False
+Harmonized human Jung_2023,RAMP3,target,0.7028283300082481,5.08085527300557,15,209,False
+Harmonized human Jung_2023,ALB,null,1.7691710776111402,5.08085527300557,15,29,False
+Harmonized human Jung_2023,APOA1,null,1.078834265813614,5.08085527300557,15,14,False
+Harmonized human Jung_2023,APOC3,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,FGA,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,FGB,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,SERPINC1,null,0.4817477138802638,5.08085527300557,15,5,False
+Harmonized human Jung_2023,CYP2E1,null,0.9449062196513337,5.08085527300557,15,106,False
+Harmonized human Jung_2023,HP,null,,5.08085527300557,15,1,False
+Harmonized human Jung_2023,AHSG,null,1.2257475815815952,5.08085527300557,15,14,False
+Harmonized human Jung_2023,SFTPC,null,0.23178236090034424,5.08085527300557,15,21,False
+Harmonized human Jung_2023,SFTPB,null,,5.08085527300557,15,2,False
+Harmonized human Jung_2023,SFTPA1,null,,5.08085527300557,15,1,False
+Harmonized human Jung_2023,SFTPA2,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,MYH6,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,MYH7,null,3.7299690693526193,5.08085527300557,15,9,False
+Harmonized human Jung_2023,NPPA,null,0.4219967787530411,5.08085527300557,15,22,False
+Harmonized human Jung_2023,NPPB,null,11.202223028338034,5.08085527300557,15,205,True
+Harmonized human Jung_2023,MYL7,null,1.645178476954802,5.08085527300557,15,12,False
+Harmonized human Jung_2023,ACTA1,null,0.8625705791955217,5.08085527300557,15,18,False
+Harmonized human Jung_2023,MYH1,null,,5.08085527300557,15,2,False
+Harmonized human Jung_2023,MYH2,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,CKM,null,3.1830005291414327,5.08085527300557,15,7,False
+Harmonized human Jung_2023,MYLPF,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,INS,null,,5.08085527300557,15,2,False
+Harmonized human Jung_2023,GCG,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,PRSS1,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,CPA1,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,CELA3A,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,CTRB1,null,1.7712771150227569,5.08085527300557,15,11,False
+Harmonized human Jung_2023,PNLIP,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,TG,null,1.075540354463288,5.08085527300557,15,37,False
+Harmonized human Jung_2023,TPO,null,8.232923081529137,5.08085527300557,15,17,True
+Harmonized human Jung_2023,PRL,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,GH1,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,LHB,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,UMOD,null,,5.08085527300557,15,3,False
+Harmonized human Jung_2023,SLC34A1,null,,5.08085527300557,15,4,False
+Harmonized human Jung_2023,NPHS1,null,0.8252563725407519,5.08085527300557,15,44,False
+Harmonized human Jung_2023,NPHS2,null,1.7731887933835475,5.08085527300557,15,11,False
+Harmonized human Jung_2023,GKN1,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,GKN2,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,LIPF,null,,5.08085527300557,15,1,False
+Harmonized human Jung_2023,PGA3,null,0.24888645376198026,5.08085527300557,15,9,False
+Harmonized human Jung_2023,PRM1,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,PRM2,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,STATH,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,HTN3,null,,5.08085527300557,15,1,False
+Harmonized human Jung_2023,CSN2,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,LALBA,null,,5.08085527300557,15,0,False
+Harmonized human Jung_2023,OPRM1,sensitivity,22.752266923967344,5.08085527300557,15,598,True
+Harmonized human Jung_2023,OPRD1,sensitivity,3.052829172937306,5.08085527300557,15,172,False
+Harmonized human Jung_2023,OPRK1,sensitivity,1.1086195049275045,5.08085527300557,15,23,False
+Harmonized human Jung_2023,CNR1,sensitivity,0.41148493238843614,5.08085527300557,15,80,False
+Harmonized human Jung_2023,ADRA2A,sensitivity,0.9343947516996967,5.08085527300557,15,83,False
+Harmonized human Jung_2023,ADRA2C,sensitivity,1.2247611084632535,5.08085527300557,15,128,False
+Harmonized human Jung_2023,SSTR2,sensitivity,0.11718298609194369,5.08085527300557,15,9,False
+Harmonized human Jung_2023,NPY2R,sensitivity,,5.08085527300557,15,3,False
+Harmonized human Jung_2023,MRGPRX1,sensitivity,36.15976392406597,5.08085527300557,15,77,True
+Harmonized human Jung_2023,MRGPRD,sensitivity,,5.08085527300557,15,1,False
+Harmonized human Jung_2023,HRH1,sensitivity,8.547736368303994,5.08085527300557,15,430,True
+Harmonized human Jung_2023,F2RL1,sensitivity,2.8644503118990463,5.08085527300557,15,18,False
+Harmonized human Jung_2023,TACR1,sensitivity,1.668536461119062,5.08085527300557,15,102,False
+Harmonized human Jung_2023,P2RY1,sensitivity,1.0117871476532045,5.08085527300557,15,156,False
+Harmonized human Jung_2023,CHRM2,sensitivity,0.4123161004080571,5.08085527300557,15,36,False
+Harmonized human Jung_2023,CCKAR,sensitivity,0.836776566935101,5.08085527300557,15,25,False
+Harmonized human Nguyen_2021,GLP1R,target,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,GIPR,target,2.3955820110693464,1.1991522784782669,7,13,True
+Harmonized human Nguyen_2021,GCGR,target,5.76792036677552,1.1991522784782669,7,49,True
+Harmonized human Nguyen_2021,CALCR,target,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,RAMP1,target,0.1080457440678149,1.1991522784782669,7,12,False
+Harmonized human Nguyen_2021,RAMP2,target,,1.1991522784782669,7,2,False
+Harmonized human Nguyen_2021,RAMP3,target,0.27634705292250084,1.1991522784782669,7,135,False
+Harmonized human Nguyen_2021,ALB,null,,1.1991522784782669,7,3,False
+Harmonized human Nguyen_2021,APOA1,null,0.36275445207120066,1.1991522784782669,7,3,False
+Harmonized human Nguyen_2021,APOC3,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,FGA,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,FGB,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,SERPINC1,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,CYP2E1,null,0.480218364899193,1.1991522784782669,7,56,False
+Harmonized human Nguyen_2021,HP,null,,1.1991522784782669,7,1,False
+Harmonized human Nguyen_2021,AHSG,null,,1.1991522784782669,7,4,False
+Harmonized human Nguyen_2021,SFTPC,null,0.2731060219448153,1.1991522784782669,7,13,False
+Harmonized human Nguyen_2021,SFTPB,null,,1.1991522784782669,7,2,False
+Harmonized human Nguyen_2021,SFTPA1,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,SFTPA2,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,MYH6,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,MYH7,null,,1.1991522784782669,7,3,False
+Harmonized human Nguyen_2021,NPPA,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,NPPB,null,11.897368609831588,1.1991522784782669,7,91,True
+Harmonized human Nguyen_2021,MYL7,null,,1.1991522784782669,7,4,False
+Harmonized human Nguyen_2021,ACTA1,null,0.8842943031877804,1.1991522784782669,7,4,False
+Harmonized human Nguyen_2021,MYH1,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,MYH2,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,CKM,null,0.5380251444529504,1.1991522784782669,7,6,False
+Harmonized human Nguyen_2021,MYLPF,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,INS,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,GCG,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,PRSS1,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,CPA1,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,CELA3A,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,CTRB1,null,0.9536940398522871,1.1991522784782669,7,8,False
+Harmonized human Nguyen_2021,PNLIP,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,TG,null,1.2621988773494393,1.1991522784782669,7,21,True
+Harmonized human Nguyen_2021,TPO,null,,1.1991522784782669,7,1,False
+Harmonized human Nguyen_2021,PRL,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,GH1,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,LHB,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,UMOD,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,SLC34A1,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,NPHS1,null,1.0520435477788652,1.1991522784782669,7,13,False
+Harmonized human Nguyen_2021,NPHS2,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,GKN1,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,GKN2,null,,1.1991522784782669,7,2,False
+Harmonized human Nguyen_2021,LIPF,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,PGA3,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,PRM1,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,PRM2,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,STATH,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,HTN3,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,CSN2,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,LALBA,null,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,OPRM1,sensitivity,11.785741721330604,1.1991522784782669,7,481,True
+Harmonized human Nguyen_2021,OPRD1,sensitivity,1.212488475100262,1.1991522784782669,7,236,True
+Harmonized human Nguyen_2021,OPRK1,sensitivity,4.721351810216061,1.1991522784782669,7,8,False
+Harmonized human Nguyen_2021,CNR1,sensitivity,0.44485310966707475,1.1991522784782669,7,42,False
+Harmonized human Nguyen_2021,ADRA2A,sensitivity,1.5874482938570027,1.1991522784782669,7,19,True
+Harmonized human Nguyen_2021,ADRA2C,sensitivity,1.1972436017182866,1.1991522784782669,7,49,False
+Harmonized human Nguyen_2021,SSTR2,sensitivity,0.2553005017797474,1.1991522784782669,7,13,False
+Harmonized human Nguyen_2021,NPY2R,sensitivity,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,MRGPRX1,sensitivity,6.038302161196921,1.1991522784782669,7,11,True
+Harmonized human Nguyen_2021,MRGPRD,sensitivity,,1.1991522784782669,7,0,False
+Harmonized human Nguyen_2021,HRH1,sensitivity,5.942497419685897,1.1991522784782669,7,344,True
+Harmonized human Nguyen_2021,F2RL1,sensitivity,1.7157449051922706,1.1991522784782669,7,9,False
+Harmonized human Nguyen_2021,TACR1,sensitivity,1.6347379958201362,1.1991522784782669,7,14,True
+Harmonized human Nguyen_2021,P2RY1,sensitivity,0.3831196263782218,1.1991522784782669,7,44,False
+Harmonized human Nguyen_2021,CHRM2,sensitivity,0.3631132769572003,1.1991522784782669,7,14,False
+Harmonized human Nguyen_2021,CCKAR,sensitivity,0.9297079657902907,1.1991522784782669,7,4,False
+Harmonized human Tavares-Ferreira_2022,GLP1R,target,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,GIPR,target,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,GCGR,target,0.6806875766721742,2.1049935571885974,6,24,False
+Harmonized human Tavares-Ferreira_2022,CALCR,target,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,RAMP1,target,0.18516942158963054,2.1049935571885974,6,41,False
+Harmonized human Tavares-Ferreira_2022,RAMP2,target,0.9676810393893722,2.1049935571885974,6,75,False
+Harmonized human Tavares-Ferreira_2022,RAMP3,target,0.22065568602981195,2.1049935571885974,6,93,False
+Harmonized human Tavares-Ferreira_2022,ALB,null,,2.1049935571885974,6,1,False
+Harmonized human Tavares-Ferreira_2022,APOA1,null,2.1490668595156333,2.1049935571885974,6,10,True
+Harmonized human Tavares-Ferreira_2022,APOC3,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,FGA,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,FGB,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,SERPINC1,null,1.9727736502074897,2.1049935571885974,6,6,False
+Harmonized human Tavares-Ferreira_2022,CYP2E1,null,0.500689048596001,2.1049935571885974,6,29,False
+Harmonized human Tavares-Ferreira_2022,HP,null,,2.1049935571885974,6,1,False
+Harmonized human Tavares-Ferreira_2022,AHSG,null,1.1892503716913578,2.1049935571885974,6,7,False
+Harmonized human Tavares-Ferreira_2022,SFTPC,null,0.3389628703847742,2.1049935571885974,6,9,False
+Harmonized human Tavares-Ferreira_2022,SFTPB,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,SFTPA1,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,SFTPA2,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,MYH6,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,MYH7,null,,2.1049935571885974,6,4,False
+Harmonized human Tavares-Ferreira_2022,NPPA,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,NPPB,null,6.528996946081865,2.1049935571885974,6,39,True
+Harmonized human Tavares-Ferreira_2022,MYL7,null,,2.1049935571885974,6,1,False
+Harmonized human Tavares-Ferreira_2022,ACTA1,null,1.9151798324722915,2.1049935571885974,6,19,False
+Harmonized human Tavares-Ferreira_2022,MYH1,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,MYH2,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,CKM,null,,2.1049935571885974,6,1,False
+Harmonized human Tavares-Ferreira_2022,MYLPF,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,INS,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,GCG,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,PRSS1,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,CPA1,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,CELA3A,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,CTRB1,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,PNLIP,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,TG,null,0.5940387961311211,2.1049935571885974,6,7,False
+Harmonized human Tavares-Ferreira_2022,TPO,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,PRL,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,GH1,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,LHB,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,UMOD,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,SLC34A1,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,NPHS1,null,1.2959809127454633,2.1049935571885974,6,4,False
+Harmonized human Tavares-Ferreira_2022,NPHS2,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,GKN1,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,GKN2,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,LIPF,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,PGA3,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,PRM1,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,PRM2,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,STATH,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,HTN3,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,CSN2,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,LALBA,null,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,OPRM1,sensitivity,6.168056167542075,2.1049935571885974,6,123,True
+Harmonized human Tavares-Ferreira_2022,OPRD1,sensitivity,2.9944246357158297,2.1049935571885974,6,29,True
+Harmonized human Tavares-Ferreira_2022,OPRK1,sensitivity,1.377495597147963,2.1049935571885974,6,43,False
+Harmonized human Tavares-Ferreira_2022,CNR1,sensitivity,0.30422203814300414,2.1049935571885974,6,26,False
+Harmonized human Tavares-Ferreira_2022,ADRA2A,sensitivity,1.967078018702419,2.1049935571885974,6,74,False
+Harmonized human Tavares-Ferreira_2022,ADRA2C,sensitivity,2.0121586610844426,2.1049935571885974,6,91,False
+Harmonized human Tavares-Ferreira_2022,SSTR2,sensitivity,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,NPY2R,sensitivity,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,MRGPRX1,sensitivity,,2.1049935571885974,6,1,False
+Harmonized human Tavares-Ferreira_2022,MRGPRD,sensitivity,,2.1049935571885974,6,0,False
+Harmonized human Tavares-Ferreira_2022,HRH1,sensitivity,5.920063922058551,2.1049935571885974,6,114,True
+Harmonized human Tavares-Ferreira_2022,F2RL1,sensitivity,0.650170674083705,2.1049935571885974,6,4,False
+Harmonized human Tavares-Ferreira_2022,TACR1,sensitivity,,2.1049935571885974,6,2,False
+Harmonized human Tavares-Ferreira_2022,P2RY1,sensitivity,1.6059757569353357,2.1049935571885974,6,34,False
+Harmonized human Tavares-Ferreira_2022,CHRM2,sensitivity,0.1744116053489426,2.1049935571885974,6,2,False
+Harmonized human Tavares-Ferreira_2022,CCKAR,sensitivity,,2.1049935571885974,6,0,False

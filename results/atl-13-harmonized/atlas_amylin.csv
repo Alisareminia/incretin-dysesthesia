@@ -1,0 +1,28 @@
+dataset,group,n,calcr,calcr_ramp,frac_calcr_ramp
+Harmonized C. Macaque DRG,nociceptor,8115,0,0,0.0
+Harmonized C. Macaque DRG,other neuron,1752,0,0,0.0
+Harmonized C. Macaque DRG,TRPM8 neuron,106,0,0,0.0
+Harmonized Guinea pig DRG,nociceptor,2573,0,0,0.0
+Harmonized Guinea pig DRG,TRPM8 neuron,76,0,0,0.0
+Harmonized Guinea pig DRG,other neuron,1131,0,0,0.0
+Harmonized Human DRG,nociceptor,2299,0,0,0.0
+Harmonized Human DRG,TRPM8 neuron,59,2,0,0.0
+Harmonized Human DRG,other neuron,551,2,1,0.0018148820326678765
+Harmonized Mouse DRG,other neuron,14522,16,2,0.0001377220768489189
+Harmonized Mouse DRG,nociceptor,40315,46,4,9.921865310678408e-05
+Harmonized Mouse DRG,TRPM8 neuron,3182,2,1,0.00031426775612822125
+Harmonized R. Macaque DRG,nociceptor,692,4,3,0.004335260115606936
+Harmonized R. Macaque DRG,other neuron,88,17,9,0.10227272727272728
+Harmonized R. Macaque DRG,TRPM8 neuron,5,1,1,0.2
+Harmonized Rat DRG,TRPM8 neuron,8,0,0,0.0
+Harmonized Rat DRG,other neuron,30,0,0,0.0
+Harmonized Rat DRG,nociceptor,177,0,0,0.0
+Harmonized human Jung_2023,nociceptor,1058,0,0,0.0
+Harmonized human Jung_2023,other neuron,177,1,0,0.0
+Harmonized human Jung_2023,TRPM8 neuron,23,2,0,0.0
+Harmonized human Nguyen_2021,nociceptor,903,0,0,0.0
+Harmonized human Nguyen_2021,TRPM8 neuron,34,0,0,0.0
+Harmonized human Nguyen_2021,other neuron,236,0,0,0.0
+Harmonized human Tavares-Ferreira_2022,nociceptor,338,0,0,0.0
+Harmonized human Tavares-Ferreira_2022,other neuron,138,1,1,0.007246376811594203
+Harmonized human Tavares-Ferreira_2022,TRPM8 neuron,2,0,0,0.0
